@@ -132,6 +132,8 @@ def _auto_accept(props, levels):
             continue
         if p.get("status") == "accepted":
             continue          # applying twice would break the undo chain
+        if p.get("op") == "attention":
+            continue          # a question for the analyst is never answered unattended
         try:
             res = reconciler.apply_proposal(p, actor="auto_agent")
             # nobody watched this write happen, so the undo token is persisted

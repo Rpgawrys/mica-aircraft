@@ -49,6 +49,11 @@ def _shape():
     return json.loads(SHAPE_FILE.read_text(encoding="utf-8"))
 
 
+def _existing():
+    rows, _ = arango.aql("FOR c IN COLLECTIONS() RETURN c.name")
+    return set(rows)
+
+
 def _live(collections):
     """Counts and attribute names for every collection, in ONE query.
 
@@ -76,6 +81,30 @@ def _order(baseline, live):
     return base + sorted(a for a in live if a not in baseline)
 
 
+# categorical fields whose stored values agent 1 must filter on exactly (LIKE on
+# "jamming pod" never finds "EW_JAMMING_POD"); their values are read from the graph
+CATEGORICAL = {"DefensiveSystem": ["system_type"], "Sensor": ["sensor_type"], "Weapon": ["weapon_type"],
+               "RadarSystem": ["radar_type"], "Component": ["part_type", "status"], "Program": ["status"],
+               "carries_weapon": ["integration_status"], "equipped_sensor": ["integration_status"]}
+
+
+def _values(collections):
+    lets, binds, ret = [], {}, []
+    i = 0
+    for c, fields in CATEGORICAL.items():
+        if c not in collections:
+            continue
+        for f in fields:
+            binds["@v%d" % i] = c
+            lets.append("LET v%d = UNIQUE(FOR d IN @@v%d FILTER d.%s != null RETURN d.%s)" % (i, i, f, f))
+            ret.append('"%s.%s": v%d' % (c, f, i))
+            i += 1
+    if not ret:
+        return {}
+    rows, _ = arango.aql("\n".join(lets) + "\nRETURN {" + ", ".join(ret) + "}", binds)
+    return rows[0] if rows else {}
+
+
 def render(shape, live):
     """Rebuild the document. Prose matches gen_schema_doc.py so the three agent
     prompts see the format they were written against."""
@@ -95,7 +124,7 @@ def render(shape, live):
     L.append("")
     for n, e in edges.items():
         if e["from"] != ["Platform"]:
-            L.append("  %-20s --%s--> %s" % (e["from"][0], n, e["to"][0]))
+            L.append("  %-20s --%s--> %s" % ("|".join(e["from"]), n, e["to"][0]))
     L.append("```\n")
     L.append("Category nodes (Performance, Signature, Airframe, Program, Propulsion, "
              "Sensors, ElectronicWarfare, Armament, Operators) are one-per-platform and "
@@ -164,6 +193,25 @@ def render(shape, live):
     L.append("FILTER LIKE(w.name, CONCAT(\"%\", @weapon, \"%\"), true)   "
              "// true = case-insensitive")
     L.append("```")
+    if "Component" in verts:
+        L.append("- A system's parts: `Weapon|DefensiveSystem|RadarSystem|Engine|Sensor --has_component--> "
+                 "Component`. A Component carries its own figures (`mtbf_hours`, `shelf_life_years`, "
+                 "`inspection_interval_hours`, `service_life_hours`, `acceptance_tolerance_pct`, "
+                 "`thermal_margin_c`) and a `status`.")
+    if "Sensor" in verts:
+        L.append("- Non-radar sensors (IRST, DAS, targeting pods, helmet displays, datalinks): "
+                 "`Platform --has_sensors--> Sensors --equipped_sensor--> Sensor`; the edge holds "
+                 "`integration_status`.")
+    L.append("- A figure with limits keeps its nominal in `<attr>` or `<attr>_nominal` and its limits in "
+             "`<attr>_min` and `<attr>_max` (for example `service_ceiling_m`, `service_ceiling_m_min`, "
+             "`service_ceiling_m_max`).")
+    vals = live.get("__values__") or {}
+    if vals:
+        L.append("- Stored values of categorical fields; filter on these exactly (`==` or `IN`), never "
+                 "with LIKE on a paraphrase:")
+        for k, v in sorted(vals.items()):
+            if v:
+                L.append("    - `%s`: %s" % (k, ", ".join("`%s`" % x for x in sorted(map(str, v)))))
     L.append("- Attribute lists above are read from the live graph, so they include "
              "fields an analyst promoted from a source document. Those carry "
              "`provenance: 'evidence_accepted'` alongside the bookkeeping fields "
@@ -180,8 +228,16 @@ def refresh(push=True):
     """
     try:
         shape = _shape()
+        have = _existing()
+        # a database built from an older shape lacks some collections; describe what is there
+        shape["vertex_collections"] = {c: v for c, v in shape["vertex_collections"].items() if c in have}
+        shape["edge_collections"] = {c: v for c, v in shape["edge_collections"].items() if c in have}
         names = list(shape["vertex_collections"]) + list(shape["edge_collections"])
         live = _live(names)
+        try:
+            live["__values__"] = _values(set(names))
+        except Exception:                              # noqa: BLE001
+            live["__values__"] = {}
         text = render(shape, live)
     except Exception as e:                             # noqa: BLE001
         return {"ok": False, "error": "%s: %s" % (type(e).__name__, e)}

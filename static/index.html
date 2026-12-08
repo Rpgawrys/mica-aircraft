@@ -328,6 +328,16 @@
     the chosen graph.</div>
   <div class="pcards" id="pcards"></div>
   <div id="profileMsg"></div>
+  <h2 style="margin-top:18px">Demo mode</h2>
+  <div class="note" style="margin:0 0 6px">On: a question asked before is answered at once from the
+    cache for this deployment, and a new one runs live and is added. MICA re-runs its checks on
+    every cached card. Off: every question runs live.</div>
+  <div class="srow" style="justify-content:flex-start;gap:10px">
+    <select id="demoMode" onchange="setDemo(this.value)" style="min-width:150px">
+      <option value="off">Off</option><option value="on">On</option></select>
+    <span class="note" id="demoInfo" style="margin:0"></span>
+    <button class="btn-sm deny" onclick="clearDemo()">Clear cached answers</button>
+  </div>
   <div class="srow">
     <span class="note" style="margin:0;flex:1" id="profileHint"></span>
     <button class="btn-sm deny" onclick="closeProfile()">Cancel</button>
@@ -613,13 +623,18 @@
 </div>
 </main>
 
+<link rel="stylesheet" href="/static/cards.css">
+<script src="/static/cards.js"></script>
 <script>
+// Scoped badges: what a question covers is decided by its wording (MICA Radar lesson 4.3).
+// The same wording is in build/demo_questions.py, which scores answers against the ground truth.
 const EXAMPLES_ONE = [
-  "What electronic warfare systems does this platform carry, and is there anything new?",
   "Is there a scheduled replacement program for any component inside its jamming pod?",
-  "What is its radar, and has anything suggested it changed?",
-  "Any reported reliability problems with its missiles?",
-  "What is its combat radius, and does any reporting dispute it?"
+  "Performance, signature, weight and engine thrust figures only: does any reporting confirm or move the model's limits?",
+  "Radar, sensors and EW systems only: what does reporting confirm, change or add?",
+  "Parts only: what does reporting say about the components of its systems, including reliability, service life, replacement, and parts the model does not list?",
+  "Weapons only: what does reporting say about the weapons it carries, including loadout, integration status, and the weapons' own range, seeker and production figures?",
+  "Operators and production only: who flies it, how many, and how fast are they built?"
 ];
 // Fleet-wide questions have to name what they compare, because no platform is
 // selected to supply the subject.
@@ -665,6 +680,9 @@ async function boot(){
         esc(x.label)} · ${esc(x.note)}</option>`).join('');
     document.getElementById('corpusModeWrap').style.display = '';
   }
+  fetch('/api/corpus/manifest').then(r=>r.json()).then(m=>{
+    window._docTitles = Object.fromEntries((m.documents||[]).map(x=>[x.filename, x.title]));
+  }).catch(()=>{});
   PLATFORMS = await (await fetch('/api/platforms')).json();
   const sel = document.getElementById('platform');
   sel.innerHTML = '<option value="">All platforms</option>' +
@@ -791,6 +809,9 @@ function render(d){
     h += `<div class="err">${esc(r.error)}</div>`;
   } else {
     h += `<div class="md">${md(r.summary||'')}</div>`;
+    if(r.mode === 'catalog'){
+      h += renderAnswerCards(r);
+    } else {
     const secs = section('In the official model', r.official, '#2E4451')
                + section('Corroborated by source documents', r.corroborated, '#2F7D5F')
                + section('Not yet in the model', r.not_in_model, '#C97C1C')
@@ -803,7 +824,9 @@ function render(d){
     } else {
       h += `<div class="note" style="margin-top:16px">The agent proposed no changes.</div>`;
     }
+    }
   }
+  if(d.cached) h += `<div class="note" style="margin-top:10px">Demo mode: answered from the cache (${esc(d.cached)}); MICA re-ran its checks on every card.</div>`;
   h += `</div>`;
 
   // the two source agents sit underneath, closed
@@ -815,12 +838,14 @@ function render(d){
         <div class="body">`;
   if(s.fell_back) h += `<div class="warn">${esc(s.fell_back)} Answered with the fast
         strategy instead.</div>`;
+  if(s.model_request) h += `<label>Asked of the model</label><div class="note" style="margin-top:0">${esc(s.model_request)}</div>`;
+  if(s.rows_check) h += `<div class="fix">First result did not answer the request: ${esc(s.rows_check)}${s.rows_retried ? ' Retried once.' : ''}</div>`;
   if(s.note) h += `<div class="note">${esc(s.note)}</div>`;
   if(s.aql) h += `<label>Generated AQL</label><pre>${esc(s.aql)}</pre>`;
   if(s.bind_vars && Object.keys(s.bind_vars).length)
     h += `<label>Bind parameters</label><pre>${esc(JSON.stringify(s.bind_vars))}</pre>`;
   if(s.error) h += `<div class="err">${esc(s.error)}</div>`;
-  else { h += `<label>Result</label>` + rowsTable(s.rows); }
+  else { h += `<label>Result</label>` + (typeof rowsGrid === 'function' ? rowsGrid(s.rows) : rowsTable(s.rows)); }
   h += `</div></details>`;
 
   h += `<details class="work"><summary><span class="badge b-unstruct">Agent 2 · Unstructured corpus</span>
@@ -828,12 +853,14 @@ function render(d){
           u.strategy_label ? ' · ' + esc(u.strategy_label) : ''}</summary>
         <div class="body">`;
   if(u.error) h += `<div class="${u.configured?'err':'warn'}">${esc(u.error)}</div>`;
-  if(u.answer) h += `<div class="md">${md(u.answer)}</div>`;
+  if(u.corpus_query) h += `<label>Sent to the retriever</label><div class="note" style="margin-top:0">${esc(u.corpus_query)}</div>`;
+  if(u.per_document) h += perDocTable(u);
+  if(u.answer) h += `<label style="margin-top:12px">Answer</label><div class="md">${md(u.answer)}</div>`;
   if(u.citations === false) h += `<div class="note" style="margin-top:12px">Deep search
         returns no citation list. Switch to Local, Unified or Global to see sources.</div>`;
   if(u.sources && u.sources.length){
-    h += `<label style="margin-top:14px">Cited sources</label><table><tr><th>#</th><th>Excerpt</th></tr>`;
-    u.sources.forEach(x=>{ h += `<tr><td>${esc(x.id)}</td><td>${esc(x.excerpt)}</td></tr>`; });
+    h += `<label style="margin-top:14px">Cited sources</label><table><tr><th>#</th><th>Document</th><th>Excerpt</th></tr>`;
+    u.sources.forEach(x=>{ h += `<tr><td>${esc(x.id)}</td><td title="${esc(x.source||'')}">${esc(x.title||x.source||'')}</td><td>${esc(x.excerpt)}</td></tr>`; });
     h += `</table>`;
   }
   h += `</div></details>`;
@@ -1058,6 +1085,7 @@ function renderProfiles(tests){
       <div class="tline"><b>Corpus</b>${stat(t.corpus)}</div>
       <div class="tline"><b>Retriever</b>${stat(t.retriever)}</div>
       <div class="tline"><b>AQLizer</b>${stat(t.aqlizer)}</div>
+      <div class="tline"><b>Documents</b><span class="note" style="margin:0">${p.corpus === 'v2' ? 'v2: numeric evidence, read per document' : 'v1 corpus'}</span></div>
     </button>`; }).join('');
   el.querySelectorAll('.pcard').forEach(b=>b.addEventListener('click', ()=>{
     PROF_PICK = b.dataset.key; renderProfiles(PROF._tests);
@@ -1078,6 +1106,7 @@ async function openProfile(){
     PROF = await (await fetch('/api/profile')).json();
     PROF_PICK = ''; PROF._tests = null;     // amber only after a click
     renderProfiles(null);
+    loadDemo();
     PROF._tests = await (await fetch('/api/profile/test')).json();
     renderProfiles(PROF._tests);
   }catch(e){
@@ -1085,6 +1114,34 @@ async function openProfile(){
   }
 }
 function closeProfile(){ document.getElementById('profileModal').classList.remove('on'); }
+async function loadDemo(){
+  try{
+    const d = await (await fetch('/api/demo')).json();
+    document.getElementById('demoMode').value = d.mode;
+    document.getElementById('demoInfo').textContent = `${(d.cached||[]).length} cached answer(s) for ${d.profile}`;
+    window._cachedQ = new Set((d.cached||[]).map(x=>(x.platform||'')+'|'+x.question));
+    if(typeof markCached === 'function') markCached();
+  }catch(e){}
+}
+async function setDemo(m){
+  await fetch('/api/demo', {method:'PUT', headers:{'Content-Type':'application/json'}, body: JSON.stringify({mode:m})});
+  loadDemo();
+}
+async function clearDemo(){
+  if(!confirm('Clear every cached answer for this deployment? Questions will run live again.')) return;
+  await fetch('/api/demo/cache', {method:'DELETE'});
+  loadDemo();
+}
+// a dot on each example question that would be answered at once from the cache
+function markCached(){
+  const plat = (document.getElementById('platform')||{}).value || '';
+  document.querySelectorAll('#examples a').forEach(a=>{
+    const hit = window._cachedQ && window._cachedQ.has(plat+'|'+a.textContent);
+    a.style.textDecorationStyle = hit ? 'solid' : '';
+    a.title = hit ? 'cached: answered at once in demo mode' : '';
+    a.dataset.cached = hit ? '1' : '';
+  });
+}
 
 async function switchProfile(){
   const go = document.getElementById('profileGo');
@@ -1152,6 +1209,11 @@ async function loadSummary(){
           pr=d.propulsion, sn=d.sensors, ew=d.ew, ar=d.armament,
           op=d.operators, pg=d.program;
     const chip = x => `<span class="chip${x.provenance==='evidence_accepted'?' ev':''}">${esc(x.name)}</span>`;
+    const B = d.bands || {};
+    // the model's limits beside each nominal: what evidence is compared against
+    const lim = (k, u) => { const b = B[k]; return (b && b[0] != null && b[1] != null)
+        ? ` <span class="note" style="margin:0;font-weight:400">${esc(num(b[0]))}–${esc(num(b[1]))}</span>` : ''; };
+    const kvb = (label, v, k) => `<div class="kv"><span class="k">${esc(label)}</span><span class="v">${esc(v)}${lim(k)}</span></div>`;
     el.innerHTML = `
     <div class="sum-card">
       <div class="sum-head">
@@ -1161,19 +1223,19 @@ async function loadSummary(){
       </div>
       <div class="sum-grid">
         <div class="sum-col"><h4>Performance</h4>
-          ${kv('Max speed', num(pf.max_speed_kmh,'km/h'))}
-          ${kv('Cruise', num(pf.cruise_speed_kmh,'km/h'))}
+          ${kvb('Max speed', num(pf.max_speed_kmh,'km/h'), 'max_speed')}
+          ${kvb('Cruise', num(pf.cruise_speed_kmh,'km/h'), 'cruise')}
           ${kv('Supercruise', pf.supercruise ? 'Yes' : 'No')}
-          ${kv('Ceiling', num(pf.ceiling_m,'m'))}
-          ${kv('Combat radius', num(pf.combat_radius_km,'km'))}
-          ${kv('Ferry range', num(pf.ferry_range_km,'km'))}
+          ${kvb('Ceiling', num(pf.ceiling_m,'m'), 'ceiling')}
+          ${kvb('Combat radius', num(pf.combat_radius_km,'km'), 'radius')}
+          ${kvb('Ferry range', num(pf.ferry_range_km,'km'), 'ferry')}
         </div>
         <div class="sum-col"><h4>Signature &amp; airframe</h4>
-          ${kv('RCS', num(sg.rcs_m2,'m²'))}
-          ${kv('MTOW', num(af.mtow_kg,'kg'))}
-          ${kv('Empty weight', num(af.empty_weight_kg,'kg'))}
+          ${kvb('RCS', num(sg.rcs_m2,'m²'), 'rcs')}
+          ${kvb('MTOW', num(af.mtow_kg,'kg'), 'mtow')}
+          ${kvb('Empty weight', num(af.empty_weight_kg,'kg'), 'empty')}
           ${kv('Hardpoints', num(af.hardpoints))}
-          ${kv('Weapon load', num(af.max_weapon_load_kg,'kg'))}
+          ${kvb('Weapon load', num(af.max_weapon_load_kg,'kg'), 'load')}
           ${kv('Internal bay', af.internal_bay ? 'Yes' : 'No')}
         </div>
         <div class="sum-col"><h4>Propulsion &amp; sensors</h4>
@@ -1197,7 +1259,13 @@ async function loadSummary(){
           ${kv('Unit cost', pg.unit_cost_m_usd!=null ? '$'+num(pg.unit_cost_m_usd)+'M' : '—')}
           ${kv('Cost / flight hr', pg.cost_per_flight_hour_usd!=null ? '$'+num(pg.cost_per_flight_hour_usd) : '—')}
           ${kv('First flight', yr(id.first_flight))}
+          ${pg.production_rate_per_year != null ? kv('Built per year', num(pg.production_rate_per_year)) : ''}
         </div>
+        ${(d.sensors_extra || d.parts) ? `<div class="sum-col"><h4>Other sensors</h4>
+          ${(d.sensors_extra||[]).length ? d.sensors_extra.map(x=>`<span class="chip${x.provenance==='evidence_accepted'?' ev':''}" title="${esc(x.type||'')}">${esc(x.name)}${x.status && x.status!=='Operational' ? ' · '+esc(x.status) : ''}</span>`).join('') : '<span class="note">none recorded</span>'}
+          <h4 style="margin-top:12px">Parts of its systems (${(d.parts||[]).length})</h4>
+          ${(d.parts||[]).map(x=>`<span class="chip${x.provenance==='evidence_accepted'?' ev':''}" title="${esc(x.of||'')}"${x.status && x.status!=='In service' ? ' style="background:var(--amber-bg);color:var(--amber)"' : ''}>${esc(x.name)}${x.status && x.status!=='In service' ? ' · '+esc(x.status) : ''}</span>`).join('')}
+        </div>` : ''}
       </div>
     </div>`;
   }catch(e){ el.innerHTML = `<div class="err">Could not load profile: ${esc(e.message)}</div>`; }
@@ -1857,14 +1925,23 @@ async function loadPending(){
   const el = document.getElementById('pendingList');
   try{
     const d = await (await fetch('/api/updates/pending')).json();
+    window._queue = d;
     PENDING_N = d.length;
     document.getElementById('pendBadge').classList.toggle('on', PENDING_N > 0);
     if(!d.length){ el.innerHTML = '<div class="note" style="padding:8px 2px">Nothing waiting for you.</div>'; return; }
     el.innerHTML = `<h2 id="pendHead" style="font-size:16px;margin:4px 0 4px">Changes waiting on you (${d.length})</h2>
       <div class="note" style="margin:0 0 12px">Every proposal the agent has raised and
         nobody has decided yet, across all platforms.</div>` +
-      d.map(p=>{
+      d.map((p, qi)=>{
         const conf=(p.confidence||'medium').toLowerCase();
+        if(['validate','update','new','attention'].includes(p.op) && (p.rows || p.new || p.targets)){
+          // a catalog card: the same card as the interrogation tab, decided as a whole here
+          return `<div id="q-${esc(p._key)}">${renderCard(p, qi, 'queue')}
+            <div class="btns" id="qb-${esc(p._key)}" style="margin:-4px 0 14px">
+              <button class="btn-sm accept" onclick="queueAccept('${esc(p._key)}')">${p.op === 'attention' ? 'Flag for review' : 'Accept'}</button>
+              <button class="btn-sm deny" onclick="queueDeny('${esc(p._key)}')">Reject</button></div>
+            <div id="qs-${esc(p._key)}"></div></div>`;
+        }
         return `<div class="prop" id="q-${esc(p._key)}">
           <h4>${esc(p.title||p.op)}</h4>
           <div class="meta"><code>${esc(p.op)}</code>
@@ -1895,7 +1972,8 @@ async function queueAccept(key){
       headers:{'Content-Type':'application/json'}, body: JSON.stringify({key})});
     const b = await r.json();
     if(!r.ok) throw new Error(b.detail||'failed');
-    document.getElementById('q-'+key).classList.add('accepted');
+    const qc = document.getElementById('q-'+key);
+    qc.classList.add('accepted'); const inner = qc.querySelector('.card2'); if(inner) inner.classList.add('done');
     document.getElementById('qs-'+key).innerHTML =
       `<div class="note">Saved to the model, tagged <code>evidence_accepted</code>.</div>
        <div id="qlanded-${key}"></div>`;

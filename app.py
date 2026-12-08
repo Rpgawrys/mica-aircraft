@@ -23,6 +23,8 @@ sys.path.insert(0, str(Path(__file__).parent))
 import os
 
 import aql_backends
+import corpus_store
+import demo_cache
 import arango_client as arango
 import profiles
 import llm
@@ -62,10 +64,20 @@ class Ask(BaseModel):
 
 class Accept(BaseModel):
     proposal: dict
+    item: Optional[int] = None          # one change of a card; None accepts every change
 
 
 class Undo(BaseModel):
     proposal_id: str
+    item: Optional[int] = None
+
+
+class Diff(BaseModel):
+    proposal: dict
+
+
+class DemoMode(BaseModel):
+    mode: str
 
 
 class ChangeCtx(BaseModel):
@@ -106,7 +118,11 @@ def health():
                        "update_agent": update_agent.MODEL},
             "structured_db": arango.STRUCTURED_DB,
             "autograph_configured": bool(autograph_agent.service_url()),
-            "autograph_db": autograph_agent.AUTOGRAPH_DB}
+            "autograph_db": autograph_agent.AUTOGRAPH_DB,
+            "corpus": corpus_store.kind(),
+            "corpus_documents": len(corpus_store.documents()),
+            "reconciler_mode": reconciler.MODE,
+            "demo_mode": demo_cache.mode()}
 
 
 @app.get("/api/profile")
@@ -141,6 +157,25 @@ def get_platforms():
 def ask(body: Ask):
     if not body.question.strip():
         raise HTTPException(400, "question is required")
+    prof = profiles.active()
+    k = demo_cache.key(body.platform, body.question, body.aql_backend, body.corpus_strategy)
+    if demo_cache.mode() == "on":
+        hit = demo_cache.get(prof, k)
+        if hit:
+            out = hit["answer"]
+            recon = out.get("reconciliation") or {}
+            if recon.get("mode") == "catalog":
+                from kinds import aircraft as K
+                recon["proposals"] = K.recheck(recon.get("proposals"))
+            out["cached"] = hit.get("cached_at")
+            return out
+    out = _ask_live(body)
+    if demo_cache.mode() == "on" and not (out.get("reconciliation") or {}).get("error"):
+        demo_cache.put(prof, k, body.platform, body.question, out)
+    return out
+
+
+def _ask_live(body):
     if USE_LANGGRAPH and graph_flow is not None:
         out = graph_flow.run(body.question, body.platform, body.aql_backend,
                              body.corpus_strategy)
@@ -155,32 +190,86 @@ def ask(body: Ask):
             "reconciliation": recon, "orchestrator": "direct"}
 
 
+def _undo_key(pid, item):
+    return pid if item is None else "%s#%s" % (pid, item)
+
+
 @app.post("/api/proposal/accept")
 def accept(body: Accept):
     p = body.proposal
     try:
-        res = reconciler.apply_proposal(p)
+        res = reconciler.apply_proposal(p, item=body.item)
     except Exception as e:
         raise HTTPException(400, "%s: %s" % (type(e).__name__, e))
     pid = p.get("id") or "prop"
-    UNDO[pid] = res["undo"]
+    UNDO[_undo_key(pid, body.item)] = res["undo"]
     schema_live.refresh_async()
-    return {"status": "accepted", "proposal_id": pid,
+    return {"status": "accepted", "proposal_id": pid, "item": body.item,
             "result": res["result"], "undoable": True}
 
 
 @app.post("/api/proposal/undo")
 def undo_proposal(body: Undo):
-    u = UNDO.get(body.proposal_id)
+    k = _undo_key(body.proposal_id, body.item)
+    u = UNDO.get(k)
     if not u:
-        raise HTTPException(404, "nothing to undo for %s" % body.proposal_id)
+        raise HTTPException(404, "nothing to undo for %s" % k)
     try:
         reconciler.undo(u)
     except Exception as e:
         raise HTTPException(400, "%s: %s" % (type(e).__name__, e))
-    UNDO.pop(body.proposal_id, None)
+    UNDO.pop(k, None)
     schema_live.refresh_async()
-    return {"status": "reverted", "proposal_id": body.proposal_id}
+    return {"status": "reverted", "proposal_id": body.proposal_id, "item": body.item}
+
+
+@app.post("/api/proposal/diff")
+def proposal_diff(body: Diff):
+    """View exact change: what accepting each item writes, field by field, read live."""
+    from kinds import aircraft as K
+    if not reconciler._is_kind(body.proposal):
+        raise HTTPException(400, "only catalog cards have an exact change")
+    try:
+        return {"items": K.diff(body.proposal)}
+    except Exception as e:                             # noqa: BLE001
+        raise HTTPException(400, "%s: %s" % (type(e).__name__, e))
+
+
+@app.get("/api/demo")
+def demo_get():
+    prof = profiles.active()
+    return {"mode": demo_cache.mode(), "profile": prof, "cached": demo_cache.listing(prof)}
+
+
+@app.put("/api/demo")
+def demo_put(body: DemoMode):
+    return {"mode": demo_cache.set_mode(body.mode)}
+
+
+@app.delete("/api/demo/cache")
+def demo_clear():
+    prof = profiles.active()
+    demo_cache.clear(prof)
+    return {"cleared": prof}
+
+
+@app.get("/api/corpus/manifest")
+def corpus_manifest():
+    """The active corpus's documents as the UI names them (title, platforms), from disk."""
+    return {"kind": corpus_store.kind(),
+            "documents": [{k: r.get(k) for k in ("filename", "title", "platforms", "platform_names", "system",
+                                                  "part", "doc_type", "date", "reliability")}
+                          for r in corpus_store.documents()]}
+
+
+@app.get("/api/catalog")
+def catalog_get(platform: Optional[str] = None):
+    """The numbered catalog agents 3 and 4 propose against, as rows and as the text they read."""
+    from kinds import aircraft as K
+    rows = K.catalog()
+    name = K._platform_of(rows, platform)
+    keep = [r for r in rows if not name or name in r["platforms"]]
+    return {"rows": keep, "text": K.catalog_text(platform, rows)}
 
 
 class UpdateCheck(BaseModel):
@@ -190,6 +279,7 @@ class UpdateCheck(BaseModel):
 
 class QueueAction(BaseModel):
     key: str
+    item: Optional[int] = None
 
 
 @app.get("/api/updates/backlog")
@@ -231,7 +321,7 @@ def updates_accept(body: QueueAction):
     if rows[0].get("status") == "accepted":
         raise HTTPException(409, "proposal %s is already accepted" % body.key)
     try:
-        res = reconciler.apply_proposal(rows[0])
+        res = reconciler.apply_proposal(rows[0], item=body.item)
     except Exception as e:
         raise HTTPException(400, "%s: %s" % (type(e).__name__, e))
     arango.aql("UPDATE @k WITH {status: 'accepted', undo_token: @u, "

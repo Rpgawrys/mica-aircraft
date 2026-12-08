@@ -49,6 +49,7 @@ PROFILES = {
         "retriever_url": _env("AUTOGRAPH_RETRIEVER_URL"),
         "retriever_pod": "47kzd",
         "aqlizer_pod": _env("AQLIZER_POD", default="fqu0w"),
+        "corpus": "legacy", "shape": "data/schema.json",
     },
     "success": {
         "label": "success",
@@ -59,6 +60,21 @@ PROFILES = {
         "retriever_url": _env("AUTOGRAPH_RETRIEVER_URL_SUCCESS"),
         "retriever_pod": _env("AUTOGRAPH_RETRIEVER_POD_SUCCESS"),   # none deployed yet
         "aqlizer_pod": _env("AQLIZER_POD_SUCCESS"),                  # none deployed yet
+        "corpus": "legacy", "shape": "data/schema.json",
+    },
+    # v2 (2026-12): the lessons from MICA Radar. Its own model database (bands on every
+    # estimate, parts, non-radar sensors), its own 197-document numeric corpus and AutoGraph
+    # project, its own retriever. Built beside the two above, which it never touches.
+    "v2": {
+        "label": "success · v2",
+        "env": "ARANGO_SUCCESS",
+        "structured_db": _env("STRUCTURED_DB_NAME_V2", default="aircraft_model_v2"),
+        "corpus_db": _env("AUTOGRAPH_DB_V2", default="Aircraft_KG_v2"),
+        "corpus_prefix": _env("CORPUS_PREFIX_V2", default="Aircraft_KG_v2"),
+        "retriever_url": _env("AUTOGRAPH_RETRIEVER_URL_V2"),
+        "retriever_pod": _env("AUTOGRAPH_RETRIEVER_POD_V2"),
+        "aqlizer_pod": _env("AQLIZER_POD_V2"),
+        "corpus": "v2", "shape": "data/schema_v2.json",
     },
 }
 
@@ -86,7 +102,8 @@ def describe(key):
             "structured_db": p["structured_db"],
             "corpus_db": p["corpus_db"], "corpus_prefix": p["corpus_prefix"],
             "retriever": bool(_retriever_url(p, url)),
-            "aqlizer": bool(p.get("aqlizer_pod"))}
+            "aqlizer": bool(p.get("aqlizer_pod")),
+            "corpus": p.get("corpus", "legacy")}
 
 
 def _default_key():
@@ -139,9 +156,20 @@ def apply(key, refresh_schema=True):
         reconciler.CORPUS_PREFIX = p["corpus_prefix"]
         reconciler._CHUNK_CACHE["rows"] = None                # cache belongs to the old corpus
 
+        autograph_agent.CORPUS_PREFIX = p["corpus_prefix"]
+
         # AQLizer is a per-deployment service too
         aql_backends.POD = p.get("aqlizer_pod") or ""
         aql_backends.URL = ""
+
+        # the corpus on disk (agent 2's per-document reading, agent 3's grounding), the
+        # model shape the schema document is rendered from, and the catalog cache
+        import corpus_store
+        import schema_live
+        from kinds import aircraft as kind
+        corpus_store.configure(p.get("corpus", "legacy"))
+        schema_live.SHAPE_FILE = HERE / p.get("shape", "data/schema.json")
+        kind.invalidate()
 
         STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
         STATE_FILE.write_text(json.dumps({"active": key}, indent=1), encoding="utf-8")

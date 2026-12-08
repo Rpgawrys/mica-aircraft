@@ -218,7 +218,47 @@ def platform_summary(platform_key):
         operators: {count: ops.number_of_operators, top: countries},
         program: {units_produced: prog.units_produced,
                   unit_cost_m_usd: prog.unit_cost_m_usd,
-                  cost_per_flight_hour_usd: prog.cost_per_flight_hour_usd}
+                  cost_per_flight_hour_usd: prog.cost_per_flight_hour_usd,
+                  production_rate_per_year: prog.production_rate_per_year},
+        bands: {max_speed: [perf.max_speed_kmh_min, perf.max_speed_kmh_max],
+                cruise: [perf.cruise_speed_kmh_min, perf.cruise_speed_kmh_max],
+                ceiling: [perf.service_ceiling_m_min, perf.service_ceiling_m_max],
+                radius: [perf.combat_radius_km_min, perf.combat_radius_km_max],
+                ferry: [perf.ferry_range_km_min, perf.ferry_range_km_max],
+                rcs: [sig.rcs_m2_min, sig.rcs_m2_max], mtow: [air.mtow_kg_min, air.mtow_kg_max],
+                empty: [air.empty_weight_kg_min, air.empty_weight_kg_max],
+                load: [air.max_weapon_load_kg_min, air.max_weapon_load_kg_max],
+                thrust: [prop.thrust_per_engine_kn_min, prop.thrust_per_engine_kn_max]}
       }
     """, {"k": platform_key})
-    return rows[0] if rows else {}
+    out = rows[0] if rows else {}
+    if out:
+        out.update(_platform_extras(platform_key))
+    return out
+
+
+def _platform_extras(platform_key):
+    """Sensors beyond the radar, and the parts of the platform's systems, on a model that has
+    them (the v2 model). An older model lacks the collections; then there is nothing to add."""
+    try:
+        have = set(arango.aql("FOR c IN COLLECTIONS() RETURN c.name")[0])
+        if not {"Sensor", "Component", "equipped_sensor", "has_component"} <= have:
+            return {}
+        rows, _ = arango.aql("""
+          FOR p IN Platform FILTER p._key == @k LIMIT 1
+            LET sens = FIRST(FOR x IN 1..1 OUTBOUND p has_sensors RETURN x)
+            LET sensors = (FOR s, e IN 1..1 OUTBOUND sens equipped_sensor SORT s.name
+                             RETURN {name: s.name, type: s.sensor_type, status: e.integration_status,
+                                     provenance: s.provenance})
+            LET parts = (FOR v IN 3..3 OUTBOUND p has_electronic_warfare, has_armament, has_sensors,
+                           has_propulsion, equipped_defensive_system, carries_weapon, equipped_radar,
+                           equipped_engine, equipped_sensor, has_component
+                           FILTER IS_SAME_COLLECTION("Component", v)
+                           COLLECT name = v.name, of = v.parent, status = v.status, provenance = v.provenance
+                           SORT of, name
+                           RETURN {name, of, status, provenance})
+            RETURN {sensors_extra: sensors, parts: parts}
+        """, {"k": platform_key})
+        return rows[0] if rows else {}
+    except Exception:                                  # noqa: BLE001
+        return {}

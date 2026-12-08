@@ -1,0 +1,482 @@
+{
+ "graph": "aircraft_model",
+ "vertex_collections": {
+  "Platform": {
+   "count": 9,
+   "attributes": {
+    "node_type": "str",
+    "name": "str",
+    "manufacturer": "str",
+    "origin_country": "str",
+    "generation": "str",
+    "role": "str",
+    "provenance": "str"
+   },
+   "example_key": "f_22a_raptor"
+  },
+  "Performance": {
+   "count": 9,
+   "attributes": {
+    "node_type": "str",
+    "platform": "str",
+    "cruise_speed_kmh": "int",
+    "supercruise_kmh": "int",
+    "supercruise_capable": "bool",
+    "service_ceiling_m": "int",
+    "ferry_range_km": "int",
+    "max_speed_kmh_nominal": "int",
+    "max_speed_kmh_min": "float",
+    "max_speed_kmh_max": "float",
+    "combat_radius_km_nominal": "int",
+    "combat_radius_km_min": "float",
+    "combat_radius_km_max": "float",
+    "provenance": "str",
+    "cruise_speed_kmh_min": "int",
+    "cruise_speed_kmh_max": "int",
+    "service_ceiling_m_min": "int",
+    "service_ceiling_m_max": "int",
+    "ferry_range_km_min": "int",
+    "ferry_range_km_max": "int"
+   },
+   "example_key": "f_22a_raptor"
+  },
+  "Signature": {
+   "count": 9,
+   "attributes": {
+    "node_type": "str",
+    "platform": "str",
+    "rcs_m2_nominal": "float",
+    "rcs_m2_min": "float",
+    "rcs_m2_max": "float",
+    "provenance": "str"
+   },
+   "example_key": "f_22a_raptor"
+  },
+  "Airframe": {
+   "count": 9,
+   "attributes": {
+    "node_type": "str",
+    "platform": "str",
+    "empty_weight_kg": "int",
+    "mtow_kg": "int",
+    "hardpoints": "int",
+    "max_weapon_load_kg": "int",
+    "internal_weapons_bay": "bool",
+    "internal_fuel_kg": "int",
+    "fuel_consumption_cruise_kg_h": "int",
+    "provenance": "str",
+    "empty_weight_kg_min": "int",
+    "empty_weight_kg_max": "int",
+    "mtow_kg_min": "int",
+    "mtow_kg_max": "int",
+    "internal_fuel_kg_min": "int",
+    "internal_fuel_kg_max": "int",
+    "max_weapon_load_kg_min": "int",
+    "max_weapon_load_kg_max": "int",
+    "fuel_consumption_cruise_kg_h_min": "int",
+    "fuel_consumption_cruise_kg_h_max": "int"
+   },
+   "example_key": "f_22a_raptor"
+  },
+  "Program": {
+   "count": 9,
+   "attributes": {
+    "node_type": "str",
+    "platform": "str",
+    "first_flight_year": "int",
+    "in_service_year": "int",
+    "status": "str",
+    "units_produced": "int",
+    "unit_cost_m_usd": "int",
+    "cost_per_flight_hour_usd": "int",
+    "provenance": "str",
+    "unit_cost_m_usd_min": "int",
+    "unit_cost_m_usd_max": "int",
+    "cost_per_flight_hour_usd_min": "int",
+    "cost_per_flight_hour_usd_max": "int",
+    "production_rate_per_year": "int"
+   },
+   "example_key": "f_22a_raptor"
+  },
+  "Propulsion": {
+   "count": 9,
+   "attributes": {
+    "node_type": "str",
+    "platform": "str",
+    "engine_count": "int",
+    "thrust_per_engine_kn": "int",
+    "thrust_vectoring": "bool",
+    "provenance": "str",
+    "thrust_per_engine_kn_min": "int",
+    "thrust_per_engine_kn_max": "int"
+   },
+   "example_key": "f_22a_raptor"
+  },
+  "Sensors": {
+   "count": 9,
+   "attributes": {
+    "node_type": "str",
+    "platform": "str",
+    "radar_score": "float",
+    "provenance": "str"
+   },
+   "example_key": "f_22a_raptor"
+  },
+  "ElectronicWarfare": {
+   "count": 9,
+   "attributes": {
+    "node_type": "str",
+    "platform": "str",
+    "ew_score": "float",
+    "provenance": "str"
+   },
+   "example_key": "f_22a_raptor"
+  },
+  "Armament": {
+   "count": 9,
+   "attributes": {
+    "node_type": "str",
+    "platform": "str",
+    "missile_score": "float",
+    "provenance": "str"
+   },
+   "example_key": "f_22a_raptor"
+  },
+  "Operators": {
+   "count": 9,
+   "attributes": {
+    "node_type": "str",
+    "platform": "str",
+    "number_of_operators": "int",
+    "provenance": "str"
+   },
+   "example_key": "f_22a_raptor"
+  },
+  "Engine": {
+   "count": 9,
+   "attributes": {
+    "node_type": "str",
+    "name": "str",
+    "thrust_per_engine_kn": "int",
+    "provenance": "str",
+    "thrust_per_engine_kn_min": "int",
+    "thrust_per_engine_kn_max": "int"
+   },
+   "example_key": "pratt_whitney_f119_pw_100"
+  },
+  "RadarSystem": {
+   "count": 9,
+   "attributes": {
+    "node_type": "str",
+    "name": "str",
+    "radar_type": "str",
+    "provenance": "str",
+    "detection_range_km_nominal": "int",
+    "detection_range_km_min": "int",
+    "detection_range_km_max": "int",
+    "modes": "list"
+   },
+   "example_key": "an_apg_77"
+  },
+  "Weapon": {
+   "count": 15,
+   "attributes": {
+    "node_type": "str",
+    "name": "str",
+    "weapon_type": "str",
+    "guidance": "str",
+    "range_km": "int",
+    "warhead_kg": "int",
+    "origin_country": "str",
+    "provenance": "str",
+    "range_km_min": "float",
+    "range_km_max": "int",
+    "production_rate_per_month": "int",
+    "seeker_range_km_nominal": "int",
+    "seeker_range_km_min": "int",
+    "seeker_range_km_max": "int",
+    "seeker_variants": "list"
+   },
+   "example_key": "weapon_aim120c7"
+  },
+  "DefensiveSystem": {
+   "count": 12,
+   "attributes": {
+    "node_type": "str",
+    "name": "str",
+    "system_type": "str",
+    "description": "str",
+    "provenance": "str",
+    "frequency_coverage_ghz_min": "float",
+    "frequency_coverage_ghz_max": "int",
+    "detection_range_km_nominal": "int",
+    "detection_range_km_min": "int",
+    "detection_range_km_max": "int",
+    "cartridge_capacity": "int",
+    "transmitter_power_kw": "float"
+   },
+   "example_key": "def_alr94_ale52"
+  },
+  "Country": {
+   "count": 34,
+   "attributes": {
+    "node_type": "str",
+    "name": "str",
+    "region": "str",
+    "provenance": "str"
+   },
+   "example_key": "country_usa"
+  },
+  "Sensor": {
+   "count": 9,
+   "attributes": {
+    "node_type": "str",
+    "name": "str",
+    "sensor_type": "str",
+    "provenance": "str",
+    "detection_range_km_nominal": "int",
+    "detection_range_km_min": "int",
+    "detection_range_km_max": "int"
+   },
+   "example_key": "sensor_das"
+  },
+  "Component": {
+   "count": 57,
+   "attributes": {
+    "node_type": "str",
+    "name": "str",
+    "part_type": "str",
+    "parent": "str",
+    "provenance": "str",
+    "mtbf_hours_nominal": "int",
+    "mtbf_hours_min": "int",
+    "mtbf_hours_max": "int",
+    "acceptance_tolerance_pct_nominal": "int",
+    "acceptance_tolerance_pct_min": "int",
+    "acceptance_tolerance_pct_max": "int",
+    "shelf_life_years_nominal": "int",
+    "shelf_life_years_min": "int",
+    "shelf_life_years_max": "int",
+    "service_interval_months_nominal": "int",
+    "service_interval_months_min": "int",
+    "service_interval_months_max": "int",
+    "service_life_hours_nominal": "int",
+    "service_life_hours_min": "int",
+    "service_life_hours_max": "int",
+    "status": "str",
+    "thermal_margin_c_nominal": "int",
+    "thermal_margin_c_min": "int",
+    "thermal_margin_c_max": "int",
+    "inspection_interval_hours_nominal": "int",
+    "inspection_interval_hours_min": "int",
+    "inspection_interval_hours_max": "int"
+   },
+   "example_key": "cmp_aim120_guidance"
+  }
+ },
+ "edge_collections": {
+  "has_performance": {
+   "count": 9,
+   "from": [
+    "Platform"
+   ],
+   "to": [
+    "Performance"
+   ],
+   "attributes": {
+    "provenance": "str"
+   }
+  },
+  "has_signature": {
+   "count": 9,
+   "from": [
+    "Platform"
+   ],
+   "to": [
+    "Signature"
+   ],
+   "attributes": {
+    "provenance": "str"
+   }
+  },
+  "has_airframe": {
+   "count": 9,
+   "from": [
+    "Platform"
+   ],
+   "to": [
+    "Airframe"
+   ],
+   "attributes": {
+    "provenance": "str"
+   }
+  },
+  "has_program": {
+   "count": 9,
+   "from": [
+    "Platform"
+   ],
+   "to": [
+    "Program"
+   ],
+   "attributes": {
+    "provenance": "str"
+   }
+  },
+  "has_propulsion": {
+   "count": 9,
+   "from": [
+    "Platform"
+   ],
+   "to": [
+    "Propulsion"
+   ],
+   "attributes": {
+    "provenance": "str"
+   }
+  },
+  "has_sensors": {
+   "count": 9,
+   "from": [
+    "Platform"
+   ],
+   "to": [
+    "Sensors"
+   ],
+   "attributes": {
+    "provenance": "str"
+   }
+  },
+  "has_electronic_warfare": {
+   "count": 9,
+   "from": [
+    "Platform"
+   ],
+   "to": [
+    "ElectronicWarfare"
+   ],
+   "attributes": {
+    "provenance": "str"
+   }
+  },
+  "has_armament": {
+   "count": 9,
+   "from": [
+    "Platform"
+   ],
+   "to": [
+    "Armament"
+   ],
+   "attributes": {
+    "provenance": "str"
+   }
+  },
+  "has_operators": {
+   "count": 9,
+   "from": [
+    "Platform"
+   ],
+   "to": [
+    "Operators"
+   ],
+   "attributes": {
+    "provenance": "str"
+   }
+  },
+  "equipped_engine": {
+   "count": 9,
+   "from": [
+    "Propulsion"
+   ],
+   "to": [
+    "Engine"
+   ],
+   "attributes": {
+    "count": "int",
+    "provenance": "str"
+   }
+  },
+  "equipped_radar": {
+   "count": 9,
+   "from": [
+    "Sensors"
+   ],
+   "to": [
+    "RadarSystem"
+   ],
+   "attributes": {
+    "provenance": "str"
+   }
+  },
+  "equipped_defensive_system": {
+   "count": 16,
+   "from": [
+    "ElectronicWarfare"
+   ],
+   "to": [
+    "DefensiveSystem"
+   ],
+   "attributes": {
+    "provenance": "str"
+   }
+  },
+  "carries_weapon": {
+   "count": 25,
+   "from": [
+    "Armament"
+   ],
+   "to": [
+    "Weapon"
+   ],
+   "attributes": {
+    "integration_status": "str",
+    "qty_typical": "int",
+    "provenance": "str"
+   }
+  },
+  "operated_by": {
+   "count": 47,
+   "from": [
+    "Operators"
+   ],
+   "to": [
+    "Country"
+   ],
+   "attributes": {
+    "variant": "str",
+    "quantity_est": "int",
+    "since_year": "int",
+    "provenance": "str"
+   }
+  },
+  "equipped_sensor": {
+   "count": 9,
+   "from": [
+    "Sensors"
+   ],
+   "to": [
+    "Sensor"
+   ],
+   "attributes": {
+    "integration_status": "str",
+    "provenance": "str"
+   }
+  },
+  "has_component": {
+   "count": 57,
+   "from": [
+    "Weapon",
+    "DefensiveSystem",
+    "RadarSystem",
+    "Engine",
+    "Sensor"
+   ],
+   "to": [
+    "Component"
+   ],
+   "attributes": {
+    "provenance": "str"
+   }
+  }
+ }
+}

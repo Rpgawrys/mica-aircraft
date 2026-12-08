@@ -83,8 +83,28 @@ class UpdateState(TypedDict, total=False):
 
 
 # ------------------------------------------------------------------ nodes
+def _catalog_mode():
+    from agents import reconciler
+    return reconciler.MODE != "legacy"
+
+
 def node_detect(state: UpdateState) -> dict:
     """Source documents the analyst has not reviewed yet."""
+    import corpus_store
+    if _catalog_mode() and corpus_store.kind() == "v2":
+        # the documents on disk, matched to the platform through the manifest (not by
+        # searching the text for its name, which misses documents about a shared weapon)
+        seen, _ = arango.aql("FOR d IN @@c RETURN d.filename", {"@c": REVIEWED})
+        seen = set(seen)
+        plat = (state.get("platform") or "").strip()
+        pool = corpus_store.for_platform(plat) if plat else corpus_store.documents()
+        cands = [{"filename": r["filename"], "title": r.get("title"),
+                  "content": corpus_store.doc_text(r["filename"])}
+                 for r in pool if r["filename"] not in seen]
+        cands = cands[: state.get("limit") or BATCH]
+        return {"candidates": cands,
+                "log": ["detect: %d unreviewed document(s) selected%s"
+                        % (len(cands), " for %s" % plat if plat else "")]}
     p = _prefix()
     seen, _ = arango.aql("FOR d IN @@c RETURN d.filename", {"@c": REVIEWED})
     seen = set(seen)
@@ -111,6 +131,11 @@ def node_detect(state: UpdateState) -> dict:
 def node_read_model(state: UpdateState) -> dict:
     """What the model currently holds for this platform - the comparison baseline."""
     plat = state.get("platform")
+    if _catalog_mode():
+        from kinds import aircraft as K
+        txt = K.catalog_text(plat)
+        return {"model_context": txt, "log": ["model: catalog of %d lines%s" % (
+            len(txt.splitlines()), " for %s" % plat if plat else "")]}
     if not plat:
         return {"model_context": "(no platform selected)", "log": ["model: skipped"]}
     rows, _ = arango.aql(
@@ -206,6 +231,24 @@ def node_assess(state: UpdateState) -> dict:
     cands = state.get("candidates") or []
     if not cands:
         return {"proposals": [], "log": ["assess: nothing to do"]}
+    if _catalog_mode():
+        from kinds import aircraft as K
+        docs = "\n\n".join("## DOCUMENT: %s (%s)\n\n%s" % (c.get("title") or c["filename"], c["filename"],
+                                                             c["content"]) for c in cands)
+        msg = ("Platform in focus: %s\n\n(B) UNREVIEWED DOCUMENTS\n%s\n\n(C) MODEL CATALOG\n%s"
+               % (state.get("platform") or "every platform", docs, state.get("model_context", "")))
+        try:
+            data = llm.complete_json(K.INTAKE_SYSTEM, msg, model=MODEL, max_tokens=16000)
+            cards, dropped = K.proposals_from(data)
+            for i, c in enumerate(cards):
+                c["id"] = "upd-%d" % i
+                c["status"] = "pending"
+            return {"proposals": cards,
+                    "log": ["assess: %s" % str(data.get("summary") or data.get("assessment") or "")[:180],
+                            "assess: %d card(s)%s" % (len(cards), ", %d set aside (%s)" % (
+                                len(dropped), "; ".join(d["reason"] for d in dropped[:3])) if dropped else "")]}
+        except Exception as e:                         # noqa: BLE001
+            return {"proposals": [], "log": ["assess FAILED: %s: %s" % (type(e).__name__, e)]}
     docs = "\n\n".join("--- %s ---\n%s" % (c["filename"], c["content"])
                        for c in cands)
     msg = ("SCHEMA (the only collections that exist)\n%s\n\n"
@@ -248,8 +291,11 @@ def node_queue(state: UpdateState) -> dict:
         # the agent names its source in `evidence` as free text. Resolve that
         # back to real filenames so a document knows which proposals it produced.
         ev = str(p.get("evidence") or "").lower()
-        hits = [f for f in batch
-                if f.lower() in ev or f.rsplit(".", 1)[0].lower() in ev]
+        if isinstance(p.get("evidence"), list):
+            hits = [f for f in batch if f in p["evidence"]]
+        else:
+            hits = [f for f in batch
+                    if f.lower() in ev or f.rsplit(".", 1)[0].lower() in ev]
         doc.update({"queued_at": now, "status": "pending",
                     "platform": state.get("platform"),
                     "source_files": hits or batch})

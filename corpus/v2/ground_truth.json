@@ -1,0 +1,3093 @@
+{
+ "documents": {
+  "f22a_rcs_modeling_brief.md": {
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Signature/f_22a_raptor",
+     "attr": "rcs_m2",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "F-22A Raptor Signature, frontal radar cross-section"
+    }
+   ]
+  },
+  "f22a_sortie_radius_tracker_note.md": {
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Performance/f_22a_raptor",
+     "attr": "combat_radius_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "F-22A Raptor Performance, combat radius"
+    }
+   ]
+  },
+  "aim9x_seeker_sensitivity_bulletin.md": {
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Weapon/weapon_aim9x",
+     "attr": "range_km",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "AIM-9X Sidewinder Block II, range"
+    },
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "alr94_receiver_recalibration_note.md": {
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "DefensiveSystem/def_alr94_ale52",
+     "attr": "detection_range_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "AN/ALR-94 / AN/ALE-52 Integrated EW Suite, detection range"
+    }
+   ]
+  },
+  "aim120c7_guidance_section_reliability_notice.md": {
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_aim120_guidance",
+     "attr": "mtbf_hours",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "AIM-120C-7 AMRAAM, guidance computer, mean time between failures"
+    }
+   ]
+  },
+  "f35a_rf_signature_modeling_study.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Signature/f_35a_lightning_ii",
+     "attr": "rcs_m2",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "F-35A Lightning II Signature, frontal radar cross-section"
+    }
+   ]
+  },
+  "f35a_combat_radius_tracker_note.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Performance/f_35a_lightning_ii",
+     "attr": "combat_radius_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "F-35A Lightning II Performance, combat radius"
+    }
+   ]
+  },
+  "f35a_service_ceiling_program_brief.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Performance/f_35a_lightning_ii",
+     "attr": "service_ceiling_m",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "F-35A Lightning II Performance, service ceiling"
+    }
+   ]
+  },
+  "alq239_bandwidth_expansion_notice.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "DefensiveSystem/def_alq239",
+     "attr": "frequency_coverage_ghz",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "AN/ALQ-239 Barracuda, frequency coverage"
+    }
+   ]
+  },
+  "gbu39_glide_range_industry_note.md": {
+   "platforms": [
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Weapon/weapon_gbu39",
+     "attr": "range_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "GBU-39 Small Diameter Bomb, range"
+    }
+   ]
+  },
+  "aim9x_reaction_thruster_note.md": {
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_aim9x_thruster",
+     "attr": "service_interval_months",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "AIM-9X Sidewinder Block II, reaction control thruster, servicing interval"
+    }
+   ]
+  },
+  "alq239_processor_module_advisory.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "attention",
+     "element": "Component/cmp_alq239_processor",
+     "attr": "mtbf_hours",
+     "verdict": "far",
+     "claim": "measure",
+     "label": "AN/ALQ-239 Barracuda, processor module, mean time between failures"
+    }
+   ]
+  },
+  "gbu31_fuze_timing_depot_report.md": {
+   "platforms": [
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_gbu31_fuze",
+     "attr": "acceptance_tolerance_pct",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "GBU-31 JDAM, fuze, acceptance tolerance"
+    }
+   ]
+  },
+  "f16_block7072_aim260_brochure.md": {
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "new",
+     "element": "new:AIM-260 JATM",
+     "attr": null,
+     "verdict": "no_model",
+     "claim": "new_weapon",
+     "label": "AIM-260 JATM"
+    }
+   ]
+  },
+  "f16_block7072_combat_radius_tracker_note.md": {
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "attention",
+     "element": "Performance/f_16c_fighting_falcon",
+     "attr": "combat_radius_km",
+     "verdict": "far",
+     "claim": "measure",
+     "label": "F-16C Fighting Falcon Performance, combat radius"
+    }
+   ]
+  },
+  "f16c_rcs_coating_trial_brief.md": {
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Signature/f_16c_fighting_falcon",
+     "attr": "rcs_m2",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "F-16C Fighting Falcon Signature, frontal radar cross-section"
+    }
+   ]
+  },
+  "alq184_power_output_bulletin.md": {
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "DefensiveSystem/def_alq184",
+     "attr": "transmitter_power_kw",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "AN/ALQ-184, transmitter power"
+    }
+   ]
+  },
+  "aim9x_flare_rejection_software_note.md": {
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "alq184_twt_replacement_notice.md": {
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_alq184_twt",
+     "attr": "status",
+     "verdict": "advances",
+     "claim": "measure",
+     "label": "AN/ALQ-184, traveling-wave tube amplifier, status"
+    },
+    {
+     "kind": "update",
+     "element": "Component/cmp_alq184_twt",
+     "attr": "service_life_hours",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "AN/ALQ-184, traveling-wave tube amplifier, service life"
+    }
+   ]
+  },
+  "aim120c7_rocket_motor_batch_note.md": {
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_aim120_motor",
+     "attr": "acceptance_tolerance_pct",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "AIM-120C-7 AMRAAM, rocket motor, acceptance tolerance"
+    }
+   ]
+  },
+  "su57_combat_radius_modeling_brief.md": {
+   "platforms": [
+    "su_57_felon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Performance/su_57_felon",
+     "attr": "combat_radius_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "Su-57 Felon Performance, combat radius"
+    }
+   ]
+  },
+  "su57_max_speed_bulletin.md": {
+   "platforms": [
+    "su_57_felon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Performance/su_57_felon",
+     "attr": "max_speed_kmh",
+     "verdict": "outside",
+     "claim": "measure",
+     "label": "Su-57 Felon Performance, maximum speed"
+    }
+   ]
+  },
+  "l402_himalayas_bandwidth_note.md": {
+   "platforms": [
+    "su_57_felon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "DefensiveSystem/def_l402_himalayas",
+     "attr": "frequency_coverage_ghz",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "L402 Himalayas, frequency coverage"
+    }
+   ]
+  },
+  "su57_radar_upgrade_bulletin_ru.md": {
+   "platforms": [
+    "su_57_felon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "RadarSystem/sh121_mires",
+     "attr": "detection_range_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "Sh121 MIRES, detection range"
+    }
+   ]
+  },
+  "r37m_guidance_electronics_depot_notice.md": {
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_r37m_guidance",
+     "attr": "mtbf_hours",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "R-37M, guidance electronics module, mean time between failures"
+    }
+   ]
+  },
+  "r73_propellant_batch_note.md": {
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_r73_propellant",
+     "attr": "acceptance_tolerance_pct",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "R-73 (AA-11 Archer), rocket motor propellant, acceptance tolerance"
+    }
+   ]
+  },
+  "su35s_service_ceiling_modeling_brief.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Performance/su_35s_flanker_e",
+     "attr": "service_ceiling_m",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "Su-35S Flanker-E Performance, service ceiling"
+    }
+   ]
+  },
+  "su35s_radar_intercept_fragment_ru.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "attention",
+     "element": "RadarSystem/irbis_e_n035;Sensors/su_35s_flanker_e",
+     "attr": null,
+     "verdict": "attention",
+     "claim": "attention",
+     "label": "Is Irbis-E2 a new radar fitted to later Su-35S airframes, or a misidentified Irbis-E N035?"
+    }
+   ]
+  },
+  "khibiny_frequency_expansion_note.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "DefensiveSystem/def_khibiny_l175m",
+     "attr": "frequency_coverage_ghz",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "Khibiny-M (L175M), frequency coverage"
+    }
+   ]
+  },
+  "su35s_fuel_tank_forum_note.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Performance/su_35s_flanker_e",
+     "attr": "combat_radius_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "Su-35S Flanker-E Performance, combat radius"
+    }
+   ]
+  },
+  "khibiny_amplifier_module_bulletin.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_khibiny_twt",
+     "attr": "status",
+     "verdict": "advances",
+     "claim": "measure",
+     "label": "Khibiny-M (L175M), traveling-wave amplifier module, status"
+    },
+    {
+     "kind": "update",
+     "element": "Component/cmp_khibiny_twt",
+     "attr": "service_life_hours",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "Khibiny-M (L175M), traveling-wave amplifier module, service life"
+    }
+   ]
+  },
+  "r77_igniter_batch_depot_notice.md": {
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_r77_igniter",
+     "attr": "acceptance_tolerance_pct",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "R-77-1 (RVV-SD), rocket motor igniter, acceptance tolerance"
+    }
+   ]
+  },
+  "su35s_rcs_maintenance_condition_study.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Signature/su_35s_flanker_e",
+     "attr": "rcs_m2",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "Su-35S Flanker-E Signature, frontal radar cross-section"
+    }
+   ]
+  },
+  "j20_ew_suite_assessment.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "attention",
+     "element": "DefensiveSystem/def_j20_ews;ElectronicWarfare/j_20_mighty_dragon",
+     "attr": null,
+     "verdict": "attention",
+     "claim": "attention",
+     "label": "Does a successor EW suite replace the Type 8607 on later-production J-20 airframes?"
+    }
+   ]
+  },
+  "j20_conformal_tank_tracker_note.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Performance/j_20_mighty_dragon",
+     "attr": "combat_radius_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "J-20 Mighty Dragon Performance, combat radius"
+    }
+   ]
+  },
+  "pl15_seeker_detection_range_report.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Weapon/weapon_pl15",
+     "attr": "seeker_range_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "PL-15, seeker acquisition range"
+    }
+   ]
+  },
+  "type8607_frequency_coverage_note.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "DefensiveSystem/def_j20_ews",
+     "attr": "frequency_coverage_ghz",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "Type 8607 Integrated EW Suite, frequency coverage"
+    }
+   ]
+  },
+  "pl10_rocket_motor_quality_note.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "attention",
+     "element": "Component/cmp_pl10_motor",
+     "attr": "acceptance_tolerance_pct",
+     "verdict": "far",
+     "claim": "measure",
+     "label": "PL-10, rocket motor, acceptance tolerance"
+    }
+   ]
+  },
+  "bmkz_power_supply_fault_note.md": {
+   "platforms": [
+    "j_20_mighty_dragon",
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_bmkz_psu",
+     "attr": "mtbf_hours",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "BM/KZ dispenser series, power supply unit, mean time between failures"
+    }
+   ]
+  },
+  "jf17_argentina_procurement_tracker_note.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "attention",
+     "element": "Operators/jf_17_block_3_thunder",
+     "attr": null,
+     "verdict": "attention",
+     "claim": "attention",
+     "label": "Should Argentina be recorded as a prospective JF-17 Block 3 operator before any contract is signed?"
+    }
+   ]
+  },
+  "jf17_rcs_modeling_brief.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "attention",
+     "element": "Signature/jf_17_block_3_thunder",
+     "attr": "rcs_m2",
+     "verdict": "far",
+     "claim": "measure",
+     "label": "JF-17 Block 3 Thunder Signature, frontal radar cross-section"
+    }
+   ]
+  },
+  "kg600_power_output_bulletin.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "DefensiveSystem/def_kg600",
+     "attr": "transmitter_power_kw",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "KG600 jamming pod, transmitter power"
+    }
+   ]
+  },
+  "sd10_seeker_range_tracker_note.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Weapon/weapon_sd10",
+     "attr": "seeker_range_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "SD-10 (PL-12 export), seeker acquisition range"
+    }
+   ]
+  },
+  "pl5e_guidance_computer_depot_notice.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_pl5e_guidance",
+     "attr": "mtbf_hours",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "PL-5E II, guidance computer, mean time between failures"
+    }
+   ]
+  },
+  "typhoon_combat_radius_modeling_brief.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Performance/eurofighter_typhoon",
+     "attr": "combat_radius_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "Eurofighter Typhoon Performance, combat radius"
+    }
+   ]
+  },
+  "typhoon_radar_upgrade_tracker_note.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "attention",
+     "element": "RadarSystem/captor_e;Sensors/eurofighter_typhoon",
+     "attr": null,
+     "verdict": "attention",
+     "claim": "attention",
+     "label": "Is there a successor variant of the Captor-E, and does it belong on the Typhoon's record?"
+    }
+   ]
+  },
+  "meteor_ramjet_range_bulletin_typhoon.md": {
+   "platforms": [
+    "eurofighter_typhoon",
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Weapon/weapon_meteor",
+     "attr": "range_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "MBDA Meteor, range"
+    }
+   ]
+  },
+  "praetorian_frequency_expansion_note.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "DefensiveSystem/def_praetorian_dass",
+     "attr": "frequency_coverage_ghz",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "Praetorian DASS, frequency coverage"
+    }
+   ]
+  },
+  "asraam_seeker_cooling_depot_notice.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_asraam_cooling",
+     "attr": "thermal_margin_c",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "MBDA ASRAAM, seeker cooling system, cooling margin"
+    }
+   ]
+  },
+  "praetorian_receiver_module_fault_note.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_praetorian_receiver",
+     "attr": "mtbf_hours",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "Praetorian DASS, receiver module, mean time between failures"
+    }
+   ]
+  },
+  "rafale_f4_combat_radius_report.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Performance/dassault_rafale",
+     "attr": "combat_radius_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "Dassault Rafale Performance, combat radius"
+    }
+   ]
+  },
+  "rafale_rcs_tracker_note.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Signature/dassault_rafale",
+     "attr": "rcs_m2",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "Dassault Rafale Signature, frontal radar cross-section"
+    }
+   ]
+  },
+  "rafale_service_ceiling_modeling_brief.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Performance/dassault_rafale",
+     "attr": "service_ceiling_m",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "Dassault Rafale Performance, service ceiling"
+    }
+   ]
+  },
+  "spectra_frequency_expansion_bulletin.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "DefensiveSystem/def_spectra",
+     "attr": "frequency_coverage_ghz",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "SPECTRA, frequency coverage"
+    }
+   ]
+  },
+  "mica_dual_seeker_industry_note.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Weapon/weapon_mica",
+     "attr": "seeker_variants",
+     "verdict": "holds",
+     "claim": "measure",
+     "label": "MBDA MICA, seeker variants"
+    }
+   ]
+  },
+  "meteor_ramjet_range_bulletin_rafale.md": {
+   "platforms": [
+    "eurofighter_typhoon",
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Weapon/weapon_meteor",
+     "attr": "range_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "MBDA Meteor, range"
+    }
+   ]
+  },
+  "mica_guidance_computer_depot_notice.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_mica_guidance",
+     "attr": "mtbf_hours",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "MBDA MICA, guidance computer, mean time between failures"
+    }
+   ]
+  },
+  "spectra_amplifier_module_fault_note.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "attention",
+     "element": "Component/cmp_spectra_amplifier",
+     "attr": "mtbf_hours",
+     "verdict": "far",
+     "claim": "measure",
+     "label": "SPECTRA, power amplifier module, mean time between failures"
+    }
+   ]
+  },
+  "meteor_rocket_motor_batch_note.md": {
+   "platforms": [
+    "eurofighter_typhoon",
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_meteor_motor",
+     "attr": "acceptance_tolerance_pct",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "MBDA Meteor, booster rocket motor, acceptance tolerance"
+    }
+   ]
+  },
+  "f22a_mtow_growth_note.md": {
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Airframe/f_22a_raptor",
+     "attr": "empty_weight_kg",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "F-22A Raptor Airframe, empty weight"
+    },
+    {
+     "kind": "update",
+     "element": "Airframe/f_22a_raptor",
+     "attr": "mtow_kg",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "F-22A Raptor Airframe, maximum take-off weight"
+    }
+   ]
+  },
+  "f22a_internal_fuel_capacity_note.md": {
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Airframe/f_22a_raptor",
+     "attr": "internal_fuel_kg",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "F-22A Raptor Airframe, internal fuel"
+    }
+   ]
+  },
+  "f22a_canopy_life_extension_bulletin.md": {
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "f22a_mission_computer_software_update_note.md": {
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "f22a_unit_cost_revision_brief.md": {
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "f119_afterburner_reliability_bulletin.md": {
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Engine/pratt_whitney_f119_pw_100",
+     "attr": "thrust_per_engine_kn",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "Pratt & Whitney F119-PW-100, maximum thrust per engine"
+    },
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "apg77_cooling_system_note.md": {
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "aar56_missile_launch_detector_intro.md": {
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "expected": [
+    {
+     "kind": "new",
+     "element": "new:AN/AAR-56 Missile Launch Detector",
+     "attr": null,
+     "verdict": "no_model",
+     "claim": "new_sensor",
+     "label": "AN/AAR-56 Missile Launch Detector"
+    }
+   ]
+  },
+  "aim9x_captive_carry_qualification_note.md": {
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "ale47_reload_capacity_note_f22.md": {
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "DefensiveSystem/def_ale47",
+     "attr": "cartridge_capacity",
+     "verdict": "matches",
+     "claim": "measure",
+     "label": "AN/ALE-47 CMDS, cartridge capacity"
+    }
+   ]
+  },
+  "ecs_cooling_capacity_upgrade_note.md": {
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "f119_augmentor_nozzle_wear_notice.md": {
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_f119_nozzle",
+     "attr": "inspection_interval_hours",
+     "verdict": "outside",
+     "claim": "measure",
+     "label": "Pratt & Whitney F119-PW-100, augmentor fuel nozzle, inspection interval"
+    }
+   ]
+  },
+  "aim9x_thermal_battery_shelf_life_advisory.md": {
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_aim9x_battery",
+     "attr": "shelf_life_years",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "AIM-9X Sidewinder Block II, thermal battery, shelf life"
+    }
+   ]
+  },
+  "ale47_chaff_ejector_fault_note.md": {
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_ale47_ejector",
+     "attr": "mtbf_hours",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "AN/ALE-47 CMDS, cartridge ejector mechanism, mean time between failures"
+    }
+   ]
+  },
+  "apg77_tr_module_attrition_study.md": {
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_apg77_trm",
+     "attr": "mtbf_hours",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "AN/APG-77, transmit/receive module, mean time between failures"
+    }
+   ]
+  },
+  "f35a_mtow_weight_revision_note.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Airframe/f_35a_lightning_ii",
+     "attr": "empty_weight_kg",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "F-35A Lightning II Airframe, empty weight"
+    },
+    {
+     "kind": "update",
+     "element": "Airframe/f_35a_lightning_ii",
+     "attr": "mtow_kg",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "F-35A Lightning II Airframe, maximum take-off weight"
+    }
+   ]
+  },
+  "f35a_landing_gear_life_extension_program.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "f35a_production_rate_schedule_update.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Program/f_35a_lightning_ii",
+     "attr": "production_rate_per_year",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "F-35A Lightning II Program, production rate"
+    }
+   ]
+  },
+  "f35a_corrosion_inspection_bulletin.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "f135_fuel_consumption_revision_note.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Airframe/f_35a_lightning_ii",
+     "attr": "fuel_consumption_cruise_kg_h",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "F-35A Lightning II Airframe, cruise fuel consumption"
+    }
+   ]
+  },
+  "apg81_air_to_ground_mode_note.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "RadarSystem/an_apg_81",
+     "attr": "modes",
+     "verdict": "adds",
+     "claim": "measure",
+     "label": "AN/APG-81, radar modes"
+    }
+   ]
+  },
+  "das_detection_range_claim.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Sensor/sensor_das",
+     "attr": "detection_range_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "Distributed Aperture System (DAS), detection range"
+    }
+   ]
+  },
+  "aim120c7_production_rate_note.md": {
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Weapon/weapon_aim120c7",
+     "attr": "production_rate_per_month",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "AIM-120C-7 AMRAAM, production rate"
+    }
+   ]
+  },
+  "ale47_chaff_flare_capacity_revision_f35a.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "DefensiveSystem/def_ale47",
+     "attr": "cartridge_capacity",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "AN/ALE-47 CMDS, cartridge capacity"
+    }
+   ]
+  },
+  "f135_bleed_air_valve_fault_note.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_f135_bleed",
+     "attr": "inspection_interval_hours",
+     "verdict": "outside",
+     "claim": "measure",
+     "label": "Pratt & Whitney F135-PW-100, bleed air valve, inspection interval"
+    }
+   ]
+  },
+  "apg81_power_supply_unit_note.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_apg81_psu",
+     "attr": "mtbf_hours",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "AN/APG-81, power supply unit, mean time between failures"
+    }
+   ]
+  },
+  "das_sensor_gimbal_cooling_note.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_das_cooling",
+     "attr": "thermal_margin_c",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "Distributed Aperture System (DAS), sensor-head cooling, cooling margin"
+    }
+   ]
+  },
+  "f16c_avionics_modernization_note.md": {
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "f16c_landing_gear_brake_life_bulletin.md": {
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "f16c_wing_fatigue_life_study.md": {
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "f16_block7072_delivery_schedule_update.md": {
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Program/f_16c_fighting_falcon",
+     "attr": "production_rate_per_year",
+     "verdict": "matches",
+     "claim": "measure",
+     "label": "F-16C Fighting Falcon Program, production rate"
+    }
+   ]
+  },
+  "f110_compressor_stall_rate_study.md": {
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "sniper_atp_detection_range_note.md": {
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Sensor/sensor_sniper_atp",
+     "attr": "detection_range_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "AN/AAQ-33 Sniper Advanced Targeting Pod, detection range"
+    }
+   ]
+  },
+  "link16_terminal_integration_note.md": {
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "new",
+     "element": "new:MIDS-JTRS Link 16 terminal",
+     "attr": null,
+     "verdict": "no_model",
+     "claim": "new_sensor",
+     "label": "MIDS-JTRS Link 16 terminal"
+    }
+   ]
+  },
+  "gbu31_production_rate_note.md": {
+   "platforms": [
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Weapon/weapon_gbu31",
+     "attr": "production_rate_per_month",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "GBU-31 JDAM, production rate"
+    }
+   ]
+  },
+  "ale47_reload_capacity_note_f16c.md": {
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "DefensiveSystem/def_ale47",
+     "attr": "cartridge_capacity",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "AN/ALE-47 CMDS, cartridge capacity"
+    }
+   ]
+  },
+  "f110_afterburner_nozzle_wear_notice.md": {
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_f110_nozzle",
+     "attr": "inspection_interval_hours",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "General Electric F110-GE-100, afterburner fuel nozzle, inspection interval"
+    }
+   ]
+  },
+  "gbu39_fuze_arming_device_note.md": {
+   "platforms": [
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_gbu39_arming",
+     "attr": "acceptance_tolerance_pct",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "GBU-39 Small Diameter Bomb, arming device, acceptance tolerance"
+    }
+   ]
+  },
+  "sniper_atp_gimbal_cooling_note.md": {
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_sniper_gimbal",
+     "attr": "thermal_margin_c",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "AN/AAQ-33 Sniper Advanced Targeting Pod, sensor-head gimbal, cooling margin"
+    }
+   ]
+  },
+  "aim9x_wing_fin_actuator_note.md": {
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_aim9x_actuator",
+     "attr": "mtbf_hours",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "AIM-9X Sidewinder Block II, wing/fin actuator, mean time between failures"
+    }
+   ]
+  },
+  "su57_mtow_weight_growth_note.md": {
+   "platforms": [
+    "su_57_felon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Airframe/su_57_felon",
+     "attr": "empty_weight_kg",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "Su-57 Felon Airframe, empty weight"
+    }
+   ]
+  },
+  "su57_internal_fuel_capacity_note.md": {
+   "platforms": [
+    "su_57_felon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Airframe/su_57_felon",
+     "attr": "internal_fuel_kg",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "Su-57 Felon Airframe, internal fuel"
+    }
+   ]
+  },
+  "su57_production_schedule_bulletin.md": {
+   "platforms": [
+    "su_57_felon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Program/su_57_felon",
+     "attr": "production_rate_per_year",
+     "verdict": "matches",
+     "claim": "measure",
+     "label": "Su-57 Felon Program, production rate"
+    },
+    {
+     "kind": "update",
+     "element": "Program/su_57_felon",
+     "attr": "units_produced",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "Su-57 Felon Program, production aircraft delivered"
+    }
+   ]
+  },
+  "su57_weapons_management_forum_note.md": {
+   "platforms": [
+    "su_57_felon"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "al41f1_afterburner_reliability_bulletin.md": {
+   "platforms": [
+    "su_57_felon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Engine/saturn_al_41f1",
+     "attr": "thrust_per_engine_kn",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "Saturn AL-41F1, maximum thrust per engine"
+    }
+   ]
+  },
+  "ols51_40e_irst_detection_range_claim.md": {
+   "platforms": [
+    "su_57_felon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Sensor/sensor_51_40e",
+     "attr": "detection_range_km",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "51-40E IRST/EO system, detection range"
+    }
+   ]
+  },
+  "app50_dispenser_capacity_note_su57.md": {
+   "platforms": [
+    "su_57_felon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "DefensiveSystem/def_app50",
+     "attr": "cartridge_capacity",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "APP-50 dispenser family, cartridge capacity"
+    }
+   ]
+  },
+  "kh38m_seeker_variant_note.md": {
+   "platforms": [
+    "su_57_felon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Weapon/weapon_kh38",
+     "attr": "seeker_variants",
+     "verdict": "adds",
+     "claim": "measure",
+     "label": "Kh-38M, seeker variants"
+    }
+   ]
+  },
+  "r77_production_rate_note.md": {
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Weapon/weapon_r77m",
+     "attr": "production_rate_per_month",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "R-77-1 (RVV-SD), production rate"
+    }
+   ]
+  },
+  "al41f1_turbine_blade_coating_wear_note.md": {
+   "platforms": [
+    "su_57_felon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_al41f1_blades",
+     "attr": "inspection_interval_hours",
+     "verdict": "outside",
+     "claim": "measure",
+     "label": "Saturn AL-41F1, first-stage turbine blades, inspection interval"
+    }
+   ]
+  },
+  "ols51_40e_cooling_system_note.md": {
+   "platforms": [
+    "su_57_felon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_51_40e_cooling",
+     "attr": "thermal_margin_c",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "51-40E IRST/EO system, sensor-head cooling, cooling margin"
+    }
+   ]
+  },
+  "kh38m_datalink_antenna_note.md": {
+   "platforms": [
+    "su_57_felon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_kh38_datalink",
+     "attr": "acceptance_tolerance_pct",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "Kh-38M, datalink antenna, acceptance tolerance"
+    }
+   ]
+  },
+  "r37m_control_fin_actuator_note.md": {
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "new",
+     "element": "new:control-fin actuator",
+     "attr": null,
+     "verdict": "no_model",
+     "claim": "new_component",
+     "label": "control-fin actuator"
+    }
+   ]
+  },
+  "l402_himalayas_antenna_element_fault_note.md": {
+   "platforms": [
+    "su_57_felon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_l402_antenna",
+     "attr": "mtbf_hours",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "L402 Himalayas, antenna element, mean time between failures"
+    }
+   ]
+  },
+  "su35s_landing_gear_brake_life_bulletin.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "su35s_delivery_schedule_bulletin.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Program/su_35s_flanker_e",
+     "attr": "production_rate_per_year",
+     "verdict": "matches",
+     "claim": "measure",
+     "label": "Su-35S Flanker-E Program, production rate"
+    }
+   ]
+  },
+  "su35s_internal_fuel_capacity_note.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Airframe/su_35s_flanker_e",
+     "attr": "internal_fuel_kg",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "Su-35S Flanker-E Airframe, internal fuel"
+    }
+   ]
+  },
+  "al41f1s_thrust_output_revision.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Engine/saturn_al_41f1s",
+     "attr": "thrust_per_engine_kn",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "Saturn AL-41F1S, maximum thrust per engine"
+    }
+   ]
+  },
+  "ols35_irst_detection_range_claim.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Sensor/sensor_ols35",
+     "attr": "detection_range_km",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "OLS-35 IRST/EO system, detection range"
+    }
+   ]
+  },
+  "app50_dispenser_capacity_note_su35s.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "DefensiveSystem/def_app50",
+     "attr": "cartridge_capacity",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "APP-50 dispenser family, cartridge capacity"
+    }
+   ]
+  },
+  "r73_environmental_qualification_note.md": {
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Weapon/weapon_r73",
+     "attr": "range_km",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "R-73 (AA-11 Archer), range"
+    }
+   ]
+  },
+  "r37m_production_rate_note_su35s.md": {
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Weapon/weapon_r37m",
+     "attr": "production_rate_per_month",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "R-37M, production rate"
+    }
+   ]
+  },
+  "al41f1s_fuel_pump_wear_notice.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_al41f1s_pump",
+     "attr": "inspection_interval_hours",
+     "verdict": "outside",
+     "claim": "measure",
+     "label": "Saturn AL-41F1S, high-pressure fuel pump, inspection interval"
+    }
+   ]
+  },
+  "ols35_gimbal_fault_note.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_ols35_gimbal",
+     "attr": "mtbf_hours",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "OLS-35 IRST/EO system, gimbal drive, mean time between failures"
+    }
+   ]
+  },
+  "khibiny_cooling_unit_note.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "new",
+     "element": "new:power amplifier cooling unit",
+     "attr": null,
+     "verdict": "no_model",
+     "claim": "new_component",
+     "label": "power amplifier cooling unit"
+    }
+   ]
+  },
+  "r77_control_fin_actuator_note.md": {
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_r77_actuator",
+     "attr": "mtbf_hours",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "R-77-1 (RVV-SD), control-fin actuator, mean time between failures"
+    }
+   ]
+  },
+  "r37m_thermal_battery_advisory.md": {
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_r37m_battery",
+     "attr": "shelf_life_years",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "R-37M, thermal battery, shelf life"
+    }
+   ]
+  },
+  "j20_mtow_weight_revision_note.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Airframe/j_20_mighty_dragon",
+     "attr": "empty_weight_kg",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "J-20 Mighty Dragon Airframe, empty weight"
+    }
+   ]
+  },
+  "j20_production_rate_increase_note.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Program/j_20_mighty_dragon",
+     "attr": "production_rate_per_year",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "J-20 Mighty Dragon Program, production rate"
+    }
+   ]
+  },
+  "j20_internal_fuel_capacity_note.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "attention",
+     "element": "Airframe/j_20_mighty_dragon",
+     "attr": "internal_fuel_kg",
+     "verdict": "far",
+     "claim": "measure",
+     "label": "J-20 Mighty Dragon Airframe, internal fuel"
+    }
+   ]
+  },
+  "j20_pl21_new_weapon_claim.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "new",
+     "element": "new:PL-21",
+     "attr": null,
+     "verdict": "no_model",
+     "claim": "new_weapon",
+     "label": "PL-21"
+    }
+   ]
+  },
+  "ws15_afterburner_reliability_bulletin.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "eots31_detection_range_claim.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Sensor/sensor_eots31",
+     "attr": "detection_range_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "EOTS-31 electro-optical/IRST system, detection range"
+    }
+   ]
+  },
+  "type8607_cooling_requirement_note.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "pl15_production_rate_note.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Weapon/weapon_pl15",
+     "attr": "production_rate_per_month",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "PL-15, production rate"
+    }
+   ]
+  },
+  "ws15_turbine_blade_coating_wear_note.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_ws15_blades",
+     "attr": "inspection_interval_hours",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "WS-15, first-stage turbine blades, inspection interval"
+    }
+   ]
+  },
+  "eots31_gimbal_assembly_note.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_eots31_gimbal",
+     "attr": "mtbf_hours",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "EOTS-31 electro-optical/IRST system, gimbal drive, mean time between failures"
+    }
+   ]
+  },
+  "pl21_datalink_antenna_note.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "new",
+     "element": "new:datalink antenna",
+     "attr": null,
+     "verdict": "no_model",
+     "claim": "new_component",
+     "label": "datalink antenna"
+    }
+   ]
+  },
+  "bmkz_cartridge_ejector_note_j20.md": {
+   "platforms": [
+    "j_20_mighty_dragon",
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "new",
+     "element": "new:cartridge ejector mechanism",
+     "attr": null,
+     "verdict": "no_model",
+     "claim": "new_component",
+     "label": "cartridge ejector mechanism"
+    }
+   ]
+  },
+  "pl10_thermal_battery_advisory.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_pl10_battery",
+     "attr": "shelf_life_years",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "PL-10, thermal battery, shelf life"
+    }
+   ]
+  },
+  "type8607_processor_module_note.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_j20ews_processor",
+     "attr": "mtbf_hours",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "Type 8607 Integrated EW Suite, processor module, mean time between failures"
+    }
+   ]
+  },
+  "jf17_mtow_weight_revision_note.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Airframe/jf_17_block_3_thunder",
+     "attr": "empty_weight_kg",
+     "verdict": "outside",
+     "claim": "measure",
+     "label": "JF-17 Block 3 Thunder Airframe, empty weight"
+    }
+   ]
+  },
+  "jf17_block3_delivery_schedule_update.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Program/jf_17_block_3_thunder",
+     "attr": "production_rate_per_year",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "JF-17 Block 3 Thunder Program, production rate"
+    }
+   ]
+  },
+  "jf17_landing_gear_life_bulletin.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "jf17_internal_fuel_capacity_note.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Airframe/jf_17_block_3_thunder",
+     "attr": "internal_fuel_kg",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "JF-17 Block 3 Thunder Airframe, internal fuel"
+    }
+   ]
+  },
+  "rd93_thrust_output_revision.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Engine/klimov_rd_93",
+     "attr": "thrust_per_engine_kn",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "Klimov RD-93, maximum thrust per engine"
+    }
+   ]
+  },
+  "klj7a_air_to_ground_mode_note.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "RadarSystem/klj_7a",
+     "attr": "modes",
+     "verdict": "adds",
+     "claim": "measure",
+     "label": "KLJ-7A, radar modes"
+    }
+   ]
+  },
+  "jf17_hmcs_integration_note.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "new",
+     "element": "new:JF-17 helmet-mounted cueing system",
+     "attr": null,
+     "verdict": "no_model",
+     "claim": "new_sensor",
+     "label": "JF-17 helmet-mounted cueing system"
+    }
+   ]
+  },
+  "bmkz_reload_capacity_note_jf17.md": {
+   "platforms": [
+    "jf_17_block_3_thunder",
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "DefensiveSystem/def_bmkz",
+     "attr": "cartridge_capacity",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "BM/KZ dispenser series, cartridge capacity"
+    }
+   ]
+  },
+  "sd10_production_rate_note.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Weapon/weapon_sd10",
+     "attr": "production_rate_per_month",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "SD-10 (PL-12 export), production rate"
+    }
+   ]
+  },
+  "rd93_bleed_air_valve_fault_note.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_rd93_bleed",
+     "attr": "inspection_interval_hours",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "Klimov RD-93, bleed air valve, inspection interval"
+    }
+   ]
+  },
+  "klj7a_tr_module_note.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_klj7a_trm",
+     "attr": "mtbf_hours",
+     "verdict": "outside",
+     "claim": "measure",
+     "label": "KLJ-7A, transmit/receive module, mean time between failures"
+    }
+   ]
+  },
+  "jf17_hmcs_display_processor_note.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "new",
+     "element": "new:display processor",
+     "attr": null,
+     "verdict": "no_model",
+     "claim": "new_component",
+     "label": "display processor"
+    }
+   ]
+  },
+  "kg600_power_amplifier_module_note.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_kg600_amplifier",
+     "attr": "mtbf_hours",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "KG600 jamming pod, power amplifier module, mean time between failures"
+    }
+   ]
+  },
+  "sd10_control_fin_actuator_note.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_sd10_actuator",
+     "attr": "acceptance_tolerance_pct",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "SD-10 (PL-12 export), control-fin actuator, acceptance tolerance"
+    }
+   ]
+  },
+  "pl5e_thermal_battery_advisory.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_pl5e_battery",
+     "attr": "shelf_life_years",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "PL-5E II, thermal battery, shelf life"
+    }
+   ]
+  },
+  "typhoon_mtow_weight_revision_note.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Airframe/eurofighter_typhoon",
+     "attr": "empty_weight_kg",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "Eurofighter Typhoon Airframe, empty weight"
+    }
+   ]
+  },
+  "typhoon_delivery_schedule_update.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Program/eurofighter_typhoon",
+     "attr": "production_rate_per_year",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "Eurofighter Typhoon Program, production rate"
+    }
+   ]
+  },
+  "typhoon_landing_gear_brake_life_bulletin.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "ej200_thrust_output_revision.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Engine/eurojet_ej200",
+     "attr": "thrust_per_engine_kn",
+     "verdict": "outside",
+     "claim": "measure",
+     "label": "Eurojet EJ200, maximum thrust per engine"
+    }
+   ]
+  },
+  "pirate_irst_detection_range_claim.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Sensor/sensor_pirate",
+     "attr": "detection_range_km",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "PIRATE IRST system, detection range"
+    }
+   ]
+  },
+  "striker2_hmd_integration_note.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "attention",
+     "element": "equipped_sensor:eurofighter_typhoon>sensor_striker2",
+     "attr": "integration_status",
+     "verdict": "regresses",
+     "claim": "sensor_status",
+     "label": "Striker II helmet-mounted display on the Eurofighter Typhoon, integration status"
+    }
+   ]
+  },
+  "captore_cooling_system_note.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "none",
+     "element": null,
+     "attr": null,
+     "verdict": "outside",
+     "claim": "outside"
+    }
+   ]
+  },
+  "asraam_production_rate_note.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Weapon/weapon_asraam",
+     "attr": "production_rate_per_month",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "MBDA ASRAAM, production rate"
+    }
+   ]
+  },
+  "ej200_turbine_blade_coating_wear_note.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_ej200_blades",
+     "attr": "inspection_interval_hours",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "Eurojet EJ200, first-stage turbine blades, inspection interval"
+    }
+   ]
+  },
+  "pirate_gimbal_assembly_note.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_pirate_gimbal",
+     "attr": "mtbf_hours",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "PIRATE IRST system, gimbal drive, mean time between failures"
+    }
+   ]
+  },
+  "striker2_display_processor_note.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_striker2_processor",
+     "attr": "acceptance_tolerance_pct",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "Striker II helmet-mounted display, display processor, acceptance tolerance"
+    }
+   ]
+  },
+  "meteor_datalink_antenna_note_typhoon.md": {
+   "platforms": [
+    "eurofighter_typhoon",
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_meteor_datalink",
+     "attr": "acceptance_tolerance_pct",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "MBDA Meteor, datalink antenna, acceptance tolerance"
+    }
+   ]
+  },
+  "asraam_wing_fin_actuator_note.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_asraam_actuator",
+     "attr": "mtbf_hours",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "MBDA ASRAAM, wing/fin actuator, mean time between failures"
+    }
+   ]
+  },
+  "praetorian_power_supply_unit_note.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_praetorian_psu",
+     "attr": "mtbf_hours",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "Praetorian DASS, power supply unit, mean time between failures"
+    }
+   ]
+  },
+  "rafale_mtow_weight_revision_note.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Airframe/dassault_rafale",
+     "attr": "empty_weight_kg",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "Dassault Rafale Airframe, empty weight"
+    }
+   ]
+  },
+  "rafale_delivery_schedule_update.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Program/dassault_rafale",
+     "attr": "production_rate_per_year",
+     "verdict": "matches",
+     "claim": "measure",
+     "label": "Dassault Rafale Program, production rate"
+    }
+   ]
+  },
+  "m88_2_afterburner_reliability_bulletin.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Engine/snecma_m88_2",
+     "attr": "thrust_per_engine_kn",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "Snecma M88-2, maximum thrust per engine"
+    }
+   ]
+  },
+  "osf_irst_detection_range_claim.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Sensor/sensor_osf",
+     "attr": "detection_range_km",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "OSF (Optronique Secteur Frontal), detection range"
+    }
+   ]
+  },
+  "rbe2aa_air_to_ground_mode_note.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "RadarSystem/rbe2_aa",
+     "attr": "modes",
+     "verdict": "adds",
+     "claim": "measure",
+     "label": "RBE2 AA, radar modes"
+    }
+   ]
+  },
+  "pdlng_targeting_pod_integration_note.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "new",
+     "element": "new:TALIOS targeting pod",
+     "attr": null,
+     "verdict": "no_model",
+     "claim": "new_sensor",
+     "label": "TALIOS targeting pod"
+    }
+   ]
+  },
+  "m88_2_fuel_pump_wear_notice.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_m88_pump",
+     "attr": "inspection_interval_hours",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "Snecma M88-2, high-pressure fuel pump, inspection interval"
+    }
+   ]
+  },
+  "osf_cooling_system_note.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_osf_cooling",
+     "attr": "thermal_margin_c",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "OSF (Optronique Secteur Frontal), sensor-head cooling, cooling margin"
+    }
+   ]
+  },
+  "rbe2aa_tr_module_note.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_rbe2_trm",
+     "attr": "mtbf_hours",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "RBE2 AA, transmit/receive module, mean time between failures"
+    }
+   ]
+  },
+  "mica_datalink_antenna_note.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "Component/cmp_mica_datalink",
+     "attr": "acceptance_tolerance_pct",
+     "verdict": "within",
+     "claim": "measure",
+     "label": "MBDA MICA, datalink antenna, acceptance tolerance"
+    }
+   ]
+  },
+  "spectra_antenna_element_note.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Component/cmp_spectra_antenna",
+     "attr": "mtbf_hours",
+     "verdict": "expands",
+     "claim": "measure",
+     "label": "SPECTRA, antenna element, mean time between failures"
+    }
+   ]
+  },
+  "f35a_internal_loadout_note.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "carries_weapon:f_35a_lightning_ii>weapon_aim120c7",
+     "attr": null,
+     "verdict": "same,differs",
+     "claim": "carries",
+     "label": "F-35A Lightning II carries AIM-120C-7 AMRAAM"
+    }
+   ]
+  },
+  "f16_aim260_integration_progress.md": {
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "new",
+     "element": "new:AIM-260 JATM",
+     "attr": null,
+     "verdict": "no_model",
+     "claim": "new_weapon",
+     "label": "AIM-260 JATM"
+    }
+   ]
+  },
+  "su35s_r37m_integration_note.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "attention",
+     "element": "carries_weapon:su_35s_flanker_e>weapon_r37m",
+     "attr": null,
+     "verdict": "regresses",
+     "claim": "carries",
+     "label": "Su-35S Flanker-E carries R-37M"
+    }
+   ]
+  },
+  "j20_pl15_side_bay_loadout.md": {
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "carries_weapon:j_20_mighty_dragon>weapon_pl15",
+     "attr": null,
+     "verdict": "same,differs",
+     "claim": "carries",
+     "label": "J-20 Mighty Dragon carries PL-15"
+    },
+    {
+     "kind": "validate",
+     "element": "carries_weapon:j_20_mighty_dragon>weapon_pl10",
+     "attr": null,
+     "verdict": "same,matches",
+     "claim": "carries",
+     "label": "J-20 Mighty Dragon carries PL-10"
+    }
+   ]
+  },
+  "rafale_meteor_loadout_note.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "carries_weapon:dassault_rafale>weapon_meteor",
+     "attr": null,
+     "verdict": "same,differs",
+     "claim": "carries",
+     "label": "Dassault Rafale carries MBDA Meteor"
+    }
+   ]
+  },
+  "typhoon_meteor_loadout_check.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "carries_weapon:eurofighter_typhoon>weapon_meteor",
+     "attr": null,
+     "verdict": "same,matches",
+     "claim": "carries",
+     "label": "Eurofighter Typhoon carries MBDA Meteor"
+    },
+    {
+     "kind": "validate",
+     "element": "carries_weapon:eurofighter_typhoon>weapon_asraam",
+     "attr": null,
+     "verdict": "same,matches",
+     "claim": "carries",
+     "label": "Eurofighter Typhoon carries MBDA ASRAAM"
+    }
+   ]
+  },
+  "egypt_su35s_delivery_status.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "attention",
+     "element": "Operators/su_35s_flanker_e;Country/country_egypt",
+     "attr": null,
+     "verdict": "attention",
+     "claim": "attention",
+     "label": "Is Egypt a current Su-35S operator, given that no delivered airframe is confirmed?"
+    }
+   ]
+  },
+  "indonesia_rafale_deliveries.md": {
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "operated_by:dassault_rafale>country_indonesia",
+     "attr": "quantity_est",
+     "verdict": "differs",
+     "claim": "operator",
+     "label": "Dassault Rafale operated by Indonesia"
+    }
+   ]
+  },
+  "poland_f35_deliveries.md": {
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "operated_by:f_35a_lightning_ii>country_poland",
+     "attr": "quantity_est",
+     "verdict": "matches",
+     "claim": "operator",
+     "label": "F-35A Lightning II operated by Poland"
+    }
+   ]
+  },
+  "iran_su35s_deliveries.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "attention",
+     "element": "Operators/su_35s_flanker_e;Country/country_iran",
+     "attr": null,
+     "verdict": "attention",
+     "claim": "attention",
+     "label": "Does the Iranian Su-35S entry count aircraft ordered or aircraft delivered?"
+    }
+   ]
+  },
+  "azerbaijan_jf17_contract.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "new",
+     "element": "new:Azerbaijan",
+     "attr": null,
+     "verdict": "no_model",
+     "claim": "new_operator",
+     "label": "Azerbaijan"
+    }
+   ]
+  },
+  "su57_deliveries_tracker.md": {
+   "platforms": [
+    "su_57_felon"
+   ],
+   "expected": [
+    {
+     "kind": "update",
+     "element": "Program/su_57_felon",
+     "attr": "units_produced",
+     "verdict": "differs",
+     "claim": "measure",
+     "label": "Su-57 Felon Program, production aircraft delivered"
+    }
+   ]
+  },
+  "f16_apg83_retrofit_note.md": {
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "expected": [
+    {
+     "kind": "new",
+     "element": "new:AN/APG-83 SABR",
+     "attr": null,
+     "verdict": "no_model",
+     "claim": "new_radar",
+     "label": "AN/APG-83 SABR"
+    }
+   ]
+  },
+  "su35se_algeria_variant_note.md": {
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "expected": [
+    {
+     "kind": "attention",
+     "element": "Operators/su_35s_flanker_e;Country/country_algeria",
+     "attr": null,
+     "verdict": "attention",
+     "claim": "attention",
+     "label": "Are the Algerian aircraft the Su-35S, or an export Su-35SE variant the model does not hold?"
+    }
+   ]
+  },
+  "f22a_loadout_confirmation.md": {
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "expected": [
+    {
+     "kind": "validate",
+     "element": "carries_weapon:f_22a_raptor>weapon_aim120c7",
+     "attr": null,
+     "verdict": "same,matches",
+     "claim": "carries",
+     "label": "F-22A Raptor carries AIM-120C-7 AMRAAM"
+    },
+    {
+     "kind": "validate",
+     "element": "carries_weapon:f_22a_raptor>weapon_aim9x",
+     "attr": null,
+     "verdict": "same,matches",
+     "claim": "carries",
+     "label": "F-22A Raptor carries AIM-9X Sidewinder Block II"
+    }
+   ]
+  },
+  "jf17_pl15e_integration.md": {
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "expected": [
+    {
+     "kind": "new",
+     "element": "carries_weapon:jf_17_block_3_thunder>weapon_pl15",
+     "attr": null,
+     "verdict": "no_model",
+     "claim": "carries",
+     "label": "JF-17 Block 3 Thunder carries PL-15"
+    }
+   ]
+  },
+  "turkey_typhoon_contract.md": {
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "expected": [
+    {
+     "kind": "new",
+     "element": "operated_by:eurofighter_typhoon>country_turkey",
+     "attr": null,
+     "verdict": "no_model",
+     "claim": "operator",
+     "label": "Eurofighter Typhoon operated by Turkey"
+    }
+   ]
+  }
+ },
+ "conflicts": [
+  {
+   "element": "DefensiveSystem/def_ale47",
+   "attr": "cartridge_capacity",
+   "documents": [
+    "ale47_chaff_flare_capacity_revision_f35a.md",
+    "ale47_reload_capacity_note_f16c.md"
+   ],
+   "values": [
+    [
+     34.0,
+     34.0
+    ],
+    [
+     45.0,
+     45.0
+    ]
+   ]
+  },
+  {
+   "element": "Program/su_57_felon",
+   "attr": "units_produced",
+   "documents": [
+    "su57_production_schedule_bulletin.md",
+    "su57_deliveries_tracker.md"
+   ],
+   "values": [
+    [
+     38.0,
+     38.0
+    ],
+    [
+     28.0,
+     28.0
+    ]
+   ]
+  }
+ ]
+}

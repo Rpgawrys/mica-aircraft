@@ -1,0 +1,4144 @@
+{
+ "vertices": {
+  "Platform": [
+   {
+    "node_type": "Platform",
+    "name": "F-22A Raptor",
+    "manufacturer": "Lockheed Martin",
+    "origin_country": "USA",
+    "generation": "5",
+    "role": "Air Superiority",
+    "_key": "f_22a_raptor",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Platform",
+    "name": "F-35A Lightning II",
+    "manufacturer": "Lockheed Martin",
+    "origin_country": "USA",
+    "generation": "5",
+    "role": "Multirole",
+    "_key": "f_35a_lightning_ii",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Platform",
+    "name": "F-16C Fighting Falcon",
+    "manufacturer": "Lockheed Martin",
+    "origin_country": "USA",
+    "generation": "4",
+    "role": "Multirole",
+    "_key": "f_16c_fighting_falcon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Platform",
+    "name": "Su-57 Felon",
+    "manufacturer": "Sukhoi",
+    "origin_country": "Russia",
+    "generation": "5",
+    "role": "Multirole",
+    "_key": "su_57_felon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Platform",
+    "name": "Su-35S Flanker-E",
+    "manufacturer": "Sukhoi",
+    "origin_country": "Russia",
+    "generation": "4++",
+    "role": "Air Superiority",
+    "_key": "su_35s_flanker_e",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Platform",
+    "name": "J-20 Mighty Dragon",
+    "manufacturer": "Chengdu",
+    "origin_country": "China",
+    "generation": "5",
+    "role": "Air Superiority",
+    "_key": "j_20_mighty_dragon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Platform",
+    "name": "JF-17 Block 3 Thunder",
+    "manufacturer": "CAC/PAC",
+    "origin_country": "China/Pakistan",
+    "generation": "4.5",
+    "role": "Multirole",
+    "_key": "jf_17_block_3_thunder",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Platform",
+    "name": "Eurofighter Typhoon",
+    "manufacturer": "Eurofighter",
+    "origin_country": "Europe",
+    "generation": "4.5",
+    "role": "Multirole",
+    "_key": "eurofighter_typhoon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Platform",
+    "name": "Dassault Rafale",
+    "manufacturer": "Dassault",
+    "origin_country": "France",
+    "generation": "4.5",
+    "role": "Multirole",
+    "_key": "dassault_rafale",
+    "provenance": "baseline_csv"
+   }
+  ],
+  "Performance": [
+   {
+    "node_type": "Performance",
+    "platform": "F-22A Raptor",
+    "cruise_speed_kmh": 1060,
+    "supercruise_kmh": 1810,
+    "supercruise_capable": true,
+    "service_ceiling_m": 15000,
+    "ferry_range_km": 3330,
+    "max_speed_kmh_nominal": 2130,
+    "max_speed_kmh_min": 2023.5,
+    "max_speed_kmh_max": 2236.5,
+    "combat_radius_km_nominal": 759,
+    "combat_radius_km_min": 683.1,
+    "combat_radius_km_max": 834.9,
+    "_key": "f_22a_raptor",
+    "provenance": "baseline_csv",
+    "cruise_speed_kmh_min": 1007,
+    "cruise_speed_kmh_max": 1113,
+    "service_ceiling_m_min": 14400,
+    "service_ceiling_m_max": 15600,
+    "ferry_range_km_min": 3064,
+    "ferry_range_km_max": 3596
+   },
+   {
+    "node_type": "Performance",
+    "platform": "F-35A Lightning II",
+    "cruise_speed_kmh": 1050,
+    "supercruise_kmh": 0,
+    "supercruise_capable": false,
+    "service_ceiling_m": 15240,
+    "ferry_range_km": 2800,
+    "max_speed_kmh_nominal": 1960,
+    "max_speed_kmh_min": 1862.0,
+    "max_speed_kmh_max": 2058.0,
+    "combat_radius_km_nominal": 1093,
+    "combat_radius_km_min": 983.7,
+    "combat_radius_km_max": 1202.3,
+    "_key": "f_35a_lightning_ii",
+    "provenance": "baseline_csv",
+    "cruise_speed_kmh_min": 998,
+    "cruise_speed_kmh_max": 1102,
+    "service_ceiling_m_min": 14630,
+    "service_ceiling_m_max": 15850,
+    "ferry_range_km_min": 2576,
+    "ferry_range_km_max": 3024
+   },
+   {
+    "node_type": "Performance",
+    "platform": "F-16C Fighting Falcon",
+    "cruise_speed_kmh": 900,
+    "supercruise_kmh": 0,
+    "supercruise_capable": false,
+    "service_ceiling_m": 15240,
+    "ferry_range_km": 4220,
+    "max_speed_kmh_nominal": 2120,
+    "max_speed_kmh_min": 2014.0,
+    "max_speed_kmh_max": 2226.0,
+    "combat_radius_km_nominal": 550,
+    "combat_radius_km_min": 495.0,
+    "combat_radius_km_max": 605.0,
+    "_key": "f_16c_fighting_falcon",
+    "provenance": "baseline_csv",
+    "cruise_speed_kmh_min": 855,
+    "cruise_speed_kmh_max": 945,
+    "service_ceiling_m_min": 14630,
+    "service_ceiling_m_max": 15850,
+    "ferry_range_km_min": 3882,
+    "ferry_range_km_max": 4558
+   },
+   {
+    "node_type": "Performance",
+    "platform": "Su-57 Felon",
+    "cruise_speed_kmh": 1100,
+    "supercruise_kmh": 1400,
+    "supercruise_capable": true,
+    "service_ceiling_m": 20000,
+    "ferry_range_km": 3500,
+    "max_speed_kmh_nominal": 2135,
+    "max_speed_kmh_min": 2028.25,
+    "max_speed_kmh_max": 2241.75,
+    "combat_radius_km_nominal": 1500,
+    "combat_radius_km_min": 1350.0,
+    "combat_radius_km_max": 1650.0,
+    "_key": "su_57_felon",
+    "provenance": "baseline_csv",
+    "cruise_speed_kmh_min": 1045,
+    "cruise_speed_kmh_max": 1155,
+    "service_ceiling_m_min": 19200,
+    "service_ceiling_m_max": 20800,
+    "ferry_range_km_min": 3220,
+    "ferry_range_km_max": 3780
+   },
+   {
+    "node_type": "Performance",
+    "platform": "Su-35S Flanker-E",
+    "cruise_speed_kmh": 980,
+    "supercruise_kmh": 0,
+    "supercruise_capable": false,
+    "service_ceiling_m": 18000,
+    "ferry_range_km": 4500,
+    "max_speed_kmh_nominal": 2500,
+    "max_speed_kmh_min": 2375.0,
+    "max_speed_kmh_max": 2625.0,
+    "combat_radius_km_nominal": 1600,
+    "combat_radius_km_min": 1440.0,
+    "combat_radius_km_max": 1760.0,
+    "_key": "su_35s_flanker_e",
+    "provenance": "baseline_csv",
+    "cruise_speed_kmh_min": 931,
+    "cruise_speed_kmh_max": 1029,
+    "service_ceiling_m_min": 17280,
+    "service_ceiling_m_max": 18720,
+    "ferry_range_km_min": 4140,
+    "ferry_range_km_max": 4860
+   },
+   {
+    "node_type": "Performance",
+    "platform": "J-20 Mighty Dragon",
+    "cruise_speed_kmh": 1050,
+    "supercruise_kmh": 0,
+    "supercruise_capable": true,
+    "service_ceiling_m": 20000,
+    "ferry_range_km": 5500,
+    "max_speed_kmh_nominal": 2100,
+    "max_speed_kmh_min": 1995.0,
+    "max_speed_kmh_max": 2205.0,
+    "combat_radius_km_nominal": 1100,
+    "combat_radius_km_min": 990.0,
+    "combat_radius_km_max": 1210.0,
+    "_key": "j_20_mighty_dragon",
+    "provenance": "baseline_csv",
+    "cruise_speed_kmh_min": 998,
+    "cruise_speed_kmh_max": 1102,
+    "service_ceiling_m_min": 19200,
+    "service_ceiling_m_max": 20800,
+    "ferry_range_km_min": 5060,
+    "ferry_range_km_max": 5940
+   },
+   {
+    "node_type": "Performance",
+    "platform": "JF-17 Block 3 Thunder",
+    "cruise_speed_kmh": 880,
+    "supercruise_kmh": 0,
+    "supercruise_capable": false,
+    "service_ceiling_m": 16920,
+    "ferry_range_km": 3482,
+    "max_speed_kmh_nominal": 1960,
+    "max_speed_kmh_min": 1862.0,
+    "max_speed_kmh_max": 2058.0,
+    "combat_radius_km_nominal": 1352,
+    "combat_radius_km_min": 1216.8,
+    "combat_radius_km_max": 1487.2,
+    "_key": "jf_17_block_3_thunder",
+    "provenance": "baseline_csv",
+    "cruise_speed_kmh_min": 836,
+    "cruise_speed_kmh_max": 924,
+    "service_ceiling_m_min": 16243,
+    "service_ceiling_m_max": 17597,
+    "ferry_range_km_min": 3203,
+    "ferry_range_km_max": 3761
+   },
+   {
+    "node_type": "Performance",
+    "platform": "Eurofighter Typhoon",
+    "cruise_speed_kmh": 1000,
+    "supercruise_kmh": 1530,
+    "supercruise_capable": true,
+    "service_ceiling_m": 19812,
+    "ferry_range_km": 3790,
+    "max_speed_kmh_nominal": 2495,
+    "max_speed_kmh_min": 2370.25,
+    "max_speed_kmh_max": 2619.75,
+    "combat_radius_km_nominal": 1389,
+    "combat_radius_km_min": 1250.1,
+    "combat_radius_km_max": 1527.9,
+    "_key": "eurofighter_typhoon",
+    "provenance": "baseline_csv",
+    "cruise_speed_kmh_min": 950,
+    "cruise_speed_kmh_max": 1050,
+    "service_ceiling_m_min": 19020,
+    "service_ceiling_m_max": 20604,
+    "ferry_range_km_min": 3487,
+    "ferry_range_km_max": 4093
+   },
+   {
+    "node_type": "Performance",
+    "platform": "Dassault Rafale",
+    "cruise_speed_kmh": 980,
+    "supercruise_kmh": 0,
+    "supercruise_capable": false,
+    "service_ceiling_m": 15835,
+    "ferry_range_km": 3700,
+    "max_speed_kmh_nominal": 1912,
+    "max_speed_kmh_min": 1816.4,
+    "max_speed_kmh_max": 2007.6,
+    "combat_radius_km_nominal": 1850,
+    "combat_radius_km_min": 1665.0,
+    "combat_radius_km_max": 2035.0,
+    "_key": "dassault_rafale",
+    "provenance": "baseline_csv",
+    "cruise_speed_kmh_min": 931,
+    "cruise_speed_kmh_max": 1029,
+    "service_ceiling_m_min": 15202,
+    "service_ceiling_m_max": 16468,
+    "ferry_range_km_min": 3404,
+    "ferry_range_km_max": 3996
+   }
+  ],
+  "Signature": [
+   {
+    "node_type": "Signature",
+    "platform": "F-22A Raptor",
+    "rcs_m2_nominal": 0.0001,
+    "rcs_m2_min": 8.5e-05,
+    "rcs_m2_max": 0.000115,
+    "_key": "f_22a_raptor",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Signature",
+    "platform": "F-35A Lightning II",
+    "rcs_m2_nominal": 0.005,
+    "rcs_m2_min": 0.00425,
+    "rcs_m2_max": 0.00575,
+    "_key": "f_35a_lightning_ii",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Signature",
+    "platform": "F-16C Fighting Falcon",
+    "rcs_m2_nominal": 5.0,
+    "rcs_m2_min": 4.25,
+    "rcs_m2_max": 5.75,
+    "_key": "f_16c_fighting_falcon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Signature",
+    "platform": "Su-57 Felon",
+    "rcs_m2_nominal": 0.3,
+    "rcs_m2_min": 0.255,
+    "rcs_m2_max": 0.345,
+    "_key": "su_57_felon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Signature",
+    "platform": "Su-35S Flanker-E",
+    "rcs_m2_nominal": 3.0,
+    "rcs_m2_min": 2.55,
+    "rcs_m2_max": 3.45,
+    "_key": "su_35s_flanker_e",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Signature",
+    "platform": "J-20 Mighty Dragon",
+    "rcs_m2_nominal": 0.01,
+    "rcs_m2_min": 0.0085,
+    "rcs_m2_max": 0.0115,
+    "_key": "j_20_mighty_dragon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Signature",
+    "platform": "JF-17 Block 3 Thunder",
+    "rcs_m2_nominal": 3.0,
+    "rcs_m2_min": 2.55,
+    "rcs_m2_max": 3.45,
+    "_key": "jf_17_block_3_thunder",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Signature",
+    "platform": "Eurofighter Typhoon",
+    "rcs_m2_nominal": 1.0,
+    "rcs_m2_min": 0.85,
+    "rcs_m2_max": 1.15,
+    "_key": "eurofighter_typhoon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Signature",
+    "platform": "Dassault Rafale",
+    "rcs_m2_nominal": 1.0,
+    "rcs_m2_min": 0.85,
+    "rcs_m2_max": 1.15,
+    "_key": "dassault_rafale",
+    "provenance": "baseline_csv"
+   }
+  ],
+  "Airframe": [
+   {
+    "node_type": "Airframe",
+    "platform": "F-22A Raptor",
+    "empty_weight_kg": 19700,
+    "mtow_kg": 38000,
+    "hardpoints": 12,
+    "max_weapon_load_kg": 5000,
+    "internal_weapons_bay": true,
+    "internal_fuel_kg": 8200,
+    "fuel_consumption_cruise_kg_h": 4100,
+    "_key": "f_22a_raptor",
+    "provenance": "baseline_csv",
+    "empty_weight_kg_min": 19109,
+    "empty_weight_kg_max": 20291,
+    "mtow_kg_min": 37240,
+    "mtow_kg_max": 38760,
+    "internal_fuel_kg_min": 7954,
+    "internal_fuel_kg_max": 8446,
+    "max_weapon_load_kg_min": 4750,
+    "max_weapon_load_kg_max": 5250,
+    "fuel_consumption_cruise_kg_h_min": 3772,
+    "fuel_consumption_cruise_kg_h_max": 4428
+   },
+   {
+    "node_type": "Airframe",
+    "platform": "F-35A Lightning II",
+    "empty_weight_kg": 13170,
+    "mtow_kg": 31800,
+    "hardpoints": 10,
+    "max_weapon_load_kg": 10000,
+    "internal_weapons_bay": true,
+    "internal_fuel_kg": 8278,
+    "fuel_consumption_cruise_kg_h": 2800,
+    "_key": "f_35a_lightning_ii",
+    "provenance": "baseline_csv",
+    "empty_weight_kg_min": 12775,
+    "empty_weight_kg_max": 13565,
+    "mtow_kg_min": 31164,
+    "mtow_kg_max": 32436,
+    "internal_fuel_kg_min": 8030,
+    "internal_fuel_kg_max": 8526,
+    "max_weapon_load_kg_min": 9500,
+    "max_weapon_load_kg_max": 10500,
+    "fuel_consumption_cruise_kg_h_min": 2576,
+    "fuel_consumption_cruise_kg_h_max": 3024
+   },
+   {
+    "node_type": "Airframe",
+    "platform": "F-16C Fighting Falcon",
+    "empty_weight_kg": 8570,
+    "mtow_kg": 21772,
+    "hardpoints": 9,
+    "max_weapon_load_kg": 7700,
+    "internal_weapons_bay": false,
+    "internal_fuel_kg": 3175,
+    "fuel_consumption_cruise_kg_h": 2500,
+    "_key": "f_16c_fighting_falcon",
+    "provenance": "baseline_csv",
+    "empty_weight_kg_min": 8313,
+    "empty_weight_kg_max": 8827,
+    "mtow_kg_min": 21337,
+    "mtow_kg_max": 22207,
+    "internal_fuel_kg_min": 3080,
+    "internal_fuel_kg_max": 3270,
+    "max_weapon_load_kg_min": 7315,
+    "max_weapon_load_kg_max": 8085,
+    "fuel_consumption_cruise_kg_h_min": 2300,
+    "fuel_consumption_cruise_kg_h_max": 2700
+   },
+   {
+    "node_type": "Airframe",
+    "platform": "Su-57 Felon",
+    "empty_weight_kg": 18000,
+    "mtow_kg": 35000,
+    "hardpoints": 12,
+    "max_weapon_load_kg": 7400,
+    "internal_weapons_bay": true,
+    "internal_fuel_kg": 10300,
+    "fuel_consumption_cruise_kg_h": 3500,
+    "_key": "su_57_felon",
+    "provenance": "baseline_csv",
+    "empty_weight_kg_min": 17460,
+    "empty_weight_kg_max": 18540,
+    "mtow_kg_min": 34300,
+    "mtow_kg_max": 35700,
+    "internal_fuel_kg_min": 9991,
+    "internal_fuel_kg_max": 10609,
+    "max_weapon_load_kg_min": 7030,
+    "max_weapon_load_kg_max": 7770,
+    "fuel_consumption_cruise_kg_h_min": 3220,
+    "fuel_consumption_cruise_kg_h_max": 3780
+   },
+   {
+    "node_type": "Airframe",
+    "platform": "Su-35S Flanker-E",
+    "empty_weight_kg": 18400,
+    "mtow_kg": 34500,
+    "hardpoints": 12,
+    "max_weapon_load_kg": 8000,
+    "internal_weapons_bay": false,
+    "internal_fuel_kg": 11500,
+    "fuel_consumption_cruise_kg_h": 3800,
+    "_key": "su_35s_flanker_e",
+    "provenance": "baseline_csv",
+    "empty_weight_kg_min": 17848,
+    "empty_weight_kg_max": 18952,
+    "mtow_kg_min": 33810,
+    "mtow_kg_max": 35190,
+    "internal_fuel_kg_min": 11155,
+    "internal_fuel_kg_max": 11845,
+    "max_weapon_load_kg_min": 7600,
+    "max_weapon_load_kg_max": 8400,
+    "fuel_consumption_cruise_kg_h_min": 3496,
+    "fuel_consumption_cruise_kg_h_max": 4104
+   },
+   {
+    "node_type": "Airframe",
+    "platform": "J-20 Mighty Dragon",
+    "empty_weight_kg": 17000,
+    "mtow_kg": 37000,
+    "hardpoints": 8,
+    "max_weapon_load_kg": 7500,
+    "internal_weapons_bay": true,
+    "internal_fuel_kg": 11000,
+    "fuel_consumption_cruise_kg_h": 3400,
+    "_key": "j_20_mighty_dragon",
+    "provenance": "baseline_csv",
+    "empty_weight_kg_min": 16490,
+    "empty_weight_kg_max": 17510,
+    "mtow_kg_min": 36260,
+    "mtow_kg_max": 37740,
+    "internal_fuel_kg_min": 10670,
+    "internal_fuel_kg_max": 11330,
+    "max_weapon_load_kg_min": 7125,
+    "max_weapon_load_kg_max": 7875,
+    "fuel_consumption_cruise_kg_h_min": 3128,
+    "fuel_consumption_cruise_kg_h_max": 3672
+   },
+   {
+    "node_type": "Airframe",
+    "platform": "JF-17 Block 3 Thunder",
+    "empty_weight_kg": 6586,
+    "mtow_kg": 12700,
+    "hardpoints": 7,
+    "max_weapon_load_kg": 3800,
+    "internal_weapons_bay": false,
+    "internal_fuel_kg": 2330,
+    "fuel_consumption_cruise_kg_h": 1800,
+    "_key": "jf_17_block_3_thunder",
+    "provenance": "baseline_csv",
+    "empty_weight_kg_min": 6388,
+    "empty_weight_kg_max": 6784,
+    "mtow_kg_min": 12446,
+    "mtow_kg_max": 12954,
+    "internal_fuel_kg_min": 2260,
+    "internal_fuel_kg_max": 2400,
+    "max_weapon_load_kg_min": 3610,
+    "max_weapon_load_kg_max": 3990,
+    "fuel_consumption_cruise_kg_h_min": 1656,
+    "fuel_consumption_cruise_kg_h_max": 1944
+   },
+   {
+    "node_type": "Airframe",
+    "platform": "Eurofighter Typhoon",
+    "empty_weight_kg": 11000,
+    "mtow_kg": 23500,
+    "hardpoints": 13,
+    "max_weapon_load_kg": 7500,
+    "internal_weapons_bay": false,
+    "internal_fuel_kg": 5000,
+    "fuel_consumption_cruise_kg_h": 2900,
+    "_key": "eurofighter_typhoon",
+    "provenance": "baseline_csv",
+    "empty_weight_kg_min": 10670,
+    "empty_weight_kg_max": 11330,
+    "mtow_kg_min": 23030,
+    "mtow_kg_max": 23970,
+    "internal_fuel_kg_min": 4850,
+    "internal_fuel_kg_max": 5150,
+    "max_weapon_load_kg_min": 7125,
+    "max_weapon_load_kg_max": 7875,
+    "fuel_consumption_cruise_kg_h_min": 2668,
+    "fuel_consumption_cruise_kg_h_max": 3132
+   },
+   {
+    "node_type": "Airframe",
+    "platform": "Dassault Rafale",
+    "empty_weight_kg": 10300,
+    "mtow_kg": 24500,
+    "hardpoints": 14,
+    "max_weapon_load_kg": 9500,
+    "internal_weapons_bay": false,
+    "internal_fuel_kg": 4700,
+    "fuel_consumption_cruise_kg_h": 2400,
+    "_key": "dassault_rafale",
+    "provenance": "baseline_csv",
+    "empty_weight_kg_min": 9991,
+    "empty_weight_kg_max": 10609,
+    "mtow_kg_min": 24010,
+    "mtow_kg_max": 24990,
+    "internal_fuel_kg_min": 4559,
+    "internal_fuel_kg_max": 4841,
+    "max_weapon_load_kg_min": 9025,
+    "max_weapon_load_kg_max": 9975,
+    "fuel_consumption_cruise_kg_h_min": 2208,
+    "fuel_consumption_cruise_kg_h_max": 2592
+   }
+  ],
+  "Program": [
+   {
+    "node_type": "Program",
+    "platform": "F-22A Raptor",
+    "first_flight_year": 1997,
+    "in_service_year": 2005,
+    "status": "Operational",
+    "units_produced": 195,
+    "unit_cost_m_usd": 150,
+    "cost_per_flight_hour_usd": 70000,
+    "_key": "f_22a_raptor",
+    "provenance": "baseline_csv",
+    "unit_cost_m_usd_min": 135,
+    "unit_cost_m_usd_max": 165,
+    "cost_per_flight_hour_usd_min": 59500,
+    "cost_per_flight_hour_usd_max": 80500
+   },
+   {
+    "node_type": "Program",
+    "platform": "F-35A Lightning II",
+    "first_flight_year": 2006,
+    "in_service_year": 2016,
+    "status": "Operational",
+    "units_produced": 1000,
+    "unit_cost_m_usd": 82,
+    "cost_per_flight_hour_usd": 42000,
+    "_key": "f_35a_lightning_ii",
+    "provenance": "baseline_csv",
+    "unit_cost_m_usd_min": 73.8,
+    "unit_cost_m_usd_max": 90.2,
+    "cost_per_flight_hour_usd_min": 35700,
+    "cost_per_flight_hour_usd_max": 48300,
+    "production_rate_per_year": 135
+   },
+   {
+    "node_type": "Program",
+    "platform": "F-16C Fighting Falcon",
+    "first_flight_year": 1974,
+    "in_service_year": 1978,
+    "status": "Operational",
+    "units_produced": 4604,
+    "unit_cost_m_usd": 35,
+    "cost_per_flight_hour_usd": 22000,
+    "_key": "f_16c_fighting_falcon",
+    "provenance": "baseline_csv",
+    "unit_cost_m_usd_min": 31.5,
+    "unit_cost_m_usd_max": 38.5,
+    "cost_per_flight_hour_usd_min": 18700,
+    "cost_per_flight_hour_usd_max": 25300,
+    "production_rate_per_year": 48
+   },
+   {
+    "node_type": "Program",
+    "platform": "Su-57 Felon",
+    "first_flight_year": 2010,
+    "in_service_year": 2020,
+    "status": "Operational",
+    "units_produced": 32,
+    "unit_cost_m_usd": 42,
+    "cost_per_flight_hour_usd": 35000,
+    "_key": "su_57_felon",
+    "provenance": "baseline_csv",
+    "unit_cost_m_usd_min": 37.8,
+    "unit_cost_m_usd_max": 46.2,
+    "cost_per_flight_hour_usd_min": 29750,
+    "cost_per_flight_hour_usd_max": 40250,
+    "production_rate_per_year": 12
+   },
+   {
+    "node_type": "Program",
+    "platform": "Su-35S Flanker-E",
+    "first_flight_year": 2008,
+    "in_service_year": 2014,
+    "status": "Operational",
+    "units_produced": 172,
+    "unit_cost_m_usd": 50,
+    "cost_per_flight_hour_usd": 18000,
+    "_key": "su_35s_flanker_e",
+    "provenance": "baseline_csv",
+    "unit_cost_m_usd_min": 45.0,
+    "unit_cost_m_usd_max": 55.0,
+    "cost_per_flight_hour_usd_min": 15300,
+    "cost_per_flight_hour_usd_max": 20700,
+    "production_rate_per_year": 14
+   },
+   {
+    "node_type": "Program",
+    "platform": "J-20 Mighty Dragon",
+    "first_flight_year": 2011,
+    "in_service_year": 2017,
+    "status": "Operational",
+    "units_produced": 250,
+    "unit_cost_m_usd": 110,
+    "cost_per_flight_hour_usd": 40000,
+    "_key": "j_20_mighty_dragon",
+    "provenance": "baseline_csv",
+    "unit_cost_m_usd_min": 99.0,
+    "unit_cost_m_usd_max": 121,
+    "cost_per_flight_hour_usd_min": 34000,
+    "cost_per_flight_hour_usd_max": 46000,
+    "production_rate_per_year": 50
+   },
+   {
+    "node_type": "Program",
+    "platform": "JF-17 Block 3 Thunder",
+    "first_flight_year": 2003,
+    "in_service_year": 2007,
+    "status": "Operational",
+    "units_produced": 175,
+    "unit_cost_m_usd": 32,
+    "cost_per_flight_hour_usd": 8000,
+    "_key": "jf_17_block_3_thunder",
+    "provenance": "baseline_csv",
+    "unit_cost_m_usd_min": 28.8,
+    "unit_cost_m_usd_max": 35.2,
+    "cost_per_flight_hour_usd_min": 6800,
+    "cost_per_flight_hour_usd_max": 9200,
+    "production_rate_per_year": 18
+   },
+   {
+    "node_type": "Program",
+    "platform": "Eurofighter Typhoon",
+    "first_flight_year": 1994,
+    "in_service_year": 2003,
+    "status": "Operational",
+    "units_produced": 680,
+    "unit_cost_m_usd": 110,
+    "cost_per_flight_hour_usd": 40000,
+    "_key": "eurofighter_typhoon",
+    "provenance": "baseline_csv",
+    "unit_cost_m_usd_min": 99.0,
+    "unit_cost_m_usd_max": 121,
+    "cost_per_flight_hour_usd_min": 34000,
+    "cost_per_flight_hour_usd_max": 46000,
+    "production_rate_per_year": 31
+   },
+   {
+    "node_type": "Program",
+    "platform": "Dassault Rafale",
+    "first_flight_year": 1986,
+    "in_service_year": 2001,
+    "status": "Operational",
+    "units_produced": 234,
+    "unit_cost_m_usd": 95,
+    "cost_per_flight_hour_usd": 35000,
+    "_key": "dassault_rafale",
+    "provenance": "baseline_csv",
+    "unit_cost_m_usd_min": 85.5,
+    "unit_cost_m_usd_max": 105,
+    "cost_per_flight_hour_usd_min": 29750,
+    "cost_per_flight_hour_usd_max": 40250,
+    "production_rate_per_year": 20
+   }
+  ],
+  "Propulsion": [
+   {
+    "node_type": "Propulsion",
+    "platform": "F-22A Raptor",
+    "engine_count": 2,
+    "thrust_per_engine_kn": 156,
+    "thrust_vectoring": true,
+    "_key": "f_22a_raptor",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 151,
+    "thrust_per_engine_kn_max": 161
+   },
+   {
+    "node_type": "Propulsion",
+    "platform": "F-35A Lightning II",
+    "engine_count": 1,
+    "thrust_per_engine_kn": 191,
+    "thrust_vectoring": false,
+    "_key": "f_35a_lightning_ii",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 185,
+    "thrust_per_engine_kn_max": 197
+   },
+   {
+    "node_type": "Propulsion",
+    "platform": "F-16C Fighting Falcon",
+    "engine_count": 1,
+    "thrust_per_engine_kn": 129,
+    "thrust_vectoring": false,
+    "_key": "f_16c_fighting_falcon",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 125,
+    "thrust_per_engine_kn_max": 133
+   },
+   {
+    "node_type": "Propulsion",
+    "platform": "Su-57 Felon",
+    "engine_count": 2,
+    "thrust_per_engine_kn": 147,
+    "thrust_vectoring": true,
+    "_key": "su_57_felon",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 143,
+    "thrust_per_engine_kn_max": 151
+   },
+   {
+    "node_type": "Propulsion",
+    "platform": "Su-35S Flanker-E",
+    "engine_count": 2,
+    "thrust_per_engine_kn": 142,
+    "thrust_vectoring": true,
+    "_key": "su_35s_flanker_e",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 138,
+    "thrust_per_engine_kn_max": 146
+   },
+   {
+    "node_type": "Propulsion",
+    "platform": "J-20 Mighty Dragon",
+    "engine_count": 2,
+    "thrust_per_engine_kn": 180,
+    "thrust_vectoring": true,
+    "_key": "j_20_mighty_dragon",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 175,
+    "thrust_per_engine_kn_max": 185
+   },
+   {
+    "node_type": "Propulsion",
+    "platform": "JF-17 Block 3 Thunder",
+    "engine_count": 1,
+    "thrust_per_engine_kn": 84,
+    "thrust_vectoring": false,
+    "_key": "jf_17_block_3_thunder",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 81.5,
+    "thrust_per_engine_kn_max": 86.5
+   },
+   {
+    "node_type": "Propulsion",
+    "platform": "Eurofighter Typhoon",
+    "engine_count": 2,
+    "thrust_per_engine_kn": 90,
+    "thrust_vectoring": false,
+    "_key": "eurofighter_typhoon",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 87.3,
+    "thrust_per_engine_kn_max": 92.7
+   },
+   {
+    "node_type": "Propulsion",
+    "platform": "Dassault Rafale",
+    "engine_count": 2,
+    "thrust_per_engine_kn": 75,
+    "thrust_vectoring": false,
+    "_key": "dassault_rafale",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 72.8,
+    "thrust_per_engine_kn_max": 77.2
+   }
+  ],
+  "Sensors": [
+   {
+    "node_type": "Sensors",
+    "platform": "F-22A Raptor",
+    "radar_score": 0.9,
+    "_key": "f_22a_raptor",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Sensors",
+    "platform": "F-35A Lightning II",
+    "radar_score": 0.95,
+    "_key": "f_35a_lightning_ii",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Sensors",
+    "platform": "F-16C Fighting Falcon",
+    "radar_score": 0.25,
+    "_key": "f_16c_fighting_falcon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Sensors",
+    "platform": "Su-57 Felon",
+    "radar_score": 0.95,
+    "_key": "su_57_felon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Sensors",
+    "platform": "Su-35S Flanker-E",
+    "radar_score": 0.5,
+    "_key": "su_35s_flanker_e",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Sensors",
+    "platform": "J-20 Mighty Dragon",
+    "radar_score": 0.7,
+    "_key": "j_20_mighty_dragon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Sensors",
+    "platform": "JF-17 Block 3 Thunder",
+    "radar_score": 0.6,
+    "_key": "jf_17_block_3_thunder",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Sensors",
+    "platform": "Eurofighter Typhoon",
+    "radar_score": 0.7,
+    "_key": "eurofighter_typhoon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Sensors",
+    "platform": "Dassault Rafale",
+    "radar_score": 0.7,
+    "_key": "dassault_rafale",
+    "provenance": "baseline_csv"
+   }
+  ],
+  "ElectronicWarfare": [
+   {
+    "node_type": "ElectronicWarfare",
+    "platform": "F-22A Raptor",
+    "ew_score": 0.95,
+    "_key": "f_22a_raptor",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "ElectronicWarfare",
+    "platform": "F-35A Lightning II",
+    "ew_score": 1.0,
+    "_key": "f_35a_lightning_ii",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "ElectronicWarfare",
+    "platform": "F-16C Fighting Falcon",
+    "ew_score": 0.4,
+    "_key": "f_16c_fighting_falcon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "ElectronicWarfare",
+    "platform": "Su-57 Felon",
+    "ew_score": 0.75,
+    "_key": "su_57_felon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "ElectronicWarfare",
+    "platform": "Su-35S Flanker-E",
+    "ew_score": 0.5,
+    "_key": "su_35s_flanker_e",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "ElectronicWarfare",
+    "platform": "J-20 Mighty Dragon",
+    "ew_score": 0.65,
+    "_key": "j_20_mighty_dragon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "ElectronicWarfare",
+    "platform": "JF-17 Block 3 Thunder",
+    "ew_score": 0.35,
+    "_key": "jf_17_block_3_thunder",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "ElectronicWarfare",
+    "platform": "Eurofighter Typhoon",
+    "ew_score": 0.7,
+    "_key": "eurofighter_typhoon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "ElectronicWarfare",
+    "platform": "Dassault Rafale",
+    "ew_score": 0.75,
+    "_key": "dassault_rafale",
+    "provenance": "baseline_csv"
+   }
+  ],
+  "Armament": [
+   {
+    "node_type": "Armament",
+    "platform": "F-22A Raptor",
+    "missile_score": 0.9,
+    "_key": "f_22a_raptor",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Armament",
+    "platform": "F-35A Lightning II",
+    "missile_score": 0.9,
+    "_key": "f_35a_lightning_ii",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Armament",
+    "platform": "F-16C Fighting Falcon",
+    "missile_score": 0.75,
+    "_key": "f_16c_fighting_falcon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Armament",
+    "platform": "Su-57 Felon",
+    "missile_score": 0.9,
+    "_key": "su_57_felon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Armament",
+    "platform": "Su-35S Flanker-E",
+    "missile_score": 0.9,
+    "_key": "su_35s_flanker_e",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Armament",
+    "platform": "J-20 Mighty Dragon",
+    "missile_score": 0.85,
+    "_key": "j_20_mighty_dragon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Armament",
+    "platform": "JF-17 Block 3 Thunder",
+    "missile_score": 0.85,
+    "_key": "jf_17_block_3_thunder",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Armament",
+    "platform": "Eurofighter Typhoon",
+    "missile_score": 0.9,
+    "_key": "eurofighter_typhoon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Armament",
+    "platform": "Dassault Rafale",
+    "missile_score": 0.9,
+    "_key": "dassault_rafale",
+    "provenance": "baseline_csv"
+   }
+  ],
+  "Operators": [
+   {
+    "node_type": "Operators",
+    "platform": "F-22A Raptor",
+    "number_of_operators": 1,
+    "_key": "f_22a_raptor",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Operators",
+    "platform": "F-35A Lightning II",
+    "number_of_operators": 20,
+    "_key": "f_35a_lightning_ii",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Operators",
+    "platform": "F-16C Fighting Falcon",
+    "number_of_operators": 25,
+    "_key": "f_16c_fighting_falcon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Operators",
+    "platform": "Su-57 Felon",
+    "number_of_operators": 1,
+    "_key": "su_57_felon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Operators",
+    "platform": "Su-35S Flanker-E",
+    "number_of_operators": 5,
+    "_key": "su_35s_flanker_e",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Operators",
+    "platform": "J-20 Mighty Dragon",
+    "number_of_operators": 1,
+    "_key": "j_20_mighty_dragon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Operators",
+    "platform": "JF-17 Block 3 Thunder",
+    "number_of_operators": 3,
+    "_key": "jf_17_block_3_thunder",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Operators",
+    "platform": "Eurofighter Typhoon",
+    "number_of_operators": 9,
+    "_key": "eurofighter_typhoon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "node_type": "Operators",
+    "platform": "Dassault Rafale",
+    "number_of_operators": 7,
+    "_key": "dassault_rafale",
+    "provenance": "baseline_csv"
+   }
+  ],
+  "Engine": [
+   {
+    "node_type": "Engine",
+    "name": "Pratt & Whitney F119-PW-100",
+    "thrust_per_engine_kn": 156,
+    "_key": "pratt_whitney_f119_pw_100",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 151,
+    "thrust_per_engine_kn_max": 161
+   },
+   {
+    "node_type": "Engine",
+    "name": "Pratt & Whitney F135-PW-100",
+    "thrust_per_engine_kn": 191,
+    "_key": "pratt_whitney_f135_pw_100",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 185,
+    "thrust_per_engine_kn_max": 197
+   },
+   {
+    "node_type": "Engine",
+    "name": "General Electric F110-GE-100",
+    "thrust_per_engine_kn": 129,
+    "_key": "general_electric_f110_ge_100",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 125,
+    "thrust_per_engine_kn_max": 133
+   },
+   {
+    "node_type": "Engine",
+    "name": "Saturn AL-41F1",
+    "thrust_per_engine_kn": 147,
+    "_key": "saturn_al_41f1",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 143,
+    "thrust_per_engine_kn_max": 151
+   },
+   {
+    "node_type": "Engine",
+    "name": "Saturn AL-41F1S",
+    "thrust_per_engine_kn": 142,
+    "_key": "saturn_al_41f1s",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 138,
+    "thrust_per_engine_kn_max": 146
+   },
+   {
+    "node_type": "Engine",
+    "name": "WS-15",
+    "thrust_per_engine_kn": 180,
+    "_key": "ws_15",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 175,
+    "thrust_per_engine_kn_max": 185
+   },
+   {
+    "node_type": "Engine",
+    "name": "Klimov RD-93",
+    "thrust_per_engine_kn": 84,
+    "_key": "klimov_rd_93",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 81.5,
+    "thrust_per_engine_kn_max": 86.5
+   },
+   {
+    "node_type": "Engine",
+    "name": "Eurojet EJ200",
+    "thrust_per_engine_kn": 90,
+    "_key": "eurojet_ej200",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 87.3,
+    "thrust_per_engine_kn_max": 92.7
+   },
+   {
+    "node_type": "Engine",
+    "name": "Snecma M88-2",
+    "thrust_per_engine_kn": 75,
+    "_key": "snecma_m88_2",
+    "provenance": "baseline_csv",
+    "thrust_per_engine_kn_min": 72.8,
+    "thrust_per_engine_kn_max": 77.2
+   }
+  ],
+  "RadarSystem": [
+   {
+    "node_type": "RadarSystem",
+    "name": "AN/APG-77",
+    "radar_type": "AESA",
+    "_key": "an_apg_77",
+    "provenance": "baseline_csv",
+    "detection_range_km_nominal": 210,
+    "detection_range_km_min": 190,
+    "detection_range_km_max": 230,
+    "modes": [
+     "air-to-air search",
+     "track-while-scan",
+     "low probability of intercept search"
+    ]
+   },
+   {
+    "node_type": "RadarSystem",
+    "name": "AN/APG-81",
+    "radar_type": "AESA",
+    "_key": "an_apg_81",
+    "provenance": "baseline_csv",
+    "detection_range_km_nominal": 155,
+    "detection_range_km_min": 140,
+    "detection_range_km_max": 170,
+    "modes": [
+     "air-to-air search",
+     "track-while-scan",
+     "SAR ground mapping",
+     "ground moving target indication"
+    ]
+   },
+   {
+    "node_type": "RadarSystem",
+    "name": "AN/APG-68",
+    "radar_type": "Mechanically Scanned",
+    "_key": "an_apg_68",
+    "provenance": "baseline_csv",
+    "detection_range_km_nominal": 100,
+    "detection_range_km_min": 90,
+    "detection_range_km_max": 110,
+    "modes": [
+     "air-to-air search",
+     "track-while-scan",
+     "ground mapping"
+    ]
+   },
+   {
+    "node_type": "RadarSystem",
+    "name": "Sh121 MIRES",
+    "radar_type": "AESA",
+    "_key": "sh121_mires",
+    "provenance": "baseline_csv",
+    "detection_range_km_nominal": 170,
+    "detection_range_km_min": 150,
+    "detection_range_km_max": 190,
+    "modes": [
+     "air-to-air search",
+     "track-while-scan",
+     "ground mapping"
+    ]
+   },
+   {
+    "node_type": "RadarSystem",
+    "name": "Irbis-E N035",
+    "radar_type": "PESA",
+    "_key": "irbis_e_n035",
+    "provenance": "baseline_csv",
+    "detection_range_km_nominal": 200,
+    "detection_range_km_min": 180,
+    "detection_range_km_max": 220,
+    "modes": [
+     "air-to-air search",
+     "track-while-scan",
+     "ground mapping"
+    ]
+   },
+   {
+    "node_type": "RadarSystem",
+    "name": "Type 1475 KLJ-5",
+    "radar_type": "AESA",
+    "_key": "type_1475_klj_5",
+    "provenance": "baseline_csv",
+    "detection_range_km_nominal": 180,
+    "detection_range_km_min": 160,
+    "detection_range_km_max": 200,
+    "modes": [
+     "air-to-air search",
+     "track-while-scan"
+    ]
+   },
+   {
+    "node_type": "RadarSystem",
+    "name": "KLJ-7A",
+    "radar_type": "AESA",
+    "_key": "klj_7a",
+    "provenance": "baseline_csv",
+    "detection_range_km_nominal": 115,
+    "detection_range_km_min": 100,
+    "detection_range_km_max": 130,
+    "modes": [
+     "air-to-air search",
+     "track-while-scan",
+     "ground mapping"
+    ]
+   },
+   {
+    "node_type": "RadarSystem",
+    "name": "Captor-E",
+    "radar_type": "AESA",
+    "_key": "captor_e",
+    "provenance": "baseline_csv",
+    "detection_range_km_nominal": 190,
+    "detection_range_km_min": 170,
+    "detection_range_km_max": 210,
+    "modes": [
+     "air-to-air search",
+     "track-while-scan",
+     "SAR ground mapping"
+    ]
+   },
+   {
+    "node_type": "RadarSystem",
+    "name": "RBE2 AA",
+    "radar_type": "AESA",
+    "_key": "rbe2_aa",
+    "provenance": "baseline_csv",
+    "detection_range_km_nominal": 155,
+    "detection_range_km_min": 140,
+    "detection_range_km_max": 170,
+    "modes": [
+     "air-to-air search",
+     "track-while-scan",
+     "terrain following",
+     "ground mapping"
+    ]
+   }
+  ],
+  "Weapon": [
+   {
+    "node_type": "Weapon",
+    "name": "AIM-120C-7 AMRAAM",
+    "weapon_type": "AAM-BVR",
+    "guidance": "active radar homing",
+    "range_km": 105,
+    "warhead_kg": 18,
+    "origin_country": "USA",
+    "provenance": "baseline_reference",
+    "_key": "weapon_aim120c7",
+    "range_km_min": 94.5,
+    "range_km_max": 116,
+    "production_rate_per_month": 95,
+    "seeker_range_km_nominal": 21,
+    "seeker_range_km_min": 18,
+    "seeker_range_km_max": 24
+   },
+   {
+    "node_type": "Weapon",
+    "name": "AIM-9X Sidewinder Block II",
+    "weapon_type": "AAM-WVR",
+    "guidance": "imaging infrared homing",
+    "range_km": 35,
+    "warhead_kg": 9.4,
+    "origin_country": "USA",
+    "provenance": "baseline_reference",
+    "_key": "weapon_aim9x",
+    "range_km_min": 31.5,
+    "range_km_max": 38.5
+   },
+   {
+    "node_type": "Weapon",
+    "name": "GBU-39 Small Diameter Bomb",
+    "weapon_type": "BOMB",
+    "guidance": "GPS/INS",
+    "range_km": 110,
+    "warhead_kg": 93,
+    "origin_country": "USA",
+    "provenance": "baseline_reference",
+    "_key": "weapon_gbu39",
+    "range_km_min": 99.0,
+    "range_km_max": 121
+   },
+   {
+    "node_type": "Weapon",
+    "name": "GBU-31 JDAM",
+    "weapon_type": "BOMB",
+    "guidance": "GPS/INS",
+    "range_km": 28,
+    "warhead_kg": 890,
+    "origin_country": "USA",
+    "provenance": "baseline_reference",
+    "_key": "weapon_gbu31",
+    "range_km_min": 25.2,
+    "range_km_max": 30.8,
+    "production_rate_per_month": 900
+   },
+   {
+    "node_type": "Weapon",
+    "name": "R-77-1 (RVV-SD)",
+    "weapon_type": "AAM-BVR",
+    "guidance": "active radar homing",
+    "range_km": 110,
+    "warhead_kg": 22.5,
+    "origin_country": "Russia",
+    "provenance": "baseline_reference",
+    "_key": "weapon_r77m",
+    "range_km_min": 99.0,
+    "range_km_max": 121,
+    "production_rate_per_month": 40
+   },
+   {
+    "node_type": "Weapon",
+    "name": "R-73 (AA-11 Archer)",
+    "weapon_type": "AAM-WVR",
+    "guidance": "infrared homing",
+    "range_km": 30,
+    "warhead_kg": 7.4,
+    "origin_country": "Russia",
+    "provenance": "baseline_reference",
+    "_key": "weapon_r73",
+    "range_km_min": 27.0,
+    "range_km_max": 33.0
+   },
+   {
+    "node_type": "Weapon",
+    "name": "R-37M",
+    "weapon_type": "AAM-BVR",
+    "guidance": "active radar homing, inertial midcourse",
+    "range_km": 300,
+    "warhead_kg": 60,
+    "origin_country": "Russia",
+    "provenance": "baseline_reference",
+    "_key": "weapon_r37m",
+    "range_km_min": 270,
+    "range_km_max": 330,
+    "production_rate_per_month": 8
+   },
+   {
+    "node_type": "Weapon",
+    "name": "Kh-38M",
+    "weapon_type": "AGM",
+    "guidance": "laser/TV/active radar seeker family",
+    "range_km": 40,
+    "warhead_kg": 250,
+    "origin_country": "Russia",
+    "provenance": "baseline_reference",
+    "_key": "weapon_kh38",
+    "range_km_min": 36.0,
+    "range_km_max": 44.0,
+    "seeker_variants": [
+     "laser",
+     "active radar"
+    ]
+   },
+   {
+    "node_type": "Weapon",
+    "name": "PL-15",
+    "weapon_type": "AAM-BVR",
+    "guidance": "active radar homing (AESA seeker)",
+    "range_km": 200,
+    "warhead_kg": 20,
+    "origin_country": "China",
+    "provenance": "baseline_reference",
+    "_key": "weapon_pl15",
+    "range_km_min": 180,
+    "range_km_max": 220,
+    "production_rate_per_month": 30,
+    "seeker_range_km_nominal": 35,
+    "seeker_range_km_min": 30,
+    "seeker_range_km_max": 40
+   },
+   {
+    "node_type": "Weapon",
+    "name": "PL-10",
+    "weapon_type": "AAM-WVR",
+    "guidance": "imaging infrared homing",
+    "range_km": 20,
+    "warhead_kg": 10,
+    "origin_country": "China",
+    "provenance": "baseline_reference",
+    "_key": "weapon_pl10",
+    "range_km_min": 18.0,
+    "range_km_max": 22.0
+   },
+   {
+    "node_type": "Weapon",
+    "name": "PL-5E II",
+    "weapon_type": "AAM-WVR",
+    "guidance": "infrared homing",
+    "range_km": 18,
+    "warhead_kg": 9,
+    "origin_country": "China",
+    "provenance": "baseline_reference",
+    "_key": "weapon_pl5e",
+    "range_km_min": 16.2,
+    "range_km_max": 19.8
+   },
+   {
+    "node_type": "Weapon",
+    "name": "SD-10 (PL-12 export)",
+    "weapon_type": "AAM-BVR",
+    "guidance": "active radar homing",
+    "range_km": 100,
+    "warhead_kg": 20,
+    "origin_country": "China",
+    "provenance": "baseline_reference",
+    "_key": "weapon_sd10",
+    "range_km_min": 90.0,
+    "range_km_max": 110,
+    "production_rate_per_month": 20,
+    "seeker_range_km_nominal": 15,
+    "seeker_range_km_min": 12,
+    "seeker_range_km_max": 18
+   },
+   {
+    "node_type": "Weapon",
+    "name": "MBDA Meteor",
+    "weapon_type": "AAM-BVR",
+    "guidance": "active radar homing, ramjet-sustained, datalink-updated",
+    "range_km": 200,
+    "warhead_kg": 24,
+    "origin_country": "Europe",
+    "provenance": "baseline_reference",
+    "_key": "weapon_meteor",
+    "range_km_min": 180,
+    "range_km_max": 220
+   },
+   {
+    "node_type": "Weapon",
+    "name": "MBDA ASRAAM",
+    "weapon_type": "AAM-WVR",
+    "guidance": "imaging infrared homing",
+    "range_km": 25,
+    "warhead_kg": 10,
+    "origin_country": "Europe",
+    "provenance": "baseline_reference",
+    "_key": "weapon_asraam",
+    "range_km_min": 22.5,
+    "range_km_max": 27.5,
+    "production_rate_per_month": 25
+   },
+   {
+    "node_type": "Weapon",
+    "name": "MBDA MICA",
+    "weapon_type": "AAM-BVR/WVR",
+    "guidance": "active radar or imaging infrared (dual seeker family)",
+    "range_km": 80,
+    "warhead_kg": 12,
+    "origin_country": "France",
+    "provenance": "baseline_reference",
+    "_key": "weapon_mica",
+    "range_km_min": 72.0,
+    "range_km_max": 88.0,
+    "seeker_variants": [
+     "active radar",
+     "imaging infrared"
+    ]
+   }
+  ],
+  "DefensiveSystem": [
+   {
+    "node_type": "DefensiveSystem",
+    "name": "AN/ALR-94 / AN/ALE-52 Integrated EW Suite",
+    "system_type": "INTERNAL_EW_SUITE",
+    "description": "F-22A integrated radar warning receiver and towed-decoy self-protection suite",
+    "provenance": "baseline_reference",
+    "_key": "def_alr94_ale52",
+    "frequency_coverage_ghz_min": 0.5,
+    "frequency_coverage_ghz_max": 18,
+    "detection_range_km_nominal": 275,
+    "detection_range_km_min": 250,
+    "detection_range_km_max": 300
+   },
+   {
+    "node_type": "DefensiveSystem",
+    "name": "AN/ALE-47 CMDS",
+    "system_type": "CHAFF_FLARE_DISPENSER",
+    "description": "Common US countermeasure dispensing system",
+    "provenance": "baseline_reference",
+    "_key": "def_ale47",
+    "cartridge_capacity": 30
+   },
+   {
+    "node_type": "DefensiveSystem",
+    "name": "AN/ALQ-239 Barracuda",
+    "system_type": "INTERNAL_EW_SUITE",
+    "description": "F-35 integrated core EW system",
+    "provenance": "baseline_reference",
+    "_key": "def_alq239",
+    "frequency_coverage_ghz_min": 2,
+    "frequency_coverage_ghz_max": 18
+   },
+   {
+    "node_type": "DefensiveSystem",
+    "name": "AN/ALQ-184",
+    "system_type": "EW_JAMMING_POD",
+    "description": "Podded self-protection jammer for legacy F-16/F-15/F/A-18 fleets",
+    "provenance": "baseline_reference",
+    "_key": "def_alq184",
+    "frequency_coverage_ghz_min": 6,
+    "frequency_coverage_ghz_max": 18,
+    "transmitter_power_kw": 1.0
+   },
+   {
+    "node_type": "DefensiveSystem",
+    "name": "L402 Himalayas",
+    "system_type": "INTERNAL_EW_SUITE",
+    "description": "Su-57 integrated electronic warfare suite",
+    "provenance": "baseline_reference",
+    "_key": "def_l402_himalayas",
+    "frequency_coverage_ghz_min": 1,
+    "frequency_coverage_ghz_max": 18
+   },
+   {
+    "node_type": "DefensiveSystem",
+    "name": "APP-50 dispenser family",
+    "system_type": "CHAFF_FLARE_DISPENSER",
+    "description": "Common Russian countermeasure dispenser family",
+    "provenance": "baseline_reference",
+    "_key": "def_app50",
+    "cartridge_capacity": 32
+   },
+   {
+    "node_type": "DefensiveSystem",
+    "name": "Khibiny-M (L175M)",
+    "system_type": "EW_JAMMING_POD",
+    "description": "Wingtip-mounted jamming pod fielded on Su-35S",
+    "provenance": "baseline_reference",
+    "_key": "def_khibiny_l175m",
+    "frequency_coverage_ghz_min": 2,
+    "frequency_coverage_ghz_max": 18,
+    "transmitter_power_kw": 1.2
+   },
+   {
+    "node_type": "DefensiveSystem",
+    "name": "Type 8607 Integrated EW Suite",
+    "system_type": "INTERNAL_EW_SUITE",
+    "description": "Baseline J-20 integrated electronic warfare suite",
+    "provenance": "baseline_reference",
+    "_key": "def_j20_ews",
+    "frequency_coverage_ghz_min": 2,
+    "frequency_coverage_ghz_max": 18
+   },
+   {
+    "node_type": "DefensiveSystem",
+    "name": "BM/KZ dispenser series",
+    "system_type": "CHAFF_FLARE_DISPENSER",
+    "description": "Common Chinese countermeasure dispenser series",
+    "provenance": "baseline_reference",
+    "_key": "def_bmkz",
+    "cartridge_capacity": 40
+   },
+   {
+    "node_type": "DefensiveSystem",
+    "name": "KG600 jamming pod",
+    "system_type": "EW_JAMMING_POD",
+    "description": "Externally podded jammer used on non-stealth Chinese/Pakistani fighters",
+    "provenance": "baseline_reference",
+    "_key": "def_kg600",
+    "frequency_coverage_ghz_min": 4,
+    "frequency_coverage_ghz_max": 18,
+    "transmitter_power_kw": 0.8
+   },
+   {
+    "node_type": "DefensiveSystem",
+    "name": "Praetorian DASS",
+    "system_type": "INTERNAL_EW_SUITE",
+    "description": "Eurofighter Typhoon integrated defensive aids sub-system",
+    "provenance": "baseline_reference",
+    "_key": "def_praetorian_dass",
+    "frequency_coverage_ghz_min": 2,
+    "frequency_coverage_ghz_max": 20
+   },
+   {
+    "node_type": "DefensiveSystem",
+    "name": "SPECTRA",
+    "system_type": "INTERNAL_EW_SUITE",
+    "description": "Dassault Rafale integrated defensive aids suite",
+    "provenance": "baseline_reference",
+    "_key": "def_spectra",
+    "frequency_coverage_ghz_min": 2,
+    "frequency_coverage_ghz_max": 40
+   }
+  ],
+  "Country": [
+   {
+    "node_type": "Country",
+    "name": "USA",
+    "region": "North America",
+    "provenance": "baseline_reference",
+    "_key": "country_usa"
+   },
+   {
+    "node_type": "Country",
+    "name": "United Kingdom",
+    "region": "Europe",
+    "provenance": "baseline_reference",
+    "_key": "country_uk"
+   },
+   {
+    "node_type": "Country",
+    "name": "Italy",
+    "region": "Europe",
+    "provenance": "baseline_reference",
+    "_key": "country_italy"
+   },
+   {
+    "node_type": "Country",
+    "name": "Netherlands",
+    "region": "Europe",
+    "provenance": "baseline_reference",
+    "_key": "country_netherlands"
+   },
+   {
+    "node_type": "Country",
+    "name": "Australia",
+    "region": "Oceania",
+    "provenance": "baseline_reference",
+    "_key": "country_australia"
+   },
+   {
+    "node_type": "Country",
+    "name": "Norway",
+    "region": "Europe",
+    "provenance": "baseline_reference",
+    "_key": "country_norway"
+   },
+   {
+    "node_type": "Country",
+    "name": "Israel",
+    "region": "Middle East",
+    "provenance": "baseline_reference",
+    "_key": "country_israel"
+   },
+   {
+    "node_type": "Country",
+    "name": "Japan",
+    "region": "East Asia",
+    "provenance": "baseline_reference",
+    "_key": "country_japan"
+   },
+   {
+    "node_type": "Country",
+    "name": "South Korea",
+    "region": "East Asia",
+    "provenance": "baseline_reference",
+    "_key": "country_south_korea"
+   },
+   {
+    "node_type": "Country",
+    "name": "Poland",
+    "region": "Europe",
+    "provenance": "baseline_reference",
+    "_key": "country_poland"
+   },
+   {
+    "node_type": "Country",
+    "name": "Egypt",
+    "region": "Middle East",
+    "provenance": "baseline_reference",
+    "_key": "country_egypt"
+   },
+   {
+    "node_type": "Country",
+    "name": "Turkey",
+    "region": "Middle East",
+    "provenance": "baseline_reference",
+    "_key": "country_turkey"
+   },
+   {
+    "node_type": "Country",
+    "name": "Greece",
+    "region": "Europe",
+    "provenance": "baseline_reference",
+    "_key": "country_greece"
+   },
+   {
+    "node_type": "Country",
+    "name": "Taiwan",
+    "region": "East Asia",
+    "provenance": "baseline_reference",
+    "_key": "country_taiwan"
+   },
+   {
+    "node_type": "Country",
+    "name": "Chile",
+    "region": "South America",
+    "provenance": "baseline_reference",
+    "_key": "country_chile"
+   },
+   {
+    "node_type": "Country",
+    "name": "Jordan",
+    "region": "Middle East",
+    "provenance": "baseline_reference",
+    "_key": "country_jordan"
+   },
+   {
+    "node_type": "Country",
+    "name": "Russia",
+    "region": "Eurasia",
+    "provenance": "baseline_reference",
+    "_key": "country_russia"
+   },
+   {
+    "node_type": "Country",
+    "name": "China",
+    "region": "East Asia",
+    "provenance": "baseline_reference",
+    "_key": "country_china"
+   },
+   {
+    "node_type": "Country",
+    "name": "Iran",
+    "region": "Middle East",
+    "provenance": "baseline_reference",
+    "_key": "country_iran"
+   },
+   {
+    "node_type": "Country",
+    "name": "Algeria",
+    "region": "North Africa",
+    "provenance": "baseline_reference",
+    "_key": "country_algeria"
+   },
+   {
+    "node_type": "Country",
+    "name": "Pakistan",
+    "region": "South Asia",
+    "provenance": "baseline_reference",
+    "_key": "country_pakistan"
+   },
+   {
+    "node_type": "Country",
+    "name": "Myanmar",
+    "region": "Southeast Asia",
+    "provenance": "baseline_reference",
+    "_key": "country_myanmar"
+   },
+   {
+    "node_type": "Country",
+    "name": "Nigeria",
+    "region": "West Africa",
+    "provenance": "baseline_reference",
+    "_key": "country_nigeria"
+   },
+   {
+    "node_type": "Country",
+    "name": "Germany",
+    "region": "Europe",
+    "provenance": "baseline_reference",
+    "_key": "country_germany"
+   },
+   {
+    "node_type": "Country",
+    "name": "Spain",
+    "region": "Europe",
+    "provenance": "baseline_reference",
+    "_key": "country_spain"
+   },
+   {
+    "node_type": "Country",
+    "name": "Austria",
+    "region": "Europe",
+    "provenance": "baseline_reference",
+    "_key": "country_austria"
+   },
+   {
+    "node_type": "Country",
+    "name": "Saudi Arabia",
+    "region": "Middle East",
+    "provenance": "baseline_reference",
+    "_key": "country_saudi_arabia"
+   },
+   {
+    "node_type": "Country",
+    "name": "Oman",
+    "region": "Middle East",
+    "provenance": "baseline_reference",
+    "_key": "country_oman"
+   },
+   {
+    "node_type": "Country",
+    "name": "Kuwait",
+    "region": "Middle East",
+    "provenance": "baseline_reference",
+    "_key": "country_kuwait"
+   },
+   {
+    "node_type": "Country",
+    "name": "Qatar",
+    "region": "Middle East",
+    "provenance": "baseline_reference",
+    "_key": "country_qatar"
+   },
+   {
+    "node_type": "Country",
+    "name": "France",
+    "region": "Europe",
+    "provenance": "baseline_reference",
+    "_key": "country_france"
+   },
+   {
+    "node_type": "Country",
+    "name": "India",
+    "region": "South Asia",
+    "provenance": "baseline_reference",
+    "_key": "country_india"
+   },
+   {
+    "node_type": "Country",
+    "name": "Croatia",
+    "region": "Europe",
+    "provenance": "baseline_reference",
+    "_key": "country_croatia"
+   },
+   {
+    "node_type": "Country",
+    "name": "Indonesia",
+    "region": "Southeast Asia",
+    "provenance": "baseline_reference",
+    "_key": "country_indonesia"
+   }
+  ],
+  "Sensor": [
+   {
+    "_key": "sensor_das",
+    "node_type": "Sensor",
+    "name": "Distributed Aperture System (DAS)",
+    "sensor_type": "IR_DAS",
+    "provenance": "baseline_reference",
+    "detection_range_km_nominal": 100,
+    "detection_range_km_min": 80,
+    "detection_range_km_max": 120
+   },
+   {
+    "_key": "sensor_sniper_atp",
+    "node_type": "Sensor",
+    "name": "AN/AAQ-33 Sniper Advanced Targeting Pod",
+    "sensor_type": "EO_TARGETING_POD",
+    "provenance": "baseline_reference",
+    "detection_range_km_nominal": 50,
+    "detection_range_km_min": 45,
+    "detection_range_km_max": 55
+   },
+   {
+    "_key": "sensor_mids_lvt",
+    "node_type": "Sensor",
+    "name": "MIDS-LVT Link 16 terminal",
+    "sensor_type": "DATALINK",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_key": "sensor_51_40e",
+    "node_type": "Sensor",
+    "name": "51-40E IRST/EO system",
+    "sensor_type": "IRST",
+    "provenance": "baseline_reference",
+    "detection_range_km_nominal": 105,
+    "detection_range_km_min": 90,
+    "detection_range_km_max": 120
+   },
+   {
+    "_key": "sensor_ols35",
+    "node_type": "Sensor",
+    "name": "OLS-35 IRST/EO system",
+    "sensor_type": "IRST",
+    "provenance": "baseline_reference",
+    "detection_range_km_nominal": 90,
+    "detection_range_km_min": 80,
+    "detection_range_km_max": 100
+   },
+   {
+    "_key": "sensor_eots31",
+    "node_type": "Sensor",
+    "name": "EOTS-31 electro-optical/IRST system",
+    "sensor_type": "IRST",
+    "provenance": "baseline_reference",
+    "detection_range_km_nominal": 95,
+    "detection_range_km_min": 80,
+    "detection_range_km_max": 110
+   },
+   {
+    "_key": "sensor_pirate",
+    "node_type": "Sensor",
+    "name": "PIRATE IRST system",
+    "sensor_type": "IRST",
+    "provenance": "baseline_reference",
+    "detection_range_km_nominal": 120,
+    "detection_range_km_min": 100,
+    "detection_range_km_max": 145
+   },
+   {
+    "_key": "sensor_striker2",
+    "node_type": "Sensor",
+    "name": "Striker II helmet-mounted display",
+    "sensor_type": "HMD",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_key": "sensor_osf",
+    "node_type": "Sensor",
+    "name": "OSF (Optronique Secteur Frontal)",
+    "sensor_type": "IRST",
+    "provenance": "baseline_reference",
+    "detection_range_km_nominal": 95,
+    "detection_range_km_min": 80,
+    "detection_range_km_max": 110
+   }
+  ],
+  "Component": [
+   {
+    "_key": "cmp_aim120_guidance",
+    "node_type": "Component",
+    "name": "guidance computer",
+    "part_type": "ELECTRONICS",
+    "parent": "AIM-120C-7 AMRAAM",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 2400,
+    "mtbf_hours_min": 2100,
+    "mtbf_hours_max": 2700
+   },
+   {
+    "_key": "cmp_aim120_motor",
+    "node_type": "Component",
+    "name": "rocket motor",
+    "part_type": "ROCKET_MOTOR",
+    "parent": "AIM-120C-7 AMRAAM",
+    "provenance": "baseline_reference",
+    "acceptance_tolerance_pct_nominal": 0,
+    "acceptance_tolerance_pct_min": -3,
+    "acceptance_tolerance_pct_max": 3
+   },
+   {
+    "_key": "cmp_aim9x_battery",
+    "node_type": "Component",
+    "name": "thermal battery",
+    "part_type": "BATTERY",
+    "parent": "AIM-9X Sidewinder Block II",
+    "provenance": "baseline_reference",
+    "shelf_life_years_nominal": 10,
+    "shelf_life_years_min": 9,
+    "shelf_life_years_max": 11
+   },
+   {
+    "_key": "cmp_aim9x_actuator",
+    "node_type": "Component",
+    "name": "wing/fin actuator",
+    "part_type": "ACTUATOR",
+    "parent": "AIM-9X Sidewinder Block II",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 3000,
+    "mtbf_hours_min": 2600,
+    "mtbf_hours_max": 3400
+   },
+   {
+    "_key": "cmp_aim9x_thruster",
+    "node_type": "Component",
+    "name": "reaction control thruster",
+    "part_type": "ACTUATOR",
+    "parent": "AIM-9X Sidewinder Block II",
+    "provenance": "baseline_reference",
+    "service_interval_months_nominal": 36,
+    "service_interval_months_min": 32,
+    "service_interval_months_max": 40
+   },
+   {
+    "_key": "cmp_gbu31_fuze",
+    "node_type": "Component",
+    "name": "fuze",
+    "part_type": "FUZE",
+    "parent": "GBU-31 JDAM",
+    "provenance": "baseline_reference",
+    "acceptance_tolerance_pct_nominal": 0,
+    "acceptance_tolerance_pct_min": -2,
+    "acceptance_tolerance_pct_max": 2
+   },
+   {
+    "_key": "cmp_gbu39_arming",
+    "node_type": "Component",
+    "name": "arming device",
+    "part_type": "FUZE",
+    "parent": "GBU-39 Small Diameter Bomb",
+    "provenance": "baseline_reference",
+    "acceptance_tolerance_pct_nominal": 0,
+    "acceptance_tolerance_pct_min": -2,
+    "acceptance_tolerance_pct_max": 2
+   },
+   {
+    "_key": "cmp_alq239_processor",
+    "node_type": "Component",
+    "name": "processor module",
+    "part_type": "ELECTRONICS",
+    "parent": "AN/ALQ-239 Barracuda",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 1800,
+    "mtbf_hours_min": 1500,
+    "mtbf_hours_max": 2100
+   },
+   {
+    "_key": "cmp_alq184_twt",
+    "node_type": "Component",
+    "name": "traveling-wave tube amplifier",
+    "part_type": "AMPLIFIER",
+    "parent": "AN/ALQ-184",
+    "provenance": "baseline_reference",
+    "service_life_hours_nominal": 2000,
+    "service_life_hours_min": 1800,
+    "service_life_hours_max": 2200,
+    "status": "In service"
+   },
+   {
+    "_key": "cmp_r37m_guidance",
+    "node_type": "Component",
+    "name": "guidance electronics module",
+    "part_type": "ELECTRONICS",
+    "parent": "R-37M",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 2000,
+    "mtbf_hours_min": 1700,
+    "mtbf_hours_max": 2300
+   },
+   {
+    "_key": "cmp_r37m_battery",
+    "node_type": "Component",
+    "name": "thermal battery",
+    "part_type": "BATTERY",
+    "parent": "R-37M",
+    "provenance": "baseline_reference",
+    "shelf_life_years_nominal": 8,
+    "shelf_life_years_min": 7,
+    "shelf_life_years_max": 9
+   },
+   {
+    "_key": "cmp_r73_propellant",
+    "node_type": "Component",
+    "name": "rocket motor propellant",
+    "part_type": "ROCKET_MOTOR",
+    "parent": "R-73 (AA-11 Archer)",
+    "provenance": "baseline_reference",
+    "acceptance_tolerance_pct_nominal": 0,
+    "acceptance_tolerance_pct_min": -4,
+    "acceptance_tolerance_pct_max": 4
+   },
+   {
+    "_key": "cmp_khibiny_twt",
+    "node_type": "Component",
+    "name": "traveling-wave amplifier module",
+    "part_type": "AMPLIFIER",
+    "parent": "Khibiny-M (L175M)",
+    "provenance": "baseline_reference",
+    "service_life_hours_nominal": 1500,
+    "service_life_hours_min": 1350,
+    "service_life_hours_max": 1650,
+    "status": "In service"
+   },
+   {
+    "_key": "cmp_r77_igniter",
+    "node_type": "Component",
+    "name": "rocket motor igniter",
+    "part_type": "ROCKET_MOTOR",
+    "parent": "R-77-1 (RVV-SD)",
+    "provenance": "baseline_reference",
+    "acceptance_tolerance_pct_nominal": 0,
+    "acceptance_tolerance_pct_min": -5,
+    "acceptance_tolerance_pct_max": 5
+   },
+   {
+    "_key": "cmp_r77_actuator",
+    "node_type": "Component",
+    "name": "control-fin actuator",
+    "part_type": "ACTUATOR",
+    "parent": "R-77-1 (RVV-SD)",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 2800,
+    "mtbf_hours_min": 2500,
+    "mtbf_hours_max": 3100
+   },
+   {
+    "_key": "cmp_pl10_motor",
+    "node_type": "Component",
+    "name": "rocket motor",
+    "part_type": "ROCKET_MOTOR",
+    "parent": "PL-10",
+    "provenance": "baseline_reference",
+    "acceptance_tolerance_pct_nominal": 0,
+    "acceptance_tolerance_pct_min": -3,
+    "acceptance_tolerance_pct_max": 3
+   },
+   {
+    "_key": "cmp_pl10_battery",
+    "node_type": "Component",
+    "name": "thermal battery",
+    "part_type": "BATTERY",
+    "parent": "PL-10",
+    "provenance": "baseline_reference",
+    "shelf_life_years_nominal": 10,
+    "shelf_life_years_min": 9,
+    "shelf_life_years_max": 11
+   },
+   {
+    "_key": "cmp_bmkz_psu",
+    "node_type": "Component",
+    "name": "power supply unit",
+    "part_type": "POWER",
+    "parent": "BM/KZ dispenser series",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 1200,
+    "mtbf_hours_min": 1000,
+    "mtbf_hours_max": 1400
+   },
+   {
+    "_key": "cmp_pl5e_guidance",
+    "node_type": "Component",
+    "name": "guidance computer",
+    "part_type": "ELECTRONICS",
+    "parent": "PL-5E II",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 1500,
+    "mtbf_hours_min": 1300,
+    "mtbf_hours_max": 1700
+   },
+   {
+    "_key": "cmp_pl5e_battery",
+    "node_type": "Component",
+    "name": "thermal battery",
+    "part_type": "BATTERY",
+    "parent": "PL-5E II",
+    "provenance": "baseline_reference",
+    "shelf_life_years_nominal": 8,
+    "shelf_life_years_min": 7,
+    "shelf_life_years_max": 9
+   },
+   {
+    "_key": "cmp_asraam_cooling",
+    "node_type": "Component",
+    "name": "seeker cooling system",
+    "part_type": "COOLING",
+    "parent": "MBDA ASRAAM",
+    "provenance": "baseline_reference",
+    "thermal_margin_c_nominal": 8,
+    "thermal_margin_c_min": 6,
+    "thermal_margin_c_max": 10
+   },
+   {
+    "_key": "cmp_asraam_actuator",
+    "node_type": "Component",
+    "name": "wing/fin actuator",
+    "part_type": "ACTUATOR",
+    "parent": "MBDA ASRAAM",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 3200,
+    "mtbf_hours_min": 2800,
+    "mtbf_hours_max": 3600
+   },
+   {
+    "_key": "cmp_praetorian_receiver",
+    "node_type": "Component",
+    "name": "receiver module",
+    "part_type": "ELECTRONICS",
+    "parent": "Praetorian DASS",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 2200,
+    "mtbf_hours_min": 1900,
+    "mtbf_hours_max": 2500
+   },
+   {
+    "_key": "cmp_praetorian_psu",
+    "node_type": "Component",
+    "name": "power supply unit",
+    "part_type": "POWER",
+    "parent": "Praetorian DASS",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 2600,
+    "mtbf_hours_min": 2300,
+    "mtbf_hours_max": 2900
+   },
+   {
+    "_key": "cmp_mica_guidance",
+    "node_type": "Component",
+    "name": "guidance computer",
+    "part_type": "ELECTRONICS",
+    "parent": "MBDA MICA",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 2000,
+    "mtbf_hours_min": 1750,
+    "mtbf_hours_max": 2250
+   },
+   {
+    "_key": "cmp_mica_datalink",
+    "node_type": "Component",
+    "name": "datalink antenna",
+    "part_type": "ANTENNA",
+    "parent": "MBDA MICA",
+    "provenance": "baseline_reference",
+    "acceptance_tolerance_pct_nominal": 0,
+    "acceptance_tolerance_pct_min": -2,
+    "acceptance_tolerance_pct_max": 2
+   },
+   {
+    "_key": "cmp_spectra_amplifier",
+    "node_type": "Component",
+    "name": "power amplifier module",
+    "part_type": "AMPLIFIER",
+    "parent": "SPECTRA",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 2500,
+    "mtbf_hours_min": 2200,
+    "mtbf_hours_max": 2800
+   },
+   {
+    "_key": "cmp_spectra_antenna",
+    "node_type": "Component",
+    "name": "antenna element",
+    "part_type": "ANTENNA",
+    "parent": "SPECTRA",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 4000,
+    "mtbf_hours_min": 3500,
+    "mtbf_hours_max": 4500
+   },
+   {
+    "_key": "cmp_meteor_motor",
+    "node_type": "Component",
+    "name": "booster rocket motor",
+    "part_type": "ROCKET_MOTOR",
+    "parent": "MBDA Meteor",
+    "provenance": "baseline_reference",
+    "acceptance_tolerance_pct_nominal": 0,
+    "acceptance_tolerance_pct_min": -3,
+    "acceptance_tolerance_pct_max": 3
+   },
+   {
+    "_key": "cmp_meteor_datalink",
+    "node_type": "Component",
+    "name": "datalink antenna",
+    "part_type": "ANTENNA",
+    "parent": "MBDA Meteor",
+    "provenance": "baseline_reference",
+    "acceptance_tolerance_pct_nominal": 0,
+    "acceptance_tolerance_pct_min": -2,
+    "acceptance_tolerance_pct_max": 2
+   },
+   {
+    "_key": "cmp_f119_nozzle",
+    "node_type": "Component",
+    "name": "augmentor fuel nozzle",
+    "part_type": "ENGINE_PART",
+    "parent": "Pratt & Whitney F119-PW-100",
+    "provenance": "baseline_reference",
+    "inspection_interval_hours_nominal": 1000,
+    "inspection_interval_hours_min": 900,
+    "inspection_interval_hours_max": 1100
+   },
+   {
+    "_key": "cmp_ale47_ejector",
+    "node_type": "Component",
+    "name": "cartridge ejector mechanism",
+    "part_type": "MECHANISM",
+    "parent": "AN/ALE-47 CMDS",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 5000,
+    "mtbf_hours_min": 4400,
+    "mtbf_hours_max": 5600
+   },
+   {
+    "_key": "cmp_apg77_trm",
+    "node_type": "Component",
+    "name": "transmit/receive module",
+    "part_type": "ELECTRONICS",
+    "parent": "AN/APG-77",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 12000,
+    "mtbf_hours_min": 10500,
+    "mtbf_hours_max": 13500
+   },
+   {
+    "_key": "cmp_f135_bleed",
+    "node_type": "Component",
+    "name": "bleed air valve",
+    "part_type": "ENGINE_PART",
+    "parent": "Pratt & Whitney F135-PW-100",
+    "provenance": "baseline_reference",
+    "inspection_interval_hours_nominal": 1500,
+    "inspection_interval_hours_min": 1350,
+    "inspection_interval_hours_max": 1650
+   },
+   {
+    "_key": "cmp_apg81_psu",
+    "node_type": "Component",
+    "name": "power supply unit",
+    "part_type": "POWER",
+    "parent": "AN/APG-81",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 3000,
+    "mtbf_hours_min": 2600,
+    "mtbf_hours_max": 3400
+   },
+   {
+    "_key": "cmp_das_cooling",
+    "node_type": "Component",
+    "name": "sensor-head cooling",
+    "part_type": "COOLING",
+    "parent": "Distributed Aperture System (DAS)",
+    "provenance": "baseline_reference",
+    "thermal_margin_c_nominal": 10,
+    "thermal_margin_c_min": 8,
+    "thermal_margin_c_max": 12
+   },
+   {
+    "_key": "cmp_f110_nozzle",
+    "node_type": "Component",
+    "name": "afterburner fuel nozzle",
+    "part_type": "ENGINE_PART",
+    "parent": "General Electric F110-GE-100",
+    "provenance": "baseline_reference",
+    "inspection_interval_hours_nominal": 1200,
+    "inspection_interval_hours_min": 1080,
+    "inspection_interval_hours_max": 1320
+   },
+   {
+    "_key": "cmp_sniper_gimbal",
+    "node_type": "Component",
+    "name": "sensor-head gimbal",
+    "part_type": "COOLING",
+    "parent": "AN/AAQ-33 Sniper Advanced Targeting Pod",
+    "provenance": "baseline_reference",
+    "thermal_margin_c_nominal": 9,
+    "thermal_margin_c_min": 7,
+    "thermal_margin_c_max": 11
+   },
+   {
+    "_key": "cmp_al41f1_blades",
+    "node_type": "Component",
+    "name": "first-stage turbine blades",
+    "part_type": "ENGINE_PART",
+    "parent": "Saturn AL-41F1",
+    "provenance": "baseline_reference",
+    "inspection_interval_hours_nominal": 800,
+    "inspection_interval_hours_min": 720,
+    "inspection_interval_hours_max": 880
+   },
+   {
+    "_key": "cmp_51_40e_cooling",
+    "node_type": "Component",
+    "name": "sensor-head cooling",
+    "part_type": "COOLING",
+    "parent": "51-40E IRST/EO system",
+    "provenance": "baseline_reference",
+    "thermal_margin_c_nominal": 8,
+    "thermal_margin_c_min": 6,
+    "thermal_margin_c_max": 10
+   },
+   {
+    "_key": "cmp_kh38_datalink",
+    "node_type": "Component",
+    "name": "datalink antenna",
+    "part_type": "ANTENNA",
+    "parent": "Kh-38M",
+    "provenance": "baseline_reference",
+    "acceptance_tolerance_pct_nominal": 0,
+    "acceptance_tolerance_pct_min": -2,
+    "acceptance_tolerance_pct_max": 2
+   },
+   {
+    "_key": "cmp_l402_antenna",
+    "node_type": "Component",
+    "name": "antenna element",
+    "part_type": "ANTENNA",
+    "parent": "L402 Himalayas",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 3500,
+    "mtbf_hours_min": 3100,
+    "mtbf_hours_max": 3900
+   },
+   {
+    "_key": "cmp_al41f1s_pump",
+    "node_type": "Component",
+    "name": "high-pressure fuel pump",
+    "part_type": "ENGINE_PART",
+    "parent": "Saturn AL-41F1S",
+    "provenance": "baseline_reference",
+    "inspection_interval_hours_nominal": 1000,
+    "inspection_interval_hours_min": 900,
+    "inspection_interval_hours_max": 1100
+   },
+   {
+    "_key": "cmp_ols35_gimbal",
+    "node_type": "Component",
+    "name": "gimbal drive",
+    "part_type": "MECHANISM",
+    "parent": "OLS-35 IRST/EO system",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 2000,
+    "mtbf_hours_min": 1750,
+    "mtbf_hours_max": 2250
+   },
+   {
+    "_key": "cmp_ws15_blades",
+    "node_type": "Component",
+    "name": "first-stage turbine blades",
+    "part_type": "ENGINE_PART",
+    "parent": "WS-15",
+    "provenance": "baseline_reference",
+    "inspection_interval_hours_nominal": 600,
+    "inspection_interval_hours_min": 540,
+    "inspection_interval_hours_max": 660
+   },
+   {
+    "_key": "cmp_eots31_gimbal",
+    "node_type": "Component",
+    "name": "gimbal drive",
+    "part_type": "MECHANISM",
+    "parent": "EOTS-31 electro-optical/IRST system",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 1800,
+    "mtbf_hours_min": 1550,
+    "mtbf_hours_max": 2050
+   },
+   {
+    "_key": "cmp_j20ews_processor",
+    "node_type": "Component",
+    "name": "processor module",
+    "part_type": "ELECTRONICS",
+    "parent": "Type 8607 Integrated EW Suite",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 1600,
+    "mtbf_hours_min": 1400,
+    "mtbf_hours_max": 1800
+   },
+   {
+    "_key": "cmp_rd93_bleed",
+    "node_type": "Component",
+    "name": "bleed air valve",
+    "part_type": "ENGINE_PART",
+    "parent": "Klimov RD-93",
+    "provenance": "baseline_reference",
+    "inspection_interval_hours_nominal": 1000,
+    "inspection_interval_hours_min": 900,
+    "inspection_interval_hours_max": 1100
+   },
+   {
+    "_key": "cmp_klj7a_trm",
+    "node_type": "Component",
+    "name": "transmit/receive module",
+    "part_type": "ELECTRONICS",
+    "parent": "KLJ-7A",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 8000,
+    "mtbf_hours_min": 7000,
+    "mtbf_hours_max": 9000
+   },
+   {
+    "_key": "cmp_kg600_amplifier",
+    "node_type": "Component",
+    "name": "power amplifier module",
+    "part_type": "AMPLIFIER",
+    "parent": "KG600 jamming pod",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 1400,
+    "mtbf_hours_min": 1200,
+    "mtbf_hours_max": 1600
+   },
+   {
+    "_key": "cmp_sd10_actuator",
+    "node_type": "Component",
+    "name": "control-fin actuator",
+    "part_type": "ACTUATOR",
+    "parent": "SD-10 (PL-12 export)",
+    "provenance": "baseline_reference",
+    "acceptance_tolerance_pct_nominal": 0,
+    "acceptance_tolerance_pct_min": -5,
+    "acceptance_tolerance_pct_max": 5
+   },
+   {
+    "_key": "cmp_ej200_blades",
+    "node_type": "Component",
+    "name": "first-stage turbine blades",
+    "part_type": "ENGINE_PART",
+    "parent": "Eurojet EJ200",
+    "provenance": "baseline_reference",
+    "inspection_interval_hours_nominal": 1200,
+    "inspection_interval_hours_min": 1080,
+    "inspection_interval_hours_max": 1320
+   },
+   {
+    "_key": "cmp_pirate_gimbal",
+    "node_type": "Component",
+    "name": "gimbal drive",
+    "part_type": "MECHANISM",
+    "parent": "PIRATE IRST system",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 2400,
+    "mtbf_hours_min": 2100,
+    "mtbf_hours_max": 2700
+   },
+   {
+    "_key": "cmp_striker2_processor",
+    "node_type": "Component",
+    "name": "display processor",
+    "part_type": "ELECTRONICS",
+    "parent": "Striker II helmet-mounted display",
+    "provenance": "baseline_reference",
+    "acceptance_tolerance_pct_nominal": 0,
+    "acceptance_tolerance_pct_min": -10,
+    "acceptance_tolerance_pct_max": 10
+   },
+   {
+    "_key": "cmp_m88_pump",
+    "node_type": "Component",
+    "name": "high-pressure fuel pump",
+    "part_type": "ENGINE_PART",
+    "parent": "Snecma M88-2",
+    "provenance": "baseline_reference",
+    "inspection_interval_hours_nominal": 1100,
+    "inspection_interval_hours_min": 990,
+    "inspection_interval_hours_max": 1210
+   },
+   {
+    "_key": "cmp_osf_cooling",
+    "node_type": "Component",
+    "name": "sensor-head cooling",
+    "part_type": "COOLING",
+    "parent": "OSF (Optronique Secteur Frontal)",
+    "provenance": "baseline_reference",
+    "thermal_margin_c_nominal": 9,
+    "thermal_margin_c_min": 7,
+    "thermal_margin_c_max": 11
+   },
+   {
+    "_key": "cmp_rbe2_trm",
+    "node_type": "Component",
+    "name": "transmit/receive module",
+    "part_type": "ELECTRONICS",
+    "parent": "RBE2 AA",
+    "provenance": "baseline_reference",
+    "mtbf_hours_nominal": 10000,
+    "mtbf_hours_min": 8800,
+    "mtbf_hours_max": 11200
+   }
+  ]
+ },
+ "edges": {
+  "has_performance": [
+   {
+    "_from": "Platform/f_22a_raptor",
+    "_to": "Performance/f_22a_raptor",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_35a_lightning_ii",
+    "_to": "Performance/f_35a_lightning_ii",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_16c_fighting_falcon",
+    "_to": "Performance/f_16c_fighting_falcon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_57_felon",
+    "_to": "Performance/su_57_felon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_35s_flanker_e",
+    "_to": "Performance/su_35s_flanker_e",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/j_20_mighty_dragon",
+    "_to": "Performance/j_20_mighty_dragon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/jf_17_block_3_thunder",
+    "_to": "Performance/jf_17_block_3_thunder",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/eurofighter_typhoon",
+    "_to": "Performance/eurofighter_typhoon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/dassault_rafale",
+    "_to": "Performance/dassault_rafale",
+    "provenance": "baseline_csv"
+   }
+  ],
+  "has_signature": [
+   {
+    "_from": "Platform/f_22a_raptor",
+    "_to": "Signature/f_22a_raptor",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_35a_lightning_ii",
+    "_to": "Signature/f_35a_lightning_ii",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_16c_fighting_falcon",
+    "_to": "Signature/f_16c_fighting_falcon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_57_felon",
+    "_to": "Signature/su_57_felon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_35s_flanker_e",
+    "_to": "Signature/su_35s_flanker_e",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/j_20_mighty_dragon",
+    "_to": "Signature/j_20_mighty_dragon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/jf_17_block_3_thunder",
+    "_to": "Signature/jf_17_block_3_thunder",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/eurofighter_typhoon",
+    "_to": "Signature/eurofighter_typhoon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/dassault_rafale",
+    "_to": "Signature/dassault_rafale",
+    "provenance": "baseline_csv"
+   }
+  ],
+  "has_airframe": [
+   {
+    "_from": "Platform/f_22a_raptor",
+    "_to": "Airframe/f_22a_raptor",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_35a_lightning_ii",
+    "_to": "Airframe/f_35a_lightning_ii",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_16c_fighting_falcon",
+    "_to": "Airframe/f_16c_fighting_falcon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_57_felon",
+    "_to": "Airframe/su_57_felon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_35s_flanker_e",
+    "_to": "Airframe/su_35s_flanker_e",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/j_20_mighty_dragon",
+    "_to": "Airframe/j_20_mighty_dragon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/jf_17_block_3_thunder",
+    "_to": "Airframe/jf_17_block_3_thunder",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/eurofighter_typhoon",
+    "_to": "Airframe/eurofighter_typhoon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/dassault_rafale",
+    "_to": "Airframe/dassault_rafale",
+    "provenance": "baseline_csv"
+   }
+  ],
+  "has_program": [
+   {
+    "_from": "Platform/f_22a_raptor",
+    "_to": "Program/f_22a_raptor",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_35a_lightning_ii",
+    "_to": "Program/f_35a_lightning_ii",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_16c_fighting_falcon",
+    "_to": "Program/f_16c_fighting_falcon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_57_felon",
+    "_to": "Program/su_57_felon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_35s_flanker_e",
+    "_to": "Program/su_35s_flanker_e",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/j_20_mighty_dragon",
+    "_to": "Program/j_20_mighty_dragon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/jf_17_block_3_thunder",
+    "_to": "Program/jf_17_block_3_thunder",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/eurofighter_typhoon",
+    "_to": "Program/eurofighter_typhoon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/dassault_rafale",
+    "_to": "Program/dassault_rafale",
+    "provenance": "baseline_csv"
+   }
+  ],
+  "has_propulsion": [
+   {
+    "_from": "Platform/f_22a_raptor",
+    "_to": "Propulsion/f_22a_raptor",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_35a_lightning_ii",
+    "_to": "Propulsion/f_35a_lightning_ii",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_16c_fighting_falcon",
+    "_to": "Propulsion/f_16c_fighting_falcon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_57_felon",
+    "_to": "Propulsion/su_57_felon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_35s_flanker_e",
+    "_to": "Propulsion/su_35s_flanker_e",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/j_20_mighty_dragon",
+    "_to": "Propulsion/j_20_mighty_dragon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/jf_17_block_3_thunder",
+    "_to": "Propulsion/jf_17_block_3_thunder",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/eurofighter_typhoon",
+    "_to": "Propulsion/eurofighter_typhoon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/dassault_rafale",
+    "_to": "Propulsion/dassault_rafale",
+    "provenance": "baseline_csv"
+   }
+  ],
+  "has_sensors": [
+   {
+    "_from": "Platform/f_22a_raptor",
+    "_to": "Sensors/f_22a_raptor",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_35a_lightning_ii",
+    "_to": "Sensors/f_35a_lightning_ii",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_16c_fighting_falcon",
+    "_to": "Sensors/f_16c_fighting_falcon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_57_felon",
+    "_to": "Sensors/su_57_felon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_35s_flanker_e",
+    "_to": "Sensors/su_35s_flanker_e",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/j_20_mighty_dragon",
+    "_to": "Sensors/j_20_mighty_dragon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/jf_17_block_3_thunder",
+    "_to": "Sensors/jf_17_block_3_thunder",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/eurofighter_typhoon",
+    "_to": "Sensors/eurofighter_typhoon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/dassault_rafale",
+    "_to": "Sensors/dassault_rafale",
+    "provenance": "baseline_csv"
+   }
+  ],
+  "has_electronic_warfare": [
+   {
+    "_from": "Platform/f_22a_raptor",
+    "_to": "ElectronicWarfare/f_22a_raptor",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_35a_lightning_ii",
+    "_to": "ElectronicWarfare/f_35a_lightning_ii",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_16c_fighting_falcon",
+    "_to": "ElectronicWarfare/f_16c_fighting_falcon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_57_felon",
+    "_to": "ElectronicWarfare/su_57_felon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_35s_flanker_e",
+    "_to": "ElectronicWarfare/su_35s_flanker_e",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/j_20_mighty_dragon",
+    "_to": "ElectronicWarfare/j_20_mighty_dragon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/jf_17_block_3_thunder",
+    "_to": "ElectronicWarfare/jf_17_block_3_thunder",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/eurofighter_typhoon",
+    "_to": "ElectronicWarfare/eurofighter_typhoon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/dassault_rafale",
+    "_to": "ElectronicWarfare/dassault_rafale",
+    "provenance": "baseline_csv"
+   }
+  ],
+  "has_armament": [
+   {
+    "_from": "Platform/f_22a_raptor",
+    "_to": "Armament/f_22a_raptor",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_35a_lightning_ii",
+    "_to": "Armament/f_35a_lightning_ii",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_16c_fighting_falcon",
+    "_to": "Armament/f_16c_fighting_falcon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_57_felon",
+    "_to": "Armament/su_57_felon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_35s_flanker_e",
+    "_to": "Armament/su_35s_flanker_e",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/j_20_mighty_dragon",
+    "_to": "Armament/j_20_mighty_dragon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/jf_17_block_3_thunder",
+    "_to": "Armament/jf_17_block_3_thunder",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/eurofighter_typhoon",
+    "_to": "Armament/eurofighter_typhoon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/dassault_rafale",
+    "_to": "Armament/dassault_rafale",
+    "provenance": "baseline_csv"
+   }
+  ],
+  "has_operators": [
+   {
+    "_from": "Platform/f_22a_raptor",
+    "_to": "Operators/f_22a_raptor",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_35a_lightning_ii",
+    "_to": "Operators/f_35a_lightning_ii",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/f_16c_fighting_falcon",
+    "_to": "Operators/f_16c_fighting_falcon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_57_felon",
+    "_to": "Operators/su_57_felon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/su_35s_flanker_e",
+    "_to": "Operators/su_35s_flanker_e",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/j_20_mighty_dragon",
+    "_to": "Operators/j_20_mighty_dragon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/jf_17_block_3_thunder",
+    "_to": "Operators/jf_17_block_3_thunder",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/eurofighter_typhoon",
+    "_to": "Operators/eurofighter_typhoon",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Platform/dassault_rafale",
+    "_to": "Operators/dassault_rafale",
+    "provenance": "baseline_csv"
+   }
+  ],
+  "equipped_engine": [
+   {
+    "_from": "Propulsion/f_22a_raptor",
+    "_to": "Engine/pratt_whitney_f119_pw_100",
+    "count": 2,
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Propulsion/f_35a_lightning_ii",
+    "_to": "Engine/pratt_whitney_f135_pw_100",
+    "count": 1,
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Propulsion/f_16c_fighting_falcon",
+    "_to": "Engine/general_electric_f110_ge_100",
+    "count": 1,
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Propulsion/su_57_felon",
+    "_to": "Engine/saturn_al_41f1",
+    "count": 2,
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Propulsion/su_35s_flanker_e",
+    "_to": "Engine/saturn_al_41f1s",
+    "count": 2,
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Propulsion/j_20_mighty_dragon",
+    "_to": "Engine/ws_15",
+    "count": 2,
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Propulsion/jf_17_block_3_thunder",
+    "_to": "Engine/klimov_rd_93",
+    "count": 1,
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Propulsion/eurofighter_typhoon",
+    "_to": "Engine/eurojet_ej200",
+    "count": 2,
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Propulsion/dassault_rafale",
+    "_to": "Engine/snecma_m88_2",
+    "count": 2,
+    "provenance": "baseline_csv"
+   }
+  ],
+  "equipped_radar": [
+   {
+    "_from": "Sensors/f_22a_raptor",
+    "_to": "RadarSystem/an_apg_77",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Sensors/f_35a_lightning_ii",
+    "_to": "RadarSystem/an_apg_81",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Sensors/f_16c_fighting_falcon",
+    "_to": "RadarSystem/an_apg_68",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Sensors/su_57_felon",
+    "_to": "RadarSystem/sh121_mires",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Sensors/su_35s_flanker_e",
+    "_to": "RadarSystem/irbis_e_n035",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Sensors/j_20_mighty_dragon",
+    "_to": "RadarSystem/type_1475_klj_5",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Sensors/jf_17_block_3_thunder",
+    "_to": "RadarSystem/klj_7a",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Sensors/eurofighter_typhoon",
+    "_to": "RadarSystem/captor_e",
+    "provenance": "baseline_csv"
+   },
+   {
+    "_from": "Sensors/dassault_rafale",
+    "_to": "RadarSystem/rbe2_aa",
+    "provenance": "baseline_csv"
+   }
+  ],
+  "equipped_defensive_system": [
+   {
+    "_from": "ElectronicWarfare/f_22a_raptor",
+    "_to": "DefensiveSystem/def_alr94_ale52",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "ElectronicWarfare/f_22a_raptor",
+    "_to": "DefensiveSystem/def_ale47",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "ElectronicWarfare/f_35a_lightning_ii",
+    "_to": "DefensiveSystem/def_alq239",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "ElectronicWarfare/f_35a_lightning_ii",
+    "_to": "DefensiveSystem/def_ale47",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "ElectronicWarfare/f_16c_fighting_falcon",
+    "_to": "DefensiveSystem/def_alq184",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "ElectronicWarfare/f_16c_fighting_falcon",
+    "_to": "DefensiveSystem/def_ale47",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "ElectronicWarfare/su_57_felon",
+    "_to": "DefensiveSystem/def_l402_himalayas",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "ElectronicWarfare/su_57_felon",
+    "_to": "DefensiveSystem/def_app50",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "ElectronicWarfare/su_35s_flanker_e",
+    "_to": "DefensiveSystem/def_khibiny_l175m",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "ElectronicWarfare/su_35s_flanker_e",
+    "_to": "DefensiveSystem/def_app50",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "ElectronicWarfare/j_20_mighty_dragon",
+    "_to": "DefensiveSystem/def_j20_ews",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "ElectronicWarfare/j_20_mighty_dragon",
+    "_to": "DefensiveSystem/def_bmkz",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "ElectronicWarfare/jf_17_block_3_thunder",
+    "_to": "DefensiveSystem/def_kg600",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "ElectronicWarfare/jf_17_block_3_thunder",
+    "_to": "DefensiveSystem/def_bmkz",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "ElectronicWarfare/eurofighter_typhoon",
+    "_to": "DefensiveSystem/def_praetorian_dass",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "ElectronicWarfare/dassault_rafale",
+    "_to": "DefensiveSystem/def_spectra",
+    "provenance": "baseline_reference"
+   }
+  ],
+  "carries_weapon": [
+   {
+    "_from": "Armament/f_22a_raptor",
+    "_to": "Weapon/weapon_aim120c7",
+    "integration_status": "Operational",
+    "qty_typical": 6,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/f_22a_raptor",
+    "_to": "Weapon/weapon_aim9x",
+    "integration_status": "Operational",
+    "qty_typical": 2,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/f_35a_lightning_ii",
+    "_to": "Weapon/weapon_aim120c7",
+    "integration_status": "Operational",
+    "qty_typical": 4,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/f_35a_lightning_ii",
+    "_to": "Weapon/weapon_aim9x",
+    "integration_status": "Operational",
+    "qty_typical": 2,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/f_35a_lightning_ii",
+    "_to": "Weapon/weapon_gbu39",
+    "integration_status": "Operational",
+    "qty_typical": 4,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/f_35a_lightning_ii",
+    "_to": "Weapon/weapon_gbu31",
+    "integration_status": "Operational",
+    "qty_typical": 2,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/f_16c_fighting_falcon",
+    "_to": "Weapon/weapon_aim120c7",
+    "integration_status": "Operational",
+    "qty_typical": 4,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/f_16c_fighting_falcon",
+    "_to": "Weapon/weapon_aim9x",
+    "integration_status": "Operational",
+    "qty_typical": 2,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/f_16c_fighting_falcon",
+    "_to": "Weapon/weapon_gbu31",
+    "integration_status": "Operational",
+    "qty_typical": 2,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/f_16c_fighting_falcon",
+    "_to": "Weapon/weapon_gbu39",
+    "integration_status": "Operational",
+    "qty_typical": 4,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/su_57_felon",
+    "_to": "Weapon/weapon_r77m",
+    "integration_status": "Operational",
+    "qty_typical": 4,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/su_57_felon",
+    "_to": "Weapon/weapon_r73",
+    "integration_status": "Operational",
+    "qty_typical": 2,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/su_57_felon",
+    "_to": "Weapon/weapon_r37m",
+    "integration_status": "Operational",
+    "qty_typical": 2,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/su_57_felon",
+    "_to": "Weapon/weapon_kh38",
+    "integration_status": "Operational",
+    "qty_typical": 2,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/su_35s_flanker_e",
+    "_to": "Weapon/weapon_r77m",
+    "integration_status": "Operational",
+    "qty_typical": 4,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/su_35s_flanker_e",
+    "_to": "Weapon/weapon_r73",
+    "integration_status": "Operational",
+    "qty_typical": 2,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/su_35s_flanker_e",
+    "_to": "Weapon/weapon_r37m",
+    "integration_status": "Operational",
+    "qty_typical": 2,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/j_20_mighty_dragon",
+    "_to": "Weapon/weapon_pl15",
+    "integration_status": "Operational",
+    "qty_typical": 4,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/j_20_mighty_dragon",
+    "_to": "Weapon/weapon_pl10",
+    "integration_status": "Operational",
+    "qty_typical": 2,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/jf_17_block_3_thunder",
+    "_to": "Weapon/weapon_pl5e",
+    "integration_status": "Operational",
+    "qty_typical": 2,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/jf_17_block_3_thunder",
+    "_to": "Weapon/weapon_sd10",
+    "integration_status": "Operational",
+    "qty_typical": 4,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/eurofighter_typhoon",
+    "_to": "Weapon/weapon_meteor",
+    "integration_status": "Operational",
+    "qty_typical": 4,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/eurofighter_typhoon",
+    "_to": "Weapon/weapon_asraam",
+    "integration_status": "Operational",
+    "qty_typical": 2,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/dassault_rafale",
+    "_to": "Weapon/weapon_mica",
+    "integration_status": "Operational",
+    "qty_typical": 4,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Armament/dassault_rafale",
+    "_to": "Weapon/weapon_meteor",
+    "integration_status": "Operational",
+    "qty_typical": 2,
+    "provenance": "baseline_reference"
+   }
+  ],
+  "operated_by": [
+   {
+    "_from": "Operators/f_22a_raptor",
+    "_to": "Country/country_usa",
+    "variant": "F-22A",
+    "quantity_est": 186,
+    "since_year": 2005,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_35a_lightning_ii",
+    "_to": "Country/country_usa",
+    "variant": "F-35A",
+    "quantity_est": 450,
+    "since_year": 2016,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_35a_lightning_ii",
+    "_to": "Country/country_uk",
+    "variant": "F-35A",
+    "quantity_est": 40,
+    "since_year": 2018,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_35a_lightning_ii",
+    "_to": "Country/country_italy",
+    "variant": "F-35A",
+    "quantity_est": 30,
+    "since_year": 2018,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_35a_lightning_ii",
+    "_to": "Country/country_netherlands",
+    "variant": "F-35A",
+    "quantity_est": 24,
+    "since_year": 2019,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_35a_lightning_ii",
+    "_to": "Country/country_australia",
+    "variant": "F-35A",
+    "quantity_est": 60,
+    "since_year": 2018,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_35a_lightning_ii",
+    "_to": "Country/country_norway",
+    "variant": "F-35A",
+    "quantity_est": 40,
+    "since_year": 2017,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_35a_lightning_ii",
+    "_to": "Country/country_israel",
+    "variant": "F-35A",
+    "quantity_est": 33,
+    "since_year": 2016,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_35a_lightning_ii",
+    "_to": "Country/country_japan",
+    "variant": "F-35A",
+    "quantity_est": 40,
+    "since_year": 2019,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_35a_lightning_ii",
+    "_to": "Country/country_south_korea",
+    "variant": "F-35A",
+    "quantity_est": 40,
+    "since_year": 2019,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_35a_lightning_ii",
+    "_to": "Country/country_poland",
+    "variant": "F-35A",
+    "quantity_est": 32,
+    "since_year": 2024,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_16c_fighting_falcon",
+    "_to": "Country/country_usa",
+    "variant": "F-16C Block 50/52",
+    "quantity_est": 700,
+    "since_year": 1978,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_16c_fighting_falcon",
+    "_to": "Country/country_israel",
+    "variant": "F-16C/D",
+    "quantity_est": 175,
+    "since_year": 1987,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_16c_fighting_falcon",
+    "_to": "Country/country_egypt",
+    "variant": "F-16C/D",
+    "quantity_est": 220,
+    "since_year": 1982,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_16c_fighting_falcon",
+    "_to": "Country/country_turkey",
+    "variant": "F-16C/D",
+    "quantity_est": 245,
+    "since_year": 1987,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_16c_fighting_falcon",
+    "_to": "Country/country_greece",
+    "variant": "F-16C/D",
+    "quantity_est": 154,
+    "since_year": 1988,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_16c_fighting_falcon",
+    "_to": "Country/country_poland",
+    "variant": "F-16C/D Block 52+",
+    "quantity_est": 48,
+    "since_year": 2006,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_16c_fighting_falcon",
+    "_to": "Country/country_south_korea",
+    "variant": "KF-16C/D",
+    "quantity_est": 160,
+    "since_year": 1986,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_16c_fighting_falcon",
+    "_to": "Country/country_taiwan",
+    "variant": "F-16A/B upgraded to V",
+    "quantity_est": 143,
+    "since_year": 1997,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_16c_fighting_falcon",
+    "_to": "Country/country_chile",
+    "variant": "F-16C/D Block 50",
+    "quantity_est": 10,
+    "since_year": 2006,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/f_16c_fighting_falcon",
+    "_to": "Country/country_jordan",
+    "variant": "F-16A/B/C/D",
+    "quantity_est": 63,
+    "since_year": 1997,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/su_57_felon",
+    "_to": "Country/country_russia",
+    "variant": "Su-57",
+    "quantity_est": 30,
+    "since_year": 2020,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/su_35s_flanker_e",
+    "_to": "Country/country_russia",
+    "variant": "Su-35S",
+    "quantity_est": 100,
+    "since_year": 2014,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/su_35s_flanker_e",
+    "_to": "Country/country_china",
+    "variant": "Su-35SK",
+    "quantity_est": 24,
+    "since_year": 2018,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/su_35s_flanker_e",
+    "_to": "Country/country_egypt",
+    "variant": "Su-35S",
+    "quantity_est": 24,
+    "since_year": 2024,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/su_35s_flanker_e",
+    "_to": "Country/country_iran",
+    "variant": "Su-35S",
+    "quantity_est": 24,
+    "since_year": 2025,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/su_35s_flanker_e",
+    "_to": "Country/country_algeria",
+    "variant": "Su-35S",
+    "quantity_est": 14,
+    "since_year": 2019,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/j_20_mighty_dragon",
+    "_to": "Country/country_china",
+    "variant": "J-20",
+    "quantity_est": 250,
+    "since_year": 2017,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/jf_17_block_3_thunder",
+    "_to": "Country/country_pakistan",
+    "variant": "JF-17 Block 3",
+    "quantity_est": 150,
+    "since_year": 2007,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/jf_17_block_3_thunder",
+    "_to": "Country/country_myanmar",
+    "variant": "JF-17 Block 2",
+    "quantity_est": 16,
+    "since_year": 2018,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/jf_17_block_3_thunder",
+    "_to": "Country/country_nigeria",
+    "variant": "JF-17 Block 2",
+    "quantity_est": 6,
+    "since_year": 2021,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/eurofighter_typhoon",
+    "_to": "Country/country_uk",
+    "variant": "Typhoon",
+    "quantity_est": 160,
+    "since_year": 2003,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/eurofighter_typhoon",
+    "_to": "Country/country_germany",
+    "variant": "Typhoon",
+    "quantity_est": 138,
+    "since_year": 2004,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/eurofighter_typhoon",
+    "_to": "Country/country_italy",
+    "variant": "Typhoon",
+    "quantity_est": 96,
+    "since_year": 2004,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/eurofighter_typhoon",
+    "_to": "Country/country_spain",
+    "variant": "Typhoon",
+    "quantity_est": 73,
+    "since_year": 2004,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/eurofighter_typhoon",
+    "_to": "Country/country_austria",
+    "variant": "Typhoon",
+    "quantity_est": 15,
+    "since_year": 2007,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/eurofighter_typhoon",
+    "_to": "Country/country_saudi_arabia",
+    "variant": "Typhoon",
+    "quantity_est": 72,
+    "since_year": 2009,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/eurofighter_typhoon",
+    "_to": "Country/country_oman",
+    "variant": "Typhoon",
+    "quantity_est": 12,
+    "since_year": 2017,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/eurofighter_typhoon",
+    "_to": "Country/country_kuwait",
+    "variant": "Typhoon",
+    "quantity_est": 28,
+    "since_year": 2020,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/eurofighter_typhoon",
+    "_to": "Country/country_qatar",
+    "variant": "Typhoon",
+    "quantity_est": 24,
+    "since_year": 2022,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/dassault_rafale",
+    "_to": "Country/country_france",
+    "variant": "Rafale C/B",
+    "quantity_est": 137,
+    "since_year": 2001,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/dassault_rafale",
+    "_to": "Country/country_egypt",
+    "variant": "Rafale EM/DM",
+    "quantity_est": 54,
+    "since_year": 2015,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/dassault_rafale",
+    "_to": "Country/country_qatar",
+    "variant": "Rafale QA/QB",
+    "quantity_est": 36,
+    "since_year": 2015,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/dassault_rafale",
+    "_to": "Country/country_india",
+    "variant": "Rafale EH/DH",
+    "quantity_est": 36,
+    "since_year": 2020,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/dassault_rafale",
+    "_to": "Country/country_greece",
+    "variant": "Rafale DM",
+    "quantity_est": 24,
+    "since_year": 2021,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/dassault_rafale",
+    "_to": "Country/country_croatia",
+    "variant": "Rafale F3-R",
+    "quantity_est": 12,
+    "since_year": 2024,
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Operators/dassault_rafale",
+    "_to": "Country/country_indonesia",
+    "variant": "Rafale F4",
+    "quantity_est": 6,
+    "since_year": 2026,
+    "provenance": "baseline_reference"
+   }
+  ],
+  "equipped_sensor": [
+   {
+    "_from": "Sensors/f_35a_lightning_ii",
+    "_to": "Sensor/sensor_das",
+    "integration_status": "Operational",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Sensors/f_16c_fighting_falcon",
+    "_to": "Sensor/sensor_sniper_atp",
+    "integration_status": "Operational",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Sensors/f_16c_fighting_falcon",
+    "_to": "Sensor/sensor_mids_lvt",
+    "integration_status": "Operational",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Sensors/su_57_felon",
+    "_to": "Sensor/sensor_51_40e",
+    "integration_status": "Operational",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Sensors/su_35s_flanker_e",
+    "_to": "Sensor/sensor_ols35",
+    "integration_status": "Operational",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Sensors/j_20_mighty_dragon",
+    "_to": "Sensor/sensor_eots31",
+    "integration_status": "Operational",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Sensors/eurofighter_typhoon",
+    "_to": "Sensor/sensor_pirate",
+    "integration_status": "Operational",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Sensors/eurofighter_typhoon",
+    "_to": "Sensor/sensor_striker2",
+    "integration_status": "Integrated",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Sensors/dassault_rafale",
+    "_to": "Sensor/sensor_osf",
+    "integration_status": "Operational",
+    "provenance": "baseline_reference"
+   }
+  ],
+  "has_component": [
+   {
+    "_from": "Weapon/weapon_aim120c7",
+    "_to": "Component/cmp_aim120_guidance",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_aim120c7",
+    "_to": "Component/cmp_aim120_motor",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_aim9x",
+    "_to": "Component/cmp_aim9x_battery",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_aim9x",
+    "_to": "Component/cmp_aim9x_actuator",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_aim9x",
+    "_to": "Component/cmp_aim9x_thruster",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_gbu31",
+    "_to": "Component/cmp_gbu31_fuze",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_gbu39",
+    "_to": "Component/cmp_gbu39_arming",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "DefensiveSystem/def_alq239",
+    "_to": "Component/cmp_alq239_processor",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "DefensiveSystem/def_alq184",
+    "_to": "Component/cmp_alq184_twt",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_r37m",
+    "_to": "Component/cmp_r37m_guidance",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_r37m",
+    "_to": "Component/cmp_r37m_battery",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_r73",
+    "_to": "Component/cmp_r73_propellant",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "DefensiveSystem/def_khibiny_l175m",
+    "_to": "Component/cmp_khibiny_twt",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_r77m",
+    "_to": "Component/cmp_r77_igniter",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_r77m",
+    "_to": "Component/cmp_r77_actuator",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_pl10",
+    "_to": "Component/cmp_pl10_motor",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_pl10",
+    "_to": "Component/cmp_pl10_battery",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "DefensiveSystem/def_bmkz",
+    "_to": "Component/cmp_bmkz_psu",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_pl5e",
+    "_to": "Component/cmp_pl5e_guidance",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_pl5e",
+    "_to": "Component/cmp_pl5e_battery",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_asraam",
+    "_to": "Component/cmp_asraam_cooling",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_asraam",
+    "_to": "Component/cmp_asraam_actuator",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "DefensiveSystem/def_praetorian_dass",
+    "_to": "Component/cmp_praetorian_receiver",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "DefensiveSystem/def_praetorian_dass",
+    "_to": "Component/cmp_praetorian_psu",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_mica",
+    "_to": "Component/cmp_mica_guidance",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_mica",
+    "_to": "Component/cmp_mica_datalink",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "DefensiveSystem/def_spectra",
+    "_to": "Component/cmp_spectra_amplifier",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "DefensiveSystem/def_spectra",
+    "_to": "Component/cmp_spectra_antenna",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_meteor",
+    "_to": "Component/cmp_meteor_motor",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_meteor",
+    "_to": "Component/cmp_meteor_datalink",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Engine/pratt_whitney_f119_pw_100",
+    "_to": "Component/cmp_f119_nozzle",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "DefensiveSystem/def_ale47",
+    "_to": "Component/cmp_ale47_ejector",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "RadarSystem/an_apg_77",
+    "_to": "Component/cmp_apg77_trm",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Engine/pratt_whitney_f135_pw_100",
+    "_to": "Component/cmp_f135_bleed",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "RadarSystem/an_apg_81",
+    "_to": "Component/cmp_apg81_psu",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Sensor/sensor_das",
+    "_to": "Component/cmp_das_cooling",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Engine/general_electric_f110_ge_100",
+    "_to": "Component/cmp_f110_nozzle",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Sensor/sensor_sniper_atp",
+    "_to": "Component/cmp_sniper_gimbal",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Engine/saturn_al_41f1",
+    "_to": "Component/cmp_al41f1_blades",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Sensor/sensor_51_40e",
+    "_to": "Component/cmp_51_40e_cooling",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_kh38",
+    "_to": "Component/cmp_kh38_datalink",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "DefensiveSystem/def_l402_himalayas",
+    "_to": "Component/cmp_l402_antenna",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Engine/saturn_al_41f1s",
+    "_to": "Component/cmp_al41f1s_pump",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Sensor/sensor_ols35",
+    "_to": "Component/cmp_ols35_gimbal",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Engine/ws_15",
+    "_to": "Component/cmp_ws15_blades",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Sensor/sensor_eots31",
+    "_to": "Component/cmp_eots31_gimbal",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "DefensiveSystem/def_j20_ews",
+    "_to": "Component/cmp_j20ews_processor",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Engine/klimov_rd_93",
+    "_to": "Component/cmp_rd93_bleed",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "RadarSystem/klj_7a",
+    "_to": "Component/cmp_klj7a_trm",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "DefensiveSystem/def_kg600",
+    "_to": "Component/cmp_kg600_amplifier",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Weapon/weapon_sd10",
+    "_to": "Component/cmp_sd10_actuator",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Engine/eurojet_ej200",
+    "_to": "Component/cmp_ej200_blades",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Sensor/sensor_pirate",
+    "_to": "Component/cmp_pirate_gimbal",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Sensor/sensor_striker2",
+    "_to": "Component/cmp_striker2_processor",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Engine/snecma_m88_2",
+    "_to": "Component/cmp_m88_pump",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "Sensor/sensor_osf",
+    "_to": "Component/cmp_osf_cooling",
+    "provenance": "baseline_reference"
+   },
+   {
+    "_from": "RadarSystem/rbe2_aa",
+    "_to": "Component/cmp_rbe2_trm",
+    "provenance": "baseline_reference"
+   }
+  ]
+ }
+}

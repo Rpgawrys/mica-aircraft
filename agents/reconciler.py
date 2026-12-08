@@ -106,7 +106,66 @@ def _trim(obj, cap=9000):
     return s if len(s) <= cap else s[:cap] + "\n...(truncated)"
 
 
+MODE = os.environ.get("RECONCILER_MODE", "catalog").strip().lower()
+CORPUS_CAP = int(os.environ.get("RECONCILER_CORPUS_CAP", "60000"))
+
+
+def _is_kind(p):
+    """A card from the catalog pipeline (kinds/aircraft.py), as opposed to a legacy proposal."""
+    from kinds import aircraft as K
+    return isinstance(p, dict) and p.get("op") in K.OPS and any(k in p for k in ("rows", "new", "targets", "items"))
+
+
 def run(question, structured, unstructured, platform=None, client=None):
+    """Agent 3. Reads agent 1's rows, agent 2's corpus answer and the numbered catalog, and
+    returns cards whose kind, verdicts and model values were worked out in code
+    (kinds/aircraft.py). RECONCILER_MODE=legacy restores the free-form proposals."""
+    if MODE == "legacy":
+        return _run_legacy(question, structured, unstructured, platform, client)
+    from kinds import aircraft as K
+    out = {"agent": "reconciler", "mode": "catalog", "summary": None, "official": [], "conflicts": [],
+           "outside_model": {"count": 0, "examples": []}, "proposals": [], "dropped": [],
+           "corroborated": [], "not_in_model": [], "contradictions": [], "error": None}
+    try:
+        rows = K.catalog()
+        parts = []
+        if platform:
+            parts.append("Platform in focus: %s" % platform)
+        else:
+            parts.append("Scope: every platform in the model and the whole document corpus. No single platform "
+                         "is in focus, so name the platform each finding belongs to.")
+        parts.append("Analyst question: %s" % question)
+        parts.append("(A) MODEL QUERY RESULT\n%s" % _trim({
+            "asked_of_the_model": structured.get("model_request") or question,
+            "aql": structured.get("aql"), "row_count": structured.get("row_count"),
+            "rows": structured.get("rows"), "error": structured.get("error")}))
+        answer = unstructured.get("answer") or ""
+        if len(answer) > CORPUS_CAP:
+            answer = answer[:CORPUS_CAP] + "\n...(truncated)"
+        srcs = [{"id": s.get("id"), "file": s.get("source") or s.get("document")}
+                for s in unstructured.get("sources") or []]
+        parts.append("(B) CORPUS ANSWER\n%s" % json.dumps({
+            "configured": unstructured.get("configured"), "error": unstructured.get("error"),
+            "answer": answer, "citations": srcs}, indent=1, default=str))
+        parts.append("(C) MODEL CATALOG\n%s" % K.catalog_text(platform, rows))
+        data = llm.complete_json(K.RECONCILE_SYSTEM, "\n\n".join(parts), model=MODEL, max_tokens=16000)
+        cards, dropped = K.proposals_from(data, rows)
+        om = data.get("outside_model") or {}
+        out.update({"summary": data.get("summary"), "official": data.get("official") or [],
+                    "conflicts": data.get("conflicts") or [],
+                    "outside_model": om if isinstance(om, dict) else {"count": 0, "examples": []},
+                    "proposals": cards, "dropped": dropped,
+                    "sections": {k: sum(1 for c in cards if c["op"] == k) for k in K.OPS}})
+        # the older answer fields, for anything that still reads them
+        out["corroborated"] = [c["title"] for c in cards if c["op"] == "validate"]
+        out["not_in_model"] = [c["title"] for c in cards if c["op"] == "new"]
+        out["contradictions"] = out["conflicts"] + [c["title"] for c in cards if c.get("conflict")]
+    except Exception as e:                             # noqa: BLE001
+        out["error"] = "%s: %s" % (type(e).__name__, e)
+    return out
+
+
+def _run_legacy(question, structured, unstructured, platform=None, client=None):
     out = {"agent": "reconciler", "summary": None, "official": [],
            "corroborated": [], "not_in_model": [], "contradictions": [],
            "proposals": [], "error": None}
@@ -146,9 +205,13 @@ def run(question, structured, unstructured, platform=None, client=None):
 
 
 # ------------------------------------------------------------------ applying
-def apply_proposal(p, actor="analyst"):
+def apply_proposal(p, actor="analyst", item=None):
     """Execute an accepted proposal against the structured graph, stamped with
-    provenance so it is distinguishable from baseline content forever after."""
+    provenance so it is distinguishable from baseline content forever after.
+    A catalog card applies one item (or all of them when item is None)."""
+    if _is_kind(p):
+        from kinds import aircraft as K
+        return K.apply(p, item=item, actor=actor)
     import datetime
     stamp = {"provenance": "evidence_accepted",
              "accepted_by": actor,
@@ -194,6 +257,9 @@ def apply_proposal(p, actor="analyst"):
 
 def undo(u):
     op = u.get("op")
+    if op == "aircraft":
+        from kinds import aircraft as K
+        return K.undo(u)
     if op == "delete_vertex":
         return arango.delete_vertex(u["collection"], u["key"])
     if op == "delete_edge":
@@ -218,6 +284,9 @@ def _anchor(p, undo=None):
     undo token stored when the change was applied.
     """
     op = p.get("op")
+    if _is_kind(p):
+        from kinds import aircraft as K
+        return K.anchor(p, undo)
     if op == "update_vertex" and p.get("collection") and p.get("key"):
         return "%s/%s" % (p["collection"], p["key"])
     if op == "flag_discrepancy" and p.get("target"):
@@ -236,7 +305,19 @@ def change_context(p, undo=None):
     query that works whether or not the deep link opens."""
     op = p.get("op")
     written = []
-    if op == "add_vertex":
+    if _is_kind(p):
+        if op == "new":
+            n = p.get("new") or {}
+            if not n.get("link_only"):
+                written.append({"name": n.get("entity_type"), "role": "node added"})
+            written.append({"name": n.get("edge_collection"), "role": "edge added"})
+        else:
+            role = {"validate": "corroboration recorded", "update": "value changed",
+                    "attention": "flagged, not modified"}.get(op, op)
+            for c in sorted({str(r.get("key") or "").split("/", 1)[0]
+                             for r in (p.get("rows") or []) + (p.get("targets") or []) if r.get("key")}):
+                written.append({"name": c, "role": role})
+    elif op == "add_vertex":
         written.append({"name": p.get("collection"), "role": "node added"})
     elif op == "update_vertex":
         written.append({"name": p.get("collection"), "role": "node updated"})
@@ -378,6 +459,9 @@ def target_link(p):
     from urllib.parse import quote
     op = p.get("op")
     out = []
+    if _is_kind(p):
+        from kinds import aircraft as K
+        return K.target_link(p)
     if op == "update_vertex" and p.get("collection") and p.get("key"):
         out.append({"id": "%s/%s" % (p["collection"], p["key"]),
                     "url": _doc_url(p["collection"], p["key"]),

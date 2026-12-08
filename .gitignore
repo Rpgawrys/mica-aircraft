@@ -15,3 +15,8 @@ MICA_PROJECT_HANDOFF.md
 corpus/*.zip
 corpus/**/*.xlsx
 *.pptx
+
+# local runtime state: demo-mode answers, per-document cache, settings, checker logs
+data/demo_cache/
+data/runtime_settings.json
+build/logs/

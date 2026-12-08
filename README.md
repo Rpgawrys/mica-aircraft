@@ -75,6 +75,20 @@ How it was generated:
 
 A parallel "weak" variant that never names the aircraft exists for controlled entity-resolution experiments and is not used by this app.
 
+## Version 2: checked, numeric answers
+
+Version 2 applies the lessons from MICA Radar. It runs as its own deployment profile ("success · v2" in the gear menu) with its own model database, corpus project and retriever, so the v1 setup keeps working unchanged.
+
+- **New data.** `aircraft_model_v2` gives every estimated figure a band and adds non-radar sensors and the components of each system. A 197-document numeric corpus (`corpus/v2/`) states the values each document implies, and a ground truth is written from the same claims.
+- **Agent 3 proposes against a numbered catalog** of every element, link and part (`kinds/aircraft.py`). It answers with catalog numbers and the documents' numbers. Code reads the model's value, computes every verdict (within, reaches past, far outside, moves forward), and corrects the kind when the numbers disagree with the agent.
+- **Code rules after the LLM.** A "new" element the model already holds becomes a comparison. A value cited to a document that does not hold it moves to the one that does, or is set aside. A figure hung on an element its document never names moves to the element it does name. Two documents on one figure merge into one card, and two that cannot both be right become a question for the analyst. A hedge sets the confidence, never the kind.
+- **Agent 2 reads one document at a time** for the platform in question, scoped to the document's title and partition, and checks each answer carries the document's reported values. The descriptions do not depend on the question, so they are cached and only the first question about a platform pays for them.
+- **Agent 1 asks the model only for its own data.** The question is rewritten first, the schema lists the stored values of every categorical field, and a rows check retries once when the result does not answer the request.
+- **Cards you can read at a glance.** Tabs per kind with attention first. Each card shows the platform and document, a comparison table with computed verdict chips, range bars, before-and-after limits, status ladders, "View exact change", and per-item accept and reject. Every change is undoable.
+- **Demo mode** (gear menu) answers repeated questions from a cache and re-runs the code rules on every cached card. `build/check_truth.py` scores answers against the ground truth.
+
+Set `RECONCILER_MODE=legacy` to return agent 3 to free-form proposals, `CORPUS_PER_DOCUMENT=0` to send agent 2 a single query, and `AQL_MODEL_ONLY=0` or `AQL_ROWS_CHECK=0` to turn off agent 1's rewrite or rows check.
+
 ## Running it
 
 ```bash
@@ -108,5 +122,10 @@ Credentials come from the shell; `.env` holds only topology (database names, ser
 | `arango_client.py`, `llm.py`, `overview.py` | HTTP client, model provider, data-overview queries |
 | `build_graph_model.py`, `gen_schema_doc.py` | build and load the structured model |
 | `corpus/` | Kaggle CSV, synthetic layer, the 180 evidence documents and their generators |
+| `corpus/v2/` | v2 model layer, claims, the 197 numeric documents, manifest, ground truth, AutoGraph build |
+| `kinds/` | the catalog, verdicts, code rules, exact-change diff, and apply and undo for agent 3 and agent 4 |
+| `corpus_store.py`, `demo_cache.py` | the active corpus on disk; demo mode |
+| `build_model_v2.py`, `build/` | build and load the v2 model; badge questions and the ground-truth checker |
+| `static/cards.js`, `static/cards.css` | answer cards and their graphics |
 | `data/` | `schema.json` (shape as built), `graph_model.json`, `schema.md` (live) |
 | `static/index.html` | the analyst console |

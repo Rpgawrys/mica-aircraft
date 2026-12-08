@@ -10,6 +10,7 @@ Contracts follow the ArangoDB Core API OpenAPI spec (3.12.9).
 """
 
 import os
+import threading
 import time
 
 import requests
@@ -21,6 +22,18 @@ STRUCTURED_DB = os.environ.get("STRUCTURED_DB_NAME", "aircraft_model")
 GRAPH = "aircraft_model"
 
 TIMEOUT = 60
+
+# One keep-alive connection per thread. A fresh HTTPS connection to a remote
+# deployment costs about 0.3 s per query; a reused one about 0.1 s. Measured
+# 2026-09-28 against the EU cluster, where 37 sequential calls took 15 s.
+_local = threading.local()
+
+
+def _http():
+    s = getattr(_local, "s", None)
+    if s is None:
+        s = _local.s = requests.Session()
+    return s
 _jwt = {"token": None, "at": 0}
 
 
@@ -49,7 +62,7 @@ def aql(query, bind_vars=None, db=None, limit_batch=200):
     db = db or STRUCTURED_DB
     payload = {"query": query, "bindVars": bind_vars or {},
                "batchSize": limit_batch, "count": True}
-    r = requests.post(_url(db, "/_api/cursor"), json=payload,
+    r = _http().post(_url(db, "/_api/cursor"), json=payload,
                       auth=(USER, PW), timeout=TIMEOUT)
     body = r.json()
     if body.get("error"):
@@ -58,7 +71,7 @@ def aql(query, bind_vars=None, db=None, limit_batch=200):
     # drain additional batches if the result set is larger than one batch
     cursor_id = body.get("id")
     while body.get("hasMore") and cursor_id:
-        r2 = requests.post(_url(db, "/_api/cursor/%s" % cursor_id),
+        r2 = _http().post(_url(db, "/_api/cursor/%s" % cursor_id),
                            auth=(USER, PW), timeout=TIMEOUT)
         body = r2.json()
         if body.get("error"):
@@ -70,7 +83,7 @@ def aql(query, bind_vars=None, db=None, limit_batch=200):
 def explain(query, bind_vars=None, db=None):
     """Validate a query without running it - used to reject unsafe/invalid AQL."""
     db = db or STRUCTURED_DB
-    r = requests.post(_url(db, "/_api/explain"),
+    r = _http().post(_url(db, "/_api/explain"),
                       json={"query": query, "bindVars": bind_vars or {}},
                       auth=(USER, PW), timeout=TIMEOUT)
     body = r.json()

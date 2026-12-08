@@ -1,0 +1,70 @@
+/* Answer cards (LESSONS_FOR_AIRCRAFT.md section 5): the analyst sees the
+   difference before reading a word. */
+:root{ --violet:#6A3D8F; --violet-bg:#F1EBF6; --teal:#2C6E8F; --teal-bg:#E7F1F6; }
+
+.ktabs{display:flex;gap:4px;flex-wrap:wrap;margin:18px 0 12px;border-bottom:1px solid var(--line)}
+.ktabs button{background:transparent;color:var(--muted);border:0;border-radius:0;padding:8px 14px;
+  font-size:13px;font-weight:600;border-bottom:2px solid transparent;margin-bottom:-1px}
+.ktabs button:hover{background:#F0F4F6;color:var(--ink)}
+.ktabs button.on{color:var(--ink);border-bottom-color:var(--kc,var(--ink))}
+.ktabs .n{display:inline-block;min-width:19px;padding:0 6px;margin-left:6px;border-radius:10px;
+  font-size:11px;line-height:18px;background:#EDF2F5;color:var(--slate)}
+.ktabs button.on .n{background:var(--kc,var(--ink));color:#fff}
+.kpane{display:none}.kpane.on{display:block}
+.kintro{font-size:12.5px;color:var(--muted);margin:0 0 10px}
+
+.card2{border:1px solid var(--line);border-left:4px solid var(--kc,#8A9AA3);border-radius:9px;
+  padding:13px 16px 12px;margin-bottom:12px;background:#fff}
+.card2.done{background:var(--green-bg)} .card2.gone{opacity:.55}
+.pills{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:6px;font-size:11.5px}
+.pills .pl{background:#E7EDF1;color:var(--slate);border-radius:20px;padding:2px 9px;font-weight:600}
+.pills .pd{background:var(--amber-bg);color:#8A5F14;border-radius:20px;padding:2px 9px;font-weight:600;cursor:help}
+.pills .x{color:var(--muted)}
+.pills .kind{margin-left:auto;font-weight:700;text-transform:uppercase;letter-spacing:.4px;font-size:10.5px;
+  color:var(--kc)}
+.card2 h4{margin:0 0 4px;font-size:15px}
+.card2 .vt{font-size:13px;color:#3A4A54;margin:0 0 8px}
+.fix{font-size:12px;background:#F4F6F7;border:1px solid var(--line);border-radius:6px;padding:5px 9px;
+  margin:6px 0;color:#43535C}
+.fix b{color:var(--ink)}
+.q{font-size:13.5px;background:var(--teal-bg);color:#1F4F66;border-radius:7px;padding:8px 11px;margin:8px 0}
+
+table.cmp{margin:8px 0 2px;font-size:12.5px}
+table.cmp td{vertical-align:middle}
+table.cmp td.p{color:#43535C;width:26%}
+table.cmp td.m,table.cmp td.e{font-variant-numeric:tabular-nums;white-space:nowrap}
+table.cmp tr.viz td{border-bottom:1px solid var(--line);padding:0 9px 8px}
+.vchip{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.3px;text-transform:uppercase;
+  padding:2px 7px;border-radius:4px;white-space:nowrap}
+.v-g{background:var(--green-bg);color:var(--green)} .v-a{background:var(--amber-bg);color:var(--amber)}
+.v-r{background:var(--red-bg);color:var(--red)} .v-v{background:var(--violet-bg);color:var(--violet)}
+.v-n{background:#EDF2F5;color:var(--muted)}
+svg.rb{display:block;width:100%;max-width:640px;height:auto}
+.steps{display:flex;gap:4px;align-items:center;flex-wrap:wrap;font-size:11.5px;margin:2px 0}
+.steps span{padding:2px 8px;border-radius:12px;background:#EDF2F5;color:var(--muted)}
+.steps span.m{background:#DDE5EA;color:var(--slate);font-weight:700}
+.steps span.e{outline:2px solid var(--violet);color:var(--violet);background:#fff;font-weight:700}
+.steps span.m.e{background:var(--green-bg);outline-color:var(--green);color:var(--green)}
+.steps i{color:#B3C0C7;font-style:normal}
+.chips2 span{display:inline-block;font-size:11.5px;border-radius:4px;padding:2px 7px;margin:2px 3px 2px 0;
+  background:var(--green-bg);color:var(--green)}
+.chips2 span.add{background:#fff;border:1px dashed var(--violet);color:var(--violet)}
+.chips2 span.held{background:#EDF2F5;color:var(--slate)}
+
+.newbox{border:1px dashed var(--violet);border-radius:8px;padding:9px 12px;margin:8px 0;font-size:13px}
+.newbox .t{font-weight:700;color:var(--violet)}
+.newbox .near{font-size:12px;color:var(--muted);margin-top:5px}
+
+.items{margin-top:10px;border-top:1px dotted var(--line);padding-top:8px}
+.item{display:flex;gap:10px;align-items:center;font-size:12.5px;padding:4px 0}
+.item .w{flex:1;color:#3A4A54}
+.item .st{font-size:11.5px;font-weight:700}
+.item.acc .st{color:var(--green)} .item.rej .st{color:var(--muted)} .item.rej .w{text-decoration:line-through}
+.cardacts{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.linkbtn{background:transparent;color:var(--slate-hi);padding:4px 2px;font-size:12.5px;font-weight:600;
+  text-decoration:underline}
+.linkbtn:hover{background:transparent;color:var(--ink)}
+table.diff{font-size:12px} table.diff td.ch{color:var(--amber);font-weight:700}
+
+.perdoc td{font-size:12px} .cov{display:inline-block;height:7px;border-radius:4px;background:var(--green);vertical-align:middle}
+.dropped{font-size:12.5px;color:var(--muted);margin-top:10px}

@@ -1,0 +1,4217 @@
+{
+ "documents": [
+  {
+   "filename": "f22a_rcs_modeling_brief.md",
+   "category": "f22a",
+   "title": "Frontal-Aspect RCS Reassessment for a Fifth-Generation Air Superiority Platform",
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "platform_names": [
+    "F-22A Raptor"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Independent Modeling Brief",
+   "source": "Aerospace Signature Analysis Group",
+   "date": "2026-02-11",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "f22a_sortie_radius_tracker_note.md",
+   "category": "f22a",
+   "title": "Observed change in F-22A external tank compatibility",
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "platform_names": [
+    "F-22A Raptor"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source aviation tracking community, post #4471",
+   "date": "2026-04-03",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "aim9x_seeker_sensitivity_bulletin.md",
+   "category": "f22a",
+   "title": "AIM-9X Sidewinder Block II - Seeker Sensitivity Enhancement",
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-22A Raptor",
+    "F-35A Lightning II",
+    "F-16C Fighting Falcon"
+   ],
+   "system": "AIM-9X Sidewinder Block II",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Missile Systems Product Bulletin 2026-07",
+   "date": "2026-01-22",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "alr94_receiver_recalibration_note.md",
+   "category": "f22a",
+   "title": "Receiver array recalibration extends passive detection range",
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "platform_names": [
+    "F-22A Raptor"
+   ],
+   "system": "AN/ALR-94 / AN/ALE-52 Integrated EW Suite",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Electronic Warfare Industry Digest, Issue 118",
+   "date": "2026-05-09",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "aim120c7_guidance_section_reliability_notice.md",
+   "category": "f22a",
+   "title": "Guidance Section Anomaly - AIM-120C-7 Inventory Sample",
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-22A Raptor",
+    "F-35A Lightning II",
+    "F-16C Fighting Falcon"
+   ],
+   "system": "AIM-120C-7 AMRAAM",
+   "part": "guidance computer",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Munitions Depot Quality Notice DQ-2026-0447",
+   "date": "2026-03-17",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "f35a_rf_signature_modeling_study.md",
+   "category": "f35a",
+   "title": "Frontal-Aspect RCS Estimate for a Single-Engine Stealth Multirole Platform",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Independent Modeling Study",
+   "source": "Independent RF Signature Modeling Study 2026",
+   "date": "2026-01-30",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "f35a_combat_radius_tracker_note.md",
+   "category": "f35a",
+   "title": "Refueling procedure change may extend effective combat radius",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source aviation tracking community, post #5502",
+   "date": "2026-04-28",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "f35a_service_ceiling_program_brief.md",
+   "category": "f35a",
+   "title": "High-Altitude Test Campaign Summary - Service Ceiling Figures",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Program Office Brief",
+   "source": "Joint Program Office Test Summary, Rev. C",
+   "date": "2026-06-02",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "alq239_bandwidth_expansion_notice.md",
+   "category": "f35a",
+   "title": "AN/ALQ-239 Barracuda - Expanded Frequency Coverage Notice",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": "AN/ALQ-239 Barracuda",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Electronic Warfare Systems Bulletin 2026-11",
+   "date": "2026-02-19",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "gbu39_glide_range_industry_note.md",
+   "category": "f35a",
+   "title": "Wing-kit refinement said to extend GBU-39 glide range",
+   "platforms": [
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-35A Lightning II",
+    "F-16C Fighting Falcon"
+   ],
+   "system": "GBU-39 Small Diameter Bomb",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Precision Munitions Industry Digest, Issue 63",
+   "date": "2026-03-25",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "aim9x_reaction_thruster_note.md",
+   "category": "f22a",
+   "title": "AIM-9X Sidewinder Block II - Reaction Control Thruster Servicing Note",
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-22A Raptor",
+    "F-35A Lightning II",
+    "F-16C Fighting Falcon"
+   ],
+   "system": "AIM-9X Sidewinder Block II",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Missile Systems Product Bulletin 2026-09",
+   "date": "2026-05-14",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "alq239_processor_module_advisory.md",
+   "category": "f35a",
+   "title": "Processor module fault reported in Barracuda EW suite units",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": "AN/ALQ-239 Barracuda",
+   "part": "processor module",
+   "doc_type": "Maintenance Advisory",
+   "source": "Electronic Systems Sustainment Advisory ES-2026-0212",
+   "date": "2026-04-11",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "gbu31_fuze_timing_depot_report.md",
+   "category": "f35a",
+   "title": "Fuze Timing Variance - GBU-31 JDAM Inventory Lot",
+   "platforms": [
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-35A Lightning II",
+    "F-16C Fighting Falcon"
+   ],
+   "system": "GBU-31 JDAM",
+   "part": "fuze",
+   "doc_type": "Depot Inspection Report",
+   "source": "Munitions Depot Quality Notice DQ-2026-0501",
+   "date": "2026-05-29",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "f16_block7072_aim260_brochure.md",
+   "category": "f16c",
+   "title": "F-16 Block 70/72 Capability Brochure 2026",
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-16C Fighting Falcon"
+   ],
+   "system": "AIM-260 JATM",
+   "part": null,
+   "doc_type": "Manufacturer Capability Brochure",
+   "source": "Lockheed Martin F-16 Block 70/72 Capability Brochure 2026",
+   "date": "2026-03-10",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "f16_block7072_combat_radius_tracker_note.md",
+   "category": "f16c",
+   "title": "Conformal tank configuration observed on Block 70/72 airframes",
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-16C Fighting Falcon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source aviation tracking community, post #6019",
+   "date": "2026-04-16",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "f16c_rcs_coating_trial_brief.md",
+   "category": "f16c",
+   "title": "Radar-Absorbent Coating Trial - Signature Impact Estimate",
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-16C Fighting Falcon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Independent Modeling Brief",
+   "source": "Aerospace Signature Analysis Group",
+   "date": "2026-02-27",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "alq184_power_output_bulletin.md",
+   "category": "f16c",
+   "title": "AN/ALQ-184 - Transmitter Power Output Upgrade",
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-16C Fighting Falcon"
+   ],
+   "system": "AN/ALQ-184",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Electronic Warfare Systems Bulletin 2026-14",
+   "date": "2026-01-15",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "aim9x_flare_rejection_software_note.md",
+   "category": "f22a",
+   "title": "Seeker software update said to improve flare rejection",
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-22A Raptor",
+    "F-35A Lightning II",
+    "F-16C Fighting Falcon"
+   ],
+   "system": "AIM-9X Sidewinder Block II",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Precision Munitions Industry Digest, Issue 66",
+   "date": "2026-05-03",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "alq184_twt_replacement_notice.md",
+   "category": "f16c",
+   "title": "Traveling-Wave Tube Replacement Program - ALQ-184 Pod Inventory",
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-16C Fighting Falcon"
+   ],
+   "system": "AN/ALQ-184",
+   "part": "traveling-wave tube amplifier",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Electronic Systems Sustainment Advisory ES-2026-0155",
+   "date": "2026-03-04",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "aim120c7_rocket_motor_batch_note.md",
+   "category": "f22a",
+   "title": "Rocket motor batch flagged for expanded quality sampling",
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-22A Raptor",
+    "F-35A Lightning II",
+    "F-16C Fighting Falcon"
+   ],
+   "system": "AIM-120C-7 AMRAAM",
+   "part": "rocket motor",
+   "doc_type": "Industry Newsletter Note",
+   "source": "Precision Munitions Industry Digest, Issue 64",
+   "date": "2026-04-09",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "su57_combat_radius_modeling_brief.md",
+   "category": "su57",
+   "title": "Combat Radius Reassessment Under Conformal Tank Configuration",
+   "platforms": [
+    "su_57_felon"
+   ],
+   "platform_names": [
+    "Su-57 Felon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Independent Modeling Brief",
+   "source": "Aerospace Performance Analysis Group",
+   "date": "2026-02-08",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "su57_max_speed_bulletin.md",
+   "category": "su57",
+   "title": "Updated Maximum Speed Figures - Su-57 Felon Flight Test Program",
+   "platforms": [
+    "su_57_felon"
+   ],
+   "platform_names": [
+    "Su-57 Felon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Flight Test Summary",
+   "source": "Flight Test Program Summary, Su-57 Felon, Rev. 2",
+   "date": "2026-03-21",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "l402_himalayas_bandwidth_note.md",
+   "category": "su57",
+   "title": "Reported bandwidth expansion for L402 Himalayas EW suite",
+   "platforms": [
+    "su_57_felon"
+   ],
+   "platform_names": [
+    "Su-57 Felon"
+   ],
+   "system": "L402 Himalayas",
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source defense monitoring community, post #3390",
+   "date": "2026-04-22",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "su57_radar_upgrade_bulletin_ru.md",
+   "category": "su57",
+   "title": "Обновление программного обеспечения РЛС Sh121 MIRES (Су-57 / Su-57 Felon)",
+   "platforms": [
+    "su_57_felon"
+   ],
+   "platform_names": [
+    "Su-57 Felon"
+   ],
+   "system": "Sh121 MIRES radar",
+   "part": null,
+   "doc_type": "Технический бюллетень",
+   "source": "Технический бюллетень производителя, вып. 2026-07",
+   "date": "2026-05-06",
+   "language": "ru",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "r37m_guidance_electronics_depot_notice.md",
+   "category": "su57",
+   "title": "Guidance Electronics Anomaly - R-37M Inventory Sample",
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-57 Felon",
+    "Su-35S Flanker-E"
+   ],
+   "system": "R-37M",
+   "part": "guidance electronics module",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Munitions Depot Quality Notice DQ-2026-0388",
+   "date": "2026-03-30",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "r73_propellant_batch_note.md",
+   "category": "su57",
+   "title": "Propellant batch variance flagged in R-73 production lot",
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-57 Felon",
+    "Su-35S Flanker-E"
+   ],
+   "system": "R-73 (AA-11 Archer)",
+   "part": "rocket motor propellant",
+   "doc_type": "Industry Newsletter Note",
+   "source": "Precision Munitions Industry Digest, Issue 61",
+   "date": "2026-02-17",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "su35s_service_ceiling_modeling_brief.md",
+   "category": "su35s",
+   "title": "Service Ceiling Reassessment Under Representative Combat Loadout",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Independent Modeling Brief",
+   "source": "Aerospace Performance Analysis Group",
+   "date": "2026-01-19",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "su35s_radar_intercept_fragment_ru.md",
+   "category": "su35s",
+   "title": "Фрагмент перехваченного радиообмена технического персонала (Су-35С / Su-35S Flanker-E)",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": "Irbis-E N035 radar",
+   "part": null,
+   "doc_type": "Перехват радиообмена (фрагмент)",
+   "source": "SIGINT Collection 2026-06-30",
+   "date": "2026-06-30",
+   "language": "ru",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "khibiny_frequency_expansion_note.md",
+   "category": "su35s",
+   "title": "Frequency coverage expansion reported for Khibiny-M jamming pod",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": "Khibiny-M (L175M)",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Electronic Warfare Industry Digest, Issue 121",
+   "date": "2026-05-18",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "su35s_fuel_tank_forum_note.md",
+   "category": "su35s",
+   "title": "New external fuel tank configuration observed on Su-35S Flanker-E",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source aviation tracking community, post #2216",
+   "date": "2026-04-14",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "khibiny_amplifier_module_bulletin.md",
+   "category": "su35s",
+   "title": "Traveling-Wave Amplifier Module Replacement - Khibiny-M Pod Inventory",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": "Khibiny-M (L175M)",
+   "part": "traveling-wave amplifier module",
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Electronic Warfare Systems Bulletin 2026-16",
+   "date": "2026-03-12",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "r77_igniter_batch_depot_notice.md",
+   "category": "su57",
+   "title": "Rocket Motor Igniter Batch Flagged - R-77-1 Inventory",
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-57 Felon",
+    "Su-35S Flanker-E"
+   ],
+   "system": "R-77-1 (RVV-SD)",
+   "part": "rocket motor igniter",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Munitions Depot Quality Notice DQ-2026-0299",
+   "date": "2026-02-04",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "su35s_rcs_maintenance_condition_study.md",
+   "category": "su35s",
+   "title": "Maintenance-Condition RCS Sensitivity Study",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Independent Modeling Study",
+   "source": "Aerospace Signature Analysis Group",
+   "date": "2026-06-11",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "j20_ew_suite_assessment.md",
+   "category": "j20",
+   "title": "Regional Air Power Assessment 2026",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": "Type 8607 Integrated EW Suite",
+   "part": null,
+   "doc_type": "Regional Air Power Assessment",
+   "source": "Regional Air Power Assessment 2026",
+   "date": "2026-02-14",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "j20_conformal_tank_tracker_note.md",
+   "category": "j20",
+   "title": "Possible conformal fuel tank sighting extends estimated combat radius",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source defense monitoring community, post #2871",
+   "date": "2026-05-01",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "pl15_seeker_detection_range_report.md",
+   "category": "j20",
+   "title": "PL-15 Active Radar Seeker - Detection Range Assessment",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": "PL-15",
+   "part": null,
+   "doc_type": "Technical Assessment Report",
+   "source": "Regional Missile Systems Technical Assessment, Vol. 4",
+   "date": "2026-01-27",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "type8607_frequency_coverage_note.md",
+   "category": "j20",
+   "title": "Frequency coverage details reported for Type 8607 EW suite",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": "Type 8607 Integrated EW Suite",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Electronic Warfare Industry Digest, Issue 115",
+   "date": "2026-03-08",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "pl10_rocket_motor_quality_note.md",
+   "category": "j20",
+   "title": "Rocket motor quality issue reported in PL-10 production sample",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": "PL-10",
+   "part": "rocket motor",
+   "doc_type": "Industry Newsletter Note",
+   "source": "Regional Precision Munitions Digest, Issue 22",
+   "date": "2026-04-19",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "bmkz_power_supply_fault_note.md",
+   "category": "j20",
+   "title": "Power supply unit fault reported in BM/KZ dispenser units",
+   "platforms": [
+    "j_20_mighty_dragon",
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon",
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": "BM/KZ dispenser series",
+   "part": "power supply unit",
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source defense monitoring community, post #3012",
+   "date": "2026-05-25",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "jf17_argentina_procurement_tracker_note.md",
+   "category": "jf17",
+   "title": "Open-source defense procurement tracker note, 2026-05-02",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Open-Source Procurement Tracker Note",
+   "source": "Open-source defense procurement tracker note, 2026-05-02",
+   "date": "2026-05-02",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "jf17_rcs_modeling_brief.md",
+   "category": "jf17",
+   "title": "Frontal-Aspect RCS Reassessment for a Lightweight Multirole Platform",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Independent Modeling Brief",
+   "source": "Aerospace Signature Analysis Group",
+   "date": "2026-02-21",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "kg600_power_output_bulletin.md",
+   "category": "jf17",
+   "title": "KG600 Jamming Pod - Power Output Upgrade Notice",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": "KG600 jamming pod",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Electronic Warfare Systems Bulletin 2026-08",
+   "date": "2026-01-08",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "sd10_seeker_range_tracker_note.md",
+   "category": "jf17",
+   "title": "Seeker range improvement claimed for SD-10 missile",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": "SD-10 (PL-12 export)",
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source defense monitoring community, post #2905",
+   "date": "2026-03-30",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "pl5e_guidance_computer_depot_notice.md",
+   "category": "jf17",
+   "title": "Guidance Computer Issue - PL-5E II Inventory Lot",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": "PL-5E II",
+   "part": "guidance computer",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Munitions Depot Quality Notice DQ-2026-0362",
+   "date": "2026-04-02",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "typhoon_combat_radius_modeling_brief.md",
+   "category": "typhoon",
+   "title": "Combat Radius Reassessment Under Conformal Tank Trial",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Independent Modeling Brief",
+   "source": "Aerospace Performance Analysis Group",
+   "date": "2026-03-06",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "typhoon_radar_upgrade_tracker_note.md",
+   "category": "typhoon",
+   "title": "Rumored successor radar variant referenced in trade press",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": "Captor-E radar",
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source defense monitoring community, post #3145",
+   "date": "2026-05-11",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "meteor_ramjet_range_bulletin_typhoon.md",
+   "category": "typhoon",
+   "title": "Meteor - Ramjet Sustainer Range Extension Claim",
+   "platforms": [
+    "eurofighter_typhoon",
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon",
+    "Dassault Rafale"
+   ],
+   "system": "MBDA Meteor",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Missile Systems Product Bulletin 2026-05",
+   "date": "2026-01-12",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "praetorian_frequency_expansion_note.md",
+   "category": "typhoon",
+   "title": "Frequency coverage expansion reported for Praetorian DASS",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": "Praetorian DASS",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Electronic Warfare Industry Digest, Issue 119",
+   "date": "2026-04-25",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "asraam_seeker_cooling_depot_notice.md",
+   "category": "typhoon",
+   "title": "Seeker Cooling System Issue - ASRAAM Inventory Sample",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": "MBDA ASRAAM",
+   "part": "seeker cooling system",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Munitions Depot Quality Notice DQ-2026-0413",
+   "date": "2026-03-19",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "praetorian_receiver_module_fault_note.md",
+   "category": "typhoon",
+   "title": "Receiver module fault reported in Praetorian DASS pods",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": "Praetorian DASS",
+   "part": "receiver module",
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source defense monitoring community, post #3201",
+   "date": "2026-05-30",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "rafale_f4_combat_radius_report.md",
+   "category": "rafale",
+   "title": "Armee de l'Air Fleet Modernization Report 2026",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Fleet Modernization Report",
+   "source": "Armee de l'Air Fleet Modernization Report 2026",
+   "date": "2026-05-22",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "rafale_rcs_tracker_note.md",
+   "category": "rafale",
+   "title": "Coating refresh program said to reduce operational RCS",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source aviation tracking community, post #6210",
+   "date": "2026-04-30",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "rafale_service_ceiling_modeling_brief.md",
+   "category": "rafale",
+   "title": "Service Ceiling Revision Under Representative Loadout",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Independent Modeling Brief",
+   "source": "Aerospace Performance Analysis Group",
+   "date": "2026-02-05",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "spectra_frequency_expansion_bulletin.md",
+   "category": "rafale",
+   "title": "SPECTRA - Expanded Frequency Coverage Notice",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": "SPECTRA",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Electronic Warfare Systems Bulletin 2026-13",
+   "date": "2026-01-20",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "mica_dual_seeker_industry_note.md",
+   "category": "rafale",
+   "title": "Dual-seeker upgrade claim for MICA missile family",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": "MBDA MICA",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Precision Munitions Industry Digest, Issue 65",
+   "date": "2026-03-22",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "meteor_ramjet_range_bulletin_rafale.md",
+   "category": "typhoon",
+   "title": "Meteor - Sustainer Fuel Schedule Refinement",
+   "platforms": [
+    "eurofighter_typhoon",
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon",
+    "Dassault Rafale"
+   ],
+   "system": "MBDA Meteor",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Missile Systems Product Bulletin 2026-06",
+   "date": "2026-02-16",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "mica_guidance_computer_depot_notice.md",
+   "category": "rafale",
+   "title": "Guidance Computer Anomaly - MICA Inventory Sample",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": "MBDA MICA",
+   "part": "guidance computer",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Munitions Depot Quality Notice DQ-2026-0470",
+   "date": "2026-05-07",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "spectra_amplifier_module_fault_note.md",
+   "category": "rafale",
+   "title": "Power amplifier module fault reported in SPECTRA pods",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": "SPECTRA",
+   "part": "power amplifier module",
+   "doc_type": "Maintenance Advisory",
+   "source": "Electronic Systems Sustainment Advisory ES-2026-0267",
+   "date": "2026-06-01",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "meteor_rocket_motor_batch_note.md",
+   "category": "typhoon",
+   "title": "Rocket motor batch flagged for expanded sampling - Meteor inventory",
+   "platforms": [
+    "eurofighter_typhoon",
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon",
+    "Dassault Rafale"
+   ],
+   "system": "MBDA Meteor",
+   "part": "rocket motor",
+   "doc_type": "Industry Newsletter Note",
+   "source": "Precision Munitions Industry Digest, Issue 67",
+   "date": "2026-06-08",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "f22a_mtow_growth_note.md",
+   "category": "f22a",
+   "title": "Empty Weight and MTOW Growth Trend - Fleet Note",
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "platform_names": [
+    "F-22A Raptor"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Program Sustainment Note",
+   "source": "Structural Life Management Office Note SL-2026-014",
+   "date": "2026-06-18",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "f22a_internal_fuel_capacity_note.md",
+   "category": "f22a",
+   "title": "Internal Fuel Capacity Figure Correction",
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "platform_names": [
+    "F-22A Raptor"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Technical Correction Notice",
+   "source": "Fleet Technical Data Correction TDC-2026-071",
+   "date": "2026-03-02",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "f22a_canopy_life_extension_bulletin.md",
+   "category": "f22a",
+   "title": "Canopy Transparency Service-Life Extension",
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "platform_names": [
+    "F-22A Raptor"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Structural Sustainment Bulletin",
+   "source": "Airframe Sustainment Bulletin AS-2026-033",
+   "date": "2026-04-27",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "f22a_mission_computer_software_update_note.md",
+   "category": "f22a",
+   "title": "Mission computer software update said to improve sensor fusion",
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "platform_names": [
+    "F-22A Raptor"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source aviation tracking community, post #4820",
+   "date": "2026-05-19",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "f22a_unit_cost_revision_brief.md",
+   "category": "f22a",
+   "title": "Sustainment Cost Revision Following Contract Renegotiation",
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "platform_names": [
+    "F-22A Raptor"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Program Cost Brief",
+   "source": "Sustainment Contract Cost Summary, Rev. 4",
+   "date": "2026-02-24",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "f119_afterburner_reliability_bulletin.md",
+   "category": "f22a",
+   "title": "F119-PW-100 - Augmentor Ignition Sequencing Update",
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "platform_names": [
+    "F-22A Raptor"
+   ],
+   "system": "F119-PW-100 engine",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Propulsion Systems Bulletin 2026-21",
+   "date": "2026-01-29",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "apg77_cooling_system_note.md",
+   "category": "f22a",
+   "title": "Cooling system refinement alleged for AN/APG-77 array",
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "platform_names": [
+    "F-22A Raptor"
+   ],
+   "system": "AN/APG-77 radar",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Radar Systems Industry Digest, Issue 44",
+   "date": "2026-05-06",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "aar56_missile_launch_detector_intro.md",
+   "category": "f22a",
+   "title": "Possible evaluation of a missile launch detector sensor suite",
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "platform_names": [
+    "F-22A Raptor"
+   ],
+   "system": "AN/AAR-56 Missile Launch Detector",
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source defense monitoring community, post #4102",
+   "date": "2026-03-15",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "aim9x_captive_carry_qualification_note.md",
+   "category": "f22a",
+   "title": "AIM-9X Block II - Extended Environmental Qualification Campaign",
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-22A Raptor",
+    "F-35A Lightning II",
+    "F-16C Fighting Falcon"
+   ],
+   "system": "AIM-9X Sidewinder Block II",
+   "part": null,
+   "doc_type": "Test Summary Report",
+   "source": "Environmental Qualification Test Summary ET-2026-098",
+   "date": "2026-04-08",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "ale47_reload_capacity_note_f22.md",
+   "category": "f22a",
+   "title": "AN/ALE-47 - Optional High-Chaff-Capacity Reconfiguration",
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "platform_names": [
+    "F-22A Raptor"
+   ],
+   "system": "AN/ALE-47 CMDS",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Countermeasures Systems Bulletin 2026-19",
+   "date": "2026-02-11",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "ecs_cooling_capacity_upgrade_note.md",
+   "category": "f22a",
+   "title": "Environmental control system cooling-capacity upgrade alleged",
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "platform_names": [
+    "F-22A Raptor"
+   ],
+   "system": "Environmental Control System (ECS)",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Aircraft Systems Industry Digest, Issue 51",
+   "date": "2026-06-09",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "f119_augmentor_nozzle_wear_notice.md",
+   "category": "f22a",
+   "title": "Augmentor Fuel Nozzle Wear - F119-PW-100 Sample",
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "platform_names": [
+    "F-22A Raptor"
+   ],
+   "system": "F119-PW-100 engine",
+   "part": "augmentor fuel nozzle",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Propulsion Depot Quality Notice PQ-2026-055",
+   "date": "2026-03-24",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "aim9x_thermal_battery_shelf_life_advisory.md",
+   "category": "f22a",
+   "title": "Thermal Battery Shelf-Life Revision - AIM-9X Block II",
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-22A Raptor",
+    "F-35A Lightning II",
+    "F-16C Fighting Falcon"
+   ],
+   "system": "AIM-9X Sidewinder Block II",
+   "part": "thermal battery",
+   "doc_type": "Maintenance Advisory",
+   "source": "Munitions Sustainment Advisory MS-2026-041",
+   "date": "2026-05-27",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "ale47_chaff_ejector_fault_note.md",
+   "category": "f22a",
+   "title": "Cartridge Ejector Mechanism Fault - AN/ALE-47 Sample",
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "platform_names": [
+    "F-22A Raptor"
+   ],
+   "system": "AN/ALE-47 CMDS",
+   "part": "cartridge ejector mechanism",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Countermeasures Depot Quality Notice CQ-2026-028",
+   "date": "2026-04-20",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "apg77_tr_module_attrition_study.md",
+   "category": "f22a",
+   "title": "Transmit/Receive Module Attrition Rate - AN/APG-77",
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "platform_names": [
+    "F-22A Raptor"
+   ],
+   "system": "AN/APG-77 radar",
+   "part": "transmit/receive module",
+   "doc_type": "Reliability Study",
+   "source": "Radar Systems Reliability Study RS-2026-017",
+   "date": "2026-06-30",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "f35a_mtow_weight_revision_note.md",
+   "category": "f35a",
+   "title": "Empty Weight and MTOW Baseline Revision",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Technical Correction Notice",
+   "source": "Fleet Technical Data Correction TDC-2026-088",
+   "date": "2026-02-13",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "f35a_landing_gear_life_extension_program.md",
+   "category": "f35a",
+   "title": "Main Landing Gear Service-Life Extension Program",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Structural Sustainment Bulletin",
+   "source": "Airframe Sustainment Bulletin AS-2026-041",
+   "date": "2026-05-15",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "f35a_production_rate_schedule_update.md",
+   "category": "f35a",
+   "title": "Revised annual production rate cited in trade press",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source defense monitoring community, post #4390",
+   "date": "2026-01-24",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "f35a_corrosion_inspection_bulletin.md",
+   "category": "f35a",
+   "title": "Fleet-Wide Corrosion Inspection Campaign Findings",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Maintenance Advisory",
+   "source": "Airframe Sustainment Advisory AS-2026-052",
+   "date": "2026-06-22",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "f135_fuel_consumption_revision_note.md",
+   "category": "f35a",
+   "title": "Cruise fuel-consumption improvement claimed for F135-PW-100",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": "F135-PW-100 engine",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Propulsion Industry Digest, Issue 39",
+   "date": "2026-03-11",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "apg81_air_to_ground_mode_note.md",
+   "category": "f35a",
+   "title": "AN/APG-81 - Additional Ground-Mapping Mode",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": "AN/APG-81 radar",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Radar Systems Bulletin 2026-27",
+   "date": "2026-02-06",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "das_detection_range_claim.md",
+   "category": "f35a",
+   "title": "Distributed Aperture System - Detection Range Assessment",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": "Distributed Aperture System (DAS)",
+   "part": null,
+   "doc_type": "Technical Assessment Report",
+   "source": "Sensor Systems Technical Assessment, Vol. 7",
+   "date": "2026-04-17",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "aim120c7_production_rate_note.md",
+   "category": "f22a",
+   "title": "Production rate increase reported for AIM-120C-7",
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-22A Raptor",
+    "F-35A Lightning II",
+    "F-16C Fighting Falcon"
+   ],
+   "system": "AIM-120C-7 AMRAAM",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Precision Munitions Industry Digest, Issue 68",
+   "date": "2026-05-04",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "ale47_chaff_flare_capacity_revision_f35a.md",
+   "category": "f35a",
+   "title": "AN/ALE-47 - Internal-Carriage Cartridge Layout Revision",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": "AN/ALE-47 CMDS",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Countermeasures Systems Bulletin 2026-24",
+   "date": "2026-06-13",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "f135_bleed_air_valve_fault_note.md",
+   "category": "f35a",
+   "title": "Bleed Air Valve Sticking Condition - F135-PW-100 Sample",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": "F135-PW-100 engine",
+   "part": "bleed air valve",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Propulsion Depot Quality Notice PQ-2026-063",
+   "date": "2026-03-28",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "apg81_power_supply_unit_note.md",
+   "category": "f35a",
+   "title": "Power Supply Unit Fault - AN/APG-81 Line-Replaceable Units",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": "AN/APG-81 radar",
+   "part": "power supply unit",
+   "doc_type": "Maintenance Advisory",
+   "source": "Radar Systems Sustainment Advisory RS-2026-031",
+   "date": "2026-05-21",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "das_sensor_gimbal_cooling_note.md",
+   "category": "f35a",
+   "title": "Sensor-Head Cooling Margin - Distributed Aperture System Sample",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": "Distributed Aperture System (DAS)",
+   "part": "sensor gimbal",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Sensor Systems Depot Quality Notice SQ-2026-019",
+   "date": "2026-06-25",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "f16c_avionics_modernization_note.md",
+   "category": "f16c",
+   "title": "Mission Computer Processor Modernization Program",
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-16C Fighting Falcon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Program Modernization Brief",
+   "source": "Avionics Modernization Program Brief, Rev. 2",
+   "date": "2026-02-18",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "f16c_landing_gear_brake_life_bulletin.md",
+   "category": "f16c",
+   "title": "Brake and Wheel Assembly Service-Life Revision",
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-16C Fighting Falcon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Structural Sustainment Bulletin",
+   "source": "Airframe Sustainment Bulletin AS-2026-029",
+   "date": "2026-04-06",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "f16c_wing_fatigue_life_study.md",
+   "category": "f16c",
+   "title": "Alleged wing fatigue-life study for older production blocks",
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-16C Fighting Falcon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source defense monitoring community, post #4551",
+   "date": "2026-05-29",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "f16_block7072_delivery_schedule_update.md",
+   "category": "f16c",
+   "title": "Block 70/72 Delivery Schedule Revision",
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-16C Fighting Falcon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Program Delivery Update",
+   "source": "Production Delivery Schedule Update, Rev. 5",
+   "date": "2026-01-09",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "f110_compressor_stall_rate_study.md",
+   "category": "f16c",
+   "title": "Compressor Stall Incident Rate - F110-GE-100",
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-16C Fighting Falcon"
+   ],
+   "system": "F110-GE-100 engine",
+   "part": null,
+   "doc_type": "Reliability Study",
+   "source": "Propulsion Systems Reliability Study RS-2026-022",
+   "date": "2026-03-13",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "sniper_atp_detection_range_note.md",
+   "category": "f16c",
+   "title": "Detection-range improvement claimed for Sniper ATP",
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-16C Fighting Falcon"
+   ],
+   "system": "AN/AAQ-33 Sniper Advanced Targeting Pod",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Targeting Systems Industry Digest, Issue 33",
+   "date": "2026-05-08",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "link16_terminal_integration_note.md",
+   "category": "f16c",
+   "title": "Upgraded Link 16 Datalink Terminal - Integration Status",
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-16C Fighting Falcon"
+   ],
+   "system": "Link 16 datalink terminal",
+   "part": null,
+   "doc_type": "Program Office Brief",
+   "source": "Datalink Integration Program Brief, Rev. 1",
+   "date": "2026-02-27",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "gbu31_production_rate_note.md",
+   "category": "f35a",
+   "title": "Production capacity increase reported for GBU-31 JDAM kit",
+   "platforms": [
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-35A Lightning II",
+    "F-16C Fighting Falcon"
+   ],
+   "system": "GBU-31 JDAM",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Precision Munitions Industry Digest, Issue 69",
+   "date": "2026-06-05",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "ale47_reload_capacity_note_f16c.md",
+   "category": "f16c",
+   "title": "AN/ALE-47 - High-Capacity Cartridge Configuration",
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-16C Fighting Falcon"
+   ],
+   "system": "AN/ALE-47 CMDS",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Countermeasures Systems Bulletin 2026-26",
+   "date": "2026-04-24",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "f110_afterburner_nozzle_wear_notice.md",
+   "category": "f16c",
+   "title": "Afterburner Fuel Nozzle Wear - F110-GE-100 Sample",
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-16C Fighting Falcon"
+   ],
+   "system": "F110-GE-100 engine",
+   "part": "afterburner fuel nozzle",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Propulsion Depot Quality Notice PQ-2026-071",
+   "date": "2026-05-12",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "gbu39_fuze_arming_device_note.md",
+   "category": "f35a",
+   "title": "Arming-Device Timing Variance - GBU-39 Tail Kit Sample",
+   "platforms": [
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-35A Lightning II",
+    "F-16C Fighting Falcon"
+   ],
+   "system": "GBU-39 Small Diameter Bomb",
+   "part": "arming device",
+   "doc_type": "Maintenance Advisory",
+   "source": "Munitions Sustainment Advisory MS-2026-047",
+   "date": "2026-03-19",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "sniper_atp_gimbal_cooling_note.md",
+   "category": "f16c",
+   "title": "Sensor-Head Gimbal Cooling Margin - Sniper ATP Sample",
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-16C Fighting Falcon"
+   ],
+   "system": "AN/AAQ-33 Sniper Advanced Targeting Pod",
+   "part": "sensor-head gimbal",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Sensor Systems Depot Quality Notice SQ-2026-024",
+   "date": "2026-06-17",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "aim9x_wing_fin_actuator_note.md",
+   "category": "f22a",
+   "title": "Wing/fin actuator reliability improvement alleged for AIM-9X",
+   "platforms": [
+    "f_22a_raptor",
+    "f_35a_lightning_ii",
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-22A Raptor",
+    "F-35A Lightning II",
+    "F-16C Fighting Falcon"
+   ],
+   "system": "AIM-9X Sidewinder Block II",
+   "part": "wing/fin actuator",
+   "doc_type": "Industry Newsletter Note",
+   "source": "Precision Munitions Industry Digest, Issue 70",
+   "date": "2026-06-27",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "su57_mtow_weight_growth_note.md",
+   "category": "su57",
+   "title": "Weight Baseline Growth Note",
+   "platforms": [
+    "su_57_felon"
+   ],
+   "platform_names": [
+    "Su-57 Felon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Technical Correction Notice",
+   "source": "Fleet Technical Data Correction TDC-2026-104",
+   "date": "2026-02-09",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "su57_internal_fuel_capacity_note.md",
+   "category": "su57",
+   "title": "Internal Fuel Capacity Figure Correction",
+   "platforms": [
+    "su_57_felon"
+   ],
+   "platform_names": [
+    "Su-57 Felon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Technical Correction Notice",
+   "source": "Fleet Technical Data Correction TDC-2026-109",
+   "date": "2026-03-30",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "su57_production_schedule_bulletin.md",
+   "category": "su57",
+   "title": "Delivery Schedule Adjustment - Su-57 Felon Production",
+   "platforms": [
+    "su_57_felon"
+   ],
+   "platform_names": [
+    "Su-57 Felon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Production Bulletin",
+   "source": "Manufacturer Production Bulletin, No. 2026-09",
+   "date": "2026-04-11",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "su57_weapons_management_forum_note.md",
+   "category": "su57",
+   "title": "Possible weapons management system update for Su-57 Felon",
+   "platforms": [
+    "su_57_felon"
+   ],
+   "platform_names": [
+    "Su-57 Felon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Aviation Forum Note",
+   "source": "Specialized aviation forum, post #2340",
+   "date": "2026-05-16",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "al41f1_afterburner_reliability_bulletin.md",
+   "category": "su57",
+   "title": "AL-41F1 - Afterburner Ignition Sequencing Update",
+   "platforms": [
+    "su_57_felon"
+   ],
+   "platform_names": [
+    "Su-57 Felon"
+   ],
+   "system": "Saturn AL-41F1 engine",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Propulsion Systems Bulletin 2026-25",
+   "date": "2026-01-21",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "ols51_40e_irst_detection_range_claim.md",
+   "category": "su57",
+   "title": "51-40E IRST - Detection Range Assessment",
+   "platforms": [
+    "su_57_felon"
+   ],
+   "platform_names": [
+    "Su-57 Felon"
+   ],
+   "system": "51-40E IRST/EO system",
+   "part": null,
+   "doc_type": "Technical Assessment Report",
+   "source": "Regional Sensor Systems Technical Assessment, Vol. 5",
+   "date": "2026-03-05",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "app50_dispenser_capacity_note_su57.md",
+   "category": "su57",
+   "title": "Increased Cartridge Capacity Option - APP-50 Dispenser (Su-57 Felon)",
+   "platforms": [
+    "su_57_felon"
+   ],
+   "platform_names": [
+    "Su-57 Felon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Maintenance Technical Note",
+   "source": "Maintenance Technical Note, Iss. 2026-11",
+   "date": "2026-05-08",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "kh38m_seeker_variant_note.md",
+   "category": "su57",
+   "title": "Multiple seeker variants reported for Kh-38M family",
+   "platforms": [
+    "su_57_felon"
+   ],
+   "platform_names": [
+    "Su-57 Felon"
+   ],
+   "system": "Kh-38M",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Precision Munitions Industry Digest, Issue 71",
+   "date": "2026-06-14",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "r77_production_rate_note.md",
+   "category": "su57",
+   "title": "Production capacity increase reported for R-77-1",
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-57 Felon",
+    "Su-35S Flanker-E"
+   ],
+   "system": "R-77-1 (RVV-SD)",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Precision Munitions Industry Digest, Issue 72",
+   "date": "2026-06-20",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "al41f1_turbine_blade_coating_wear_note.md",
+   "category": "su57",
+   "title": "Turbine Blade Coating Wear - AL-41F1 Sample",
+   "platforms": [
+    "su_57_felon"
+   ],
+   "platform_names": [
+    "Su-57 Felon"
+   ],
+   "system": "Saturn AL-41F1 engine",
+   "part": "first-stage turbine blades",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Propulsion Depot Quality Notice PQ-2026-081",
+   "date": "2026-04-02",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "ols51_40e_cooling_system_note.md",
+   "category": "su57",
+   "title": "Sensor-Head Cooling Margin - 51-40E IRST",
+   "platforms": [
+    "su_57_felon"
+   ],
+   "platform_names": [
+    "Su-57 Felon"
+   ],
+   "system": "51-40E IRST/EO system",
+   "part": "sensor-head cooling",
+   "doc_type": "Maintenance Advisory",
+   "source": "Sensor Systems Sustainment Advisory SS-2026-018",
+   "date": "2026-05-25",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "kh38m_datalink_antenna_note.md",
+   "category": "su57",
+   "title": "Datalink Antenna Alignment Issue - Kh-38M Sample",
+   "platforms": [
+    "su_57_felon"
+   ],
+   "platform_names": [
+    "Su-57 Felon"
+   ],
+   "system": "Kh-38M",
+   "part": "datalink antenna",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Munitions Depot Quality Notice DQ-2026-0538",
+   "date": "2026-06-11",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "r37m_control_fin_actuator_note.md",
+   "category": "su57",
+   "title": "Control-Fin Actuator Instability - R-37M Inventory Sample",
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-57 Felon",
+    "Su-35S Flanker-E"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Quality Control Technical Note",
+   "source": "Quality Control Technical Note QC-2026-062",
+   "date": "2026-06-24",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "l402_himalayas_antenna_element_fault_note.md",
+   "category": "su57",
+   "title": "Antenna Element Fault - L402 Himalayas Installations",
+   "platforms": [
+    "su_57_felon"
+   ],
+   "platform_names": [
+    "Su-57 Felon"
+   ],
+   "system": "L402 Himalayas",
+   "part": "antenna element",
+   "doc_type": "Maintenance Advisory",
+   "source": "Electronic Warfare Sustainment Advisory EW-2026-029",
+   "date": "2026-06-28",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "su35s_landing_gear_brake_life_bulletin.md",
+   "category": "su35s",
+   "title": "Brake and Wheel Assembly Service-Life Revision",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Structural Sustainment Bulletin",
+   "source": "Airframe Sustainment Bulletin AS-2026-037",
+   "date": "2026-02-16",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "su35s_delivery_schedule_bulletin.md",
+   "category": "su35s",
+   "title": "Delivery Schedule Adjustment - Su-35S Flanker-E Production",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Production Bulletin",
+   "source": "Manufacturer Production Bulletin, No. 2026-12",
+   "date": "2026-03-27",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "su35s_internal_fuel_capacity_note.md",
+   "category": "su35s",
+   "title": "Internal Fuel Capacity Figure Correction",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Technical Correction Notice",
+   "source": "Fleet Technical Data Correction TDC-2026-118",
+   "date": "2026-05-01",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "al41f1s_thrust_output_revision.md",
+   "category": "su35s",
+   "title": "AL-41F1S - Maximum Afterburner Thrust Calibration Revision",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": "Saturn AL-41F1S engine",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Propulsion Systems Bulletin 2026-29",
+   "date": "2026-01-17",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "ols35_irst_detection_range_claim.md",
+   "category": "su35s",
+   "title": "OLS-35 IRST - Detection Range Assessment",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": "OLS-35 IRST/EO system",
+   "part": null,
+   "doc_type": "Technical Assessment Report",
+   "source": "Regional Sensor Systems Technical Assessment, Vol. 6",
+   "date": "2026-03-21",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "app50_dispenser_capacity_note_su35s.md",
+   "category": "su35s",
+   "title": "Increased Cartridge Capacity Option - APP-50 Dispenser (Su-35S Flanker-E)",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Maintenance Technical Note",
+   "source": "Maintenance Technical Note, Iss. 2026-14",
+   "date": "2026-04-30",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "r73_environmental_qualification_note.md",
+   "category": "su57",
+   "title": "R-73 - Extended Environmental Qualification Campaign",
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-57 Felon",
+    "Su-35S Flanker-E"
+   ],
+   "system": "R-73 (AA-11 Archer)",
+   "part": null,
+   "doc_type": "Test Summary Report",
+   "source": "Environmental Qualification Test Summary ET-2026-112",
+   "date": "2026-05-19",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "r37m_production_rate_note_su35s.md",
+   "category": "su57",
+   "title": "Production capacity increase reported for R-37M",
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-57 Felon",
+    "Su-35S Flanker-E"
+   ],
+   "system": "R-37M",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Precision Munitions Industry Digest, Issue 73",
+   "date": "2026-06-02",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "al41f1s_fuel_pump_wear_notice.md",
+   "category": "su35s",
+   "title": "High-Pressure Fuel Pump Wear - AL-41F1S Sample",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": "Saturn AL-41F1S engine",
+   "part": "high-pressure fuel pump",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Propulsion Depot Quality Notice PQ-2026-089",
+   "date": "2026-02-25",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "ols35_gimbal_fault_note.md",
+   "category": "su35s",
+   "title": "Gimbal-Drive Fault - OLS-35 Installations",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": "OLS-35 IRST/EO system",
+   "part": "gimbal drive",
+   "doc_type": "Maintenance Advisory",
+   "source": "Sensor Systems Sustainment Advisory SS-2026-022",
+   "date": "2026-04-14",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "khibiny_cooling_unit_note.md",
+   "category": "su35s",
+   "title": "Cooling Insufficiency - Khibiny-M Power Amplifier Unit (Su-35S Flanker-E)",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Maintenance Technical Note",
+   "source": "Maintenance Technical Note, Iss. 2026-16",
+   "date": "2026-05-23",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "r77_control_fin_actuator_note.md",
+   "category": "su57",
+   "title": "Control-fin actuator reliability improvement alleged for R-77-1",
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-57 Felon",
+    "Su-35S Flanker-E"
+   ],
+   "system": "R-77-1 (RVV-SD)",
+   "part": "control-fin actuator",
+   "doc_type": "Industry Newsletter Note",
+   "source": "Precision Munitions Industry Digest, Issue 74",
+   "date": "2026-06-16",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "r37m_thermal_battery_advisory.md",
+   "category": "su57",
+   "title": "Thermal Battery Shelf-Life Revision - R-37M",
+   "platforms": [
+    "su_57_felon",
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-57 Felon",
+    "Su-35S Flanker-E"
+   ],
+   "system": "R-37M",
+   "part": "thermal battery",
+   "doc_type": "Maintenance Advisory",
+   "source": "Munitions Sustainment Advisory MS-2026-053",
+   "date": "2026-06-29",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "j20_mtow_weight_revision_note.md",
+   "category": "j20",
+   "title": "Weight Baseline Growth Note",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Technical Correction Notice",
+   "source": "Fleet Technical Data Correction TDC-2026-127",
+   "date": "2026-02-20",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "j20_production_rate_increase_note.md",
+   "category": "j20",
+   "title": "Imagery interpreted as showing increased assembly throughput",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source defense monitoring community, post #3055",
+   "date": "2026-04-05",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "j20_internal_fuel_capacity_note.md",
+   "category": "j20",
+   "title": "Internal Fuel Capacity Figure Correction",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Technical Correction Notice",
+   "source": "Fleet Technical Data Correction TDC-2026-131",
+   "date": "2026-05-13",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "j20_pl21_new_weapon_claim.md",
+   "category": "j20",
+   "title": "Regional Air Power Assessment Supplement 2026-B",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": "PL-21",
+   "part": null,
+   "doc_type": "Regional Air Power Assessment",
+   "source": "Regional Air Power Assessment Supplement 2026-B",
+   "date": "2026-06-19",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "ws15_afterburner_reliability_bulletin.md",
+   "category": "j20",
+   "title": "Afterburner reliability improvement alleged for WS-15",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": "WS-15 engine",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Propulsion Industry Digest, Issue 41",
+   "date": "2026-01-30",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "eots31_detection_range_claim.md",
+   "category": "j20",
+   "title": "EOTS-31 - Detection Range Assessment",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": "EOTS-31 electro-optical/IRST system",
+   "part": null,
+   "doc_type": "Technical Assessment Report",
+   "source": "Regional Sensor Systems Technical Assessment, Vol. 8",
+   "date": "2026-03-09",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "type8607_cooling_requirement_note.md",
+   "category": "j20",
+   "title": "Cooling-requirement details alleged for Type 8607 EW suite",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": "Type 8607 Integrated EW Suite",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Electronic Warfare Industry Digest, Issue 124",
+   "date": "2026-05-26",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "pl15_production_rate_note.md",
+   "category": "j20",
+   "title": "Production capacity increase reported for PL-15",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": "PL-15",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Regional Precision Munitions Digest, Issue 25",
+   "date": "2026-06-08",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "ws15_turbine_blade_coating_wear_note.md",
+   "category": "j20",
+   "title": "Turbine Blade Coating Wear - WS-15 Sample",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": "WS-15 engine",
+   "part": "first-stage turbine blades",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Propulsion Depot Quality Notice PQ-2026-097",
+   "date": "2026-02-28",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "eots31_gimbal_assembly_note.md",
+   "category": "j20",
+   "title": "Gimbal-Drive Fault - EOTS-31 Installations",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": "EOTS-31 electro-optical/IRST system",
+   "part": "gimbal drive",
+   "doc_type": "Maintenance Advisory",
+   "source": "Sensor Systems Sustainment Advisory SS-2026-026",
+   "date": "2026-04-23",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "pl21_datalink_antenna_note.md",
+   "category": "j20",
+   "title": "Datalink Antenna Alignment Variance - PL-21 Early Sample",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": "PL-21",
+   "part": "datalink antenna",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Munitions Depot Quality Notice DQ-2026-0561",
+   "date": "2026-06-26",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "bmkz_cartridge_ejector_note_j20.md",
+   "category": "j20",
+   "title": "Cartridge-ejector fault alleged in BM/KZ dispenser units",
+   "platforms": [
+    "j_20_mighty_dragon",
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon",
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": "BM/KZ dispenser series",
+   "part": "cartridge ejector mechanism",
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source defense monitoring community, post #3140",
+   "date": "2026-05-30",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "pl10_thermal_battery_advisory.md",
+   "category": "j20",
+   "title": "Thermal Battery Shelf-Life Revision - PL-10",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": "PL-10",
+   "part": "thermal battery",
+   "doc_type": "Maintenance Advisory",
+   "source": "Regional Munitions Sustainment Advisory MS-2026-031",
+   "date": "2026-06-13",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "type8607_processor_module_note.md",
+   "category": "j20",
+   "title": "Processor Module Fault - Type 8607 Installations",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": "Type 8607 Integrated EW Suite",
+   "part": "processor module",
+   "doc_type": "Maintenance Advisory",
+   "source": "Electronic Warfare Sustainment Advisory EW-2026-033",
+   "date": "2026-06-21",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "jf17_mtow_weight_revision_note.md",
+   "category": "jf17",
+   "title": "Weight Baseline Growth Note",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Technical Correction Notice",
+   "source": "Fleet Technical Data Correction TDC-2026-142",
+   "date": "2026-02-04",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "jf17_block3_delivery_schedule_update.md",
+   "category": "jf17",
+   "title": "Revised Block 3 delivery-lot schedule cited in trade press",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source defense monitoring community, post #3210",
+   "date": "2026-03-24",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "jf17_landing_gear_life_bulletin.md",
+   "category": "jf17",
+   "title": "Main Landing Gear Service-Life Revision",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Structural Sustainment Bulletin",
+   "source": "Airframe Sustainment Bulletin AS-2026-046",
+   "date": "2026-05-06",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "jf17_internal_fuel_capacity_note.md",
+   "category": "jf17",
+   "title": "Internal Fuel Capacity Figure Correction",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Technical Correction Notice",
+   "source": "Fleet Technical Data Correction TDC-2026-149",
+   "date": "2026-06-10",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "rd93_thrust_output_revision.md",
+   "category": "jf17",
+   "title": "Maximum afterburner thrust calibration revised for RD-93",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": "Klimov RD-93 engine",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Propulsion Industry Digest, Issue 43",
+   "date": "2026-01-27",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "klj7a_air_to_ground_mode_note.md",
+   "category": "jf17",
+   "title": "KLJ-7A - Additional Ground-Mapping Mode",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": "KLJ-7A radar",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Radar Systems Bulletin 2026-31",
+   "date": "2026-03-17",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "jf17_hmcs_integration_note.md",
+   "category": "jf17",
+   "title": "Helmet-Mounted Cueing System - Evaluation Status",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": "helmet-mounted cueing system",
+   "part": null,
+   "doc_type": "Program Office Brief",
+   "source": "Avionics Integration Program Brief, Rev. 1",
+   "date": "2026-04-29",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "bmkz_reload_capacity_note_jf17.md",
+   "category": "jf17",
+   "title": "BM/KZ - High-Capacity Cartridge Configuration",
+   "platforms": [
+    "jf_17_block_3_thunder",
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder",
+    "J-20 Mighty Dragon"
+   ],
+   "system": "BM/KZ dispenser series",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Countermeasures Systems Bulletin 2026-33",
+   "date": "2026-05-20",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "sd10_production_rate_note.md",
+   "category": "jf17",
+   "title": "Production capacity increase reported for SD-10",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": "SD-10 (PL-12 export)",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Regional Precision Munitions Digest, Issue 26",
+   "date": "2026-06-04",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "rd93_bleed_air_valve_fault_note.md",
+   "category": "jf17",
+   "title": "Bleed Air Valve Sticking Condition - RD-93 Sample",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": "Klimov RD-93 engine",
+   "part": "bleed air valve",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Propulsion Depot Quality Notice PQ-2026-104",
+   "date": "2026-02-21",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "klj7a_tr_module_note.md",
+   "category": "jf17",
+   "title": "Transmit/Receive Module Fault - KLJ-7A Line-Replaceable Units",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": "KLJ-7A radar",
+   "part": "transmit/receive module",
+   "doc_type": "Maintenance Advisory",
+   "source": "Radar Systems Sustainment Advisory RS-2026-039",
+   "date": "2026-04-11",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "jf17_hmcs_display_processor_note.md",
+   "category": "jf17",
+   "title": "Display-Processor Latency Variance - HMCS Prototype Sample",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": "helmet-mounted cueing system",
+   "part": "display processor",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Avionics Depot Quality Notice AQ-2026-012",
+   "date": "2026-05-27",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "kg600_power_amplifier_module_note.md",
+   "category": "jf17",
+   "title": "Power Amplifier Module Fault - KG600 Pod Units",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": "KG600 jamming pod",
+   "part": "power amplifier module",
+   "doc_type": "Maintenance Advisory",
+   "source": "Electronic Warfare Sustainment Advisory EW-2026-037",
+   "date": "2026-06-15",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "sd10_control_fin_actuator_note.md",
+   "category": "jf17",
+   "title": "Control-Fin Actuator Response-Time Variance - SD-10 Sample",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": "SD-10 (PL-12 export)",
+   "part": "control-fin actuator",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Munitions Depot Quality Notice DQ-2026-0578",
+   "date": "2026-06-22",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "pl5e_thermal_battery_advisory.md",
+   "category": "jf17",
+   "title": "Thermal Battery Shelf-Life Revision - PL-5E II",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": "PL-5E II",
+   "part": "thermal battery",
+   "doc_type": "Maintenance Advisory",
+   "source": "Regional Munitions Sustainment Advisory MS-2026-036",
+   "date": "2026-06-30",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "typhoon_mtow_weight_revision_note.md",
+   "category": "typhoon",
+   "title": "Weight Baseline Growth Note",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Technical Correction Notice",
+   "source": "Fleet Technical Data Correction TDC-2026-156",
+   "date": "2026-02-12",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "typhoon_delivery_schedule_update.md",
+   "category": "typhoon",
+   "title": "Revised export-order delivery schedule cited in trade press",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source defense monitoring community, post #3288",
+   "date": "2026-03-30",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "typhoon_landing_gear_brake_life_bulletin.md",
+   "category": "typhoon",
+   "title": "Brake and Wheel Assembly Service-Life Revision",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Structural Sustainment Bulletin",
+   "source": "Airframe Sustainment Bulletin AS-2026-051",
+   "date": "2026-05-09",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "ej200_thrust_output_revision.md",
+   "category": "typhoon",
+   "title": "Maximum afterburner thrust calibration revised for EJ200",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": "Eurojet EJ200 engine",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Propulsion Industry Digest, Issue 45",
+   "date": "2026-01-14",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "pirate_irst_detection_range_claim.md",
+   "category": "typhoon",
+   "title": "PIRATE IRST - Detection Range Assessment",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": "PIRATE IRST system",
+   "part": null,
+   "doc_type": "Technical Assessment Report",
+   "source": "Sensor Systems Technical Assessment, Vol. 9",
+   "date": "2026-03-02",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "striker2_hmd_integration_note.md",
+   "category": "typhoon",
+   "title": "Striker II Helmet-Mounted Display - Integration Status",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": "Striker II helmet-mounted display",
+   "part": null,
+   "doc_type": "Program Office Brief",
+   "source": "Avionics Integration Program Brief, Rev. 2",
+   "date": "2026-04-20",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "captore_cooling_system_note.md",
+   "category": "typhoon",
+   "title": "Captor-E - Liquid-Cooling Loop Refinement",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": "Captor-E radar",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Radar Systems Bulletin 2026-35",
+   "date": "2026-05-28",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "asraam_production_rate_note.md",
+   "category": "typhoon",
+   "title": "Production capacity increase reported for ASRAAM",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": "MBDA ASRAAM",
+   "part": null,
+   "doc_type": "Industry Newsletter Note",
+   "source": "Precision Munitions Industry Digest, Issue 75",
+   "date": "2026-06-09",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "ej200_turbine_blade_coating_wear_note.md",
+   "category": "typhoon",
+   "title": "Turbine Blade Coating Wear - EJ200 Sample",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": "Eurojet EJ200 engine",
+   "part": "first-stage turbine blades",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Propulsion Depot Quality Notice PQ-2026-112",
+   "date": "2026-02-19",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "pirate_gimbal_assembly_note.md",
+   "category": "typhoon",
+   "title": "Gimbal-Drive Fault - PIRATE Installations",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": "PIRATE IRST system",
+   "part": "gimbal drive",
+   "doc_type": "Maintenance Advisory",
+   "source": "Sensor Systems Sustainment Advisory SS-2026-034",
+   "date": "2026-04-24",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "striker2_display_processor_note.md",
+   "category": "typhoon",
+   "title": "Display-Processor Latency Variance - Striker II Sample",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": "Striker II helmet-mounted display",
+   "part": "display processor",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Avionics Depot Quality Notice AQ-2026-018",
+   "date": "2026-05-31",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "meteor_datalink_antenna_note_typhoon.md",
+   "category": "typhoon",
+   "title": "Datalink Antenna Alignment Issue - Meteor Sample",
+   "platforms": [
+    "eurofighter_typhoon",
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon",
+    "Dassault Rafale"
+   ],
+   "system": "MBDA Meteor",
+   "part": "datalink antenna",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Munitions Depot Quality Notice DQ-2026-0592",
+   "date": "2026-06-18",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "asraam_wing_fin_actuator_note.md",
+   "category": "typhoon",
+   "title": "Wing/fin actuator reliability improvement alleged for ASRAAM",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": "MBDA ASRAAM",
+   "part": "wing/fin actuator",
+   "doc_type": "Industry Newsletter Note",
+   "source": "Precision Munitions Industry Digest, Issue 76",
+   "date": "2026-06-24",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "praetorian_power_supply_unit_note.md",
+   "category": "typhoon",
+   "title": "Power Supply Unit Fault - Praetorian Installations",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": "Praetorian DASS",
+   "part": "power supply unit",
+   "doc_type": "Maintenance Advisory",
+   "source": "Electronic Warfare Sustainment Advisory EW-2026-041",
+   "date": "2026-06-30",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "rafale_mtow_weight_revision_note.md",
+   "category": "rafale",
+   "title": "Weight Baseline Growth Note",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Technical Correction Notice",
+   "source": "Fleet Technical Data Correction TDC-2026-163",
+   "date": "2026-02-07",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "rafale_delivery_schedule_update.md",
+   "category": "rafale",
+   "title": "Revised export-order delivery schedule cited in trade press",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source defense monitoring community, post #3355",
+   "date": "2026-04-02",
+   "language": "en",
+   "tier": "aircraft",
+   "origin": "v1",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "m88_2_afterburner_reliability_bulletin.md",
+   "category": "rafale",
+   "title": "M88-2 - Afterburner Ignition Sequencing Update",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": "Snecma M88-2 engine",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Propulsion Systems Bulletin 2026-33",
+   "date": "2026-01-25",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "osf_irst_detection_range_claim.md",
+   "category": "rafale",
+   "title": "OSF (Optronique Secteur Frontal) - Detection Range Assessment",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": "OSF (Optronique Secteur Frontal)",
+   "part": null,
+   "doc_type": "Technical Assessment Report",
+   "source": "Sensor Systems Technical Assessment, Vol. 10",
+   "date": "2026-03-14",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "rbe2aa_air_to_ground_mode_note.md",
+   "category": "rafale",
+   "title": "RBE2 AA - Additional Ground-Mapping Mode",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": "RBE2 AA radar",
+   "part": null,
+   "doc_type": "Manufacturer Technical Bulletin",
+   "source": "Radar Systems Bulletin 2026-38",
+   "date": "2026-05-11",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "pdlng_targeting_pod_integration_note.md",
+   "category": "rafale",
+   "title": "Upgraded Targeting Pod - Integration Status",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": "upgraded targeting pod",
+   "part": null,
+   "doc_type": "Program Office Brief",
+   "source": "Sensor Systems Integration Program Brief, Rev. 1",
+   "date": "2026-06-05",
+   "language": "en",
+   "tier": "subcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "m88_2_fuel_pump_wear_notice.md",
+   "category": "rafale",
+   "title": "High-Pressure Fuel Pump Wear - M88-2 Sample",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": "Snecma M88-2 engine",
+   "part": "high-pressure fuel pump",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Propulsion Depot Quality Notice PQ-2026-121",
+   "date": "2026-02-23",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "osf_cooling_system_note.md",
+   "category": "rafale",
+   "title": "Sensor-Head Cooling Margin - OSF System",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": "OSF (Optronique Secteur Frontal)",
+   "part": "sensor-head cooling",
+   "doc_type": "Maintenance Advisory",
+   "source": "Sensor Systems Sustainment Advisory SS-2026-039",
+   "date": "2026-04-27",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "rbe2aa_tr_module_note.md",
+   "category": "rafale",
+   "title": "Transmit/Receive Module Fault - RBE2 AA Line-Replaceable Units",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": "RBE2 AA radar",
+   "part": "transmit/receive module",
+   "doc_type": "Maintenance Advisory",
+   "source": "Radar Systems Sustainment Advisory RS-2026-044",
+   "date": "2026-06-01",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "mica_datalink_antenna_note.md",
+   "category": "rafale",
+   "title": "Datalink Antenna Alignment Issue - MICA Sample",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": "MBDA MICA",
+   "part": "datalink antenna",
+   "doc_type": "Depot Inspection Notice",
+   "source": "Munitions Depot Quality Notice DQ-2026-0605",
+   "date": "2026-06-20",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "spectra_antenna_element_note.md",
+   "category": "rafale",
+   "title": "Antenna Element Fault - SPECTRA Installations",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": "SPECTRA",
+   "part": "antenna element",
+   "doc_type": "Maintenance Advisory",
+   "source": "Electronic Warfare Sustainment Advisory EW-2026-046",
+   "date": "2026-06-27",
+   "language": "en",
+   "tier": "subsubcomponent",
+   "origin": "v1",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "f35a_internal_loadout_note.md",
+   "category": "f35a",
+   "title": "Internal Air-to-Air Loadout Expansion - F-35A Block 4",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": "AIM-120C-7 AMRAAM",
+   "part": null,
+   "doc_type": "Program Office Brief",
+   "source": "Joint Program Office Weapons Integration Brief, Rev. C",
+   "date": "2026-07-08",
+   "language": "en",
+   "tier": "behaviour",
+   "origin": "v2",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "f16_aim260_integration_progress.md",
+   "category": "f16c",
+   "title": "AIM-260 JATM Integration Enters Flight Test on Block 70/72",
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-16C Fighting Falcon"
+   ],
+   "system": "AIM-260 JATM",
+   "part": null,
+   "doc_type": "Program Delivery Update",
+   "source": "F-16 Block 70/72 Program Status Update, Rev. 4",
+   "date": "2026-08-19",
+   "language": "en",
+   "tier": "behaviour",
+   "origin": "v2",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "su35s_r37m_integration_note.md",
+   "category": "su35s",
+   "title": "R-37M Carriage on Su-35S Still in Trials",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": "R-37M",
+   "part": null,
+   "doc_type": "Regional Air Power Assessment",
+   "source": "Regional Air Power Assessment Supplement 2026-C",
+   "date": "2026-07-14",
+   "language": "en",
+   "tier": "behaviour",
+   "origin": "v2",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "j20_pl15_side_bay_loadout.md",
+   "category": "j20",
+   "title": "Six-Missile PL-15 Internal Load Assessed on Later J-20 Airframes",
+   "platforms": [
+    "j_20_mighty_dragon"
+   ],
+   "platform_names": [
+    "J-20 Mighty Dragon"
+   ],
+   "system": "PL-15",
+   "part": null,
+   "doc_type": "Technical Assessment Report",
+   "source": "Regional Missile Systems Technical Assessment, Vol. 7",
+   "date": "2026-07-22",
+   "language": "en",
+   "tier": "behaviour",
+   "origin": "v2",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "rafale_meteor_loadout_note.md",
+   "category": "rafale",
+   "title": "Rafale F4 Air-Superiority Loadout with Four Meteor",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": "MBDA Meteor",
+   "part": null,
+   "doc_type": "Fleet Modernization Report",
+   "source": "Armee de l'Air Fleet Modernization Report 2026, Annex B",
+   "date": "2026-08-02",
+   "language": "en",
+   "tier": "behaviour",
+   "origin": "v2",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "typhoon_meteor_loadout_check.md",
+   "category": "typhoon",
+   "title": "Typhoon Meteor Carriage - Configuration Summary",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": "MBDA Meteor",
+   "part": null,
+   "doc_type": "Program Office Brief",
+   "source": "Typhoon Weapons Integration Summary, Rev. 9",
+   "date": "2026-06-26",
+   "language": "en",
+   "tier": "behaviour",
+   "origin": "v2",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "egypt_su35s_delivery_status.md",
+   "category": "su35s",
+   "title": "Egyptian Su-35S Order - Delivery Status Unclear",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Open-Source Procurement Tracker Note",
+   "source": "Open-source defense procurement tracker, entry 2026-07-30",
+   "date": "2026-07-30",
+   "language": "en",
+   "tier": "behaviour",
+   "origin": "v2",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "indonesia_rafale_deliveries.md",
+   "category": "rafale",
+   "title": "Indonesian Rafale F4 Deliveries Reach 18 Aircraft",
+   "platforms": [
+    "dassault_rafale"
+   ],
+   "platform_names": [
+    "Dassault Rafale"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Program Delivery Update",
+   "source": "Dassault Aviation Export Delivery Update, Q3 2026",
+   "date": "2026-09-04",
+   "language": "en",
+   "tier": "behaviour",
+   "origin": "v2",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "poland_f35_deliveries.md",
+   "category": "f35a",
+   "title": "Polish F-35A Fleet Status",
+   "platforms": [
+    "f_35a_lightning_ii"
+   ],
+   "platform_names": [
+    "F-35A Lightning II"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Program Delivery Update",
+   "source": "F-35 Foreign Military Sales Delivery Summary, June 2026",
+   "date": "2026-06-11",
+   "language": "en",
+   "tier": "behaviour",
+   "origin": "v2",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "iran_su35s_deliveries.md",
+   "category": "su35s",
+   "title": "Iranian Su-35S - Delivered Versus Ordered",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Regional Air Power Assessment",
+   "source": "Regional Air Power Assessment Supplement 2026-D",
+   "date": "2026-08-27",
+   "language": "en",
+   "tier": "behaviour",
+   "origin": "v2",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "azerbaijan_jf17_contract.md",
+   "category": "jf17",
+   "title": "Azerbaijan Signs for JF-17 Block 3",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Open-Source Procurement Tracker Note",
+   "source": "Open-source defense procurement tracker, entry 2026-05-28",
+   "date": "2026-05-28",
+   "language": "en",
+   "tier": "behaviour",
+   "origin": "v2",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "su57_deliveries_tracker.md",
+   "category": "su57",
+   "title": "Su-57 Production Count from Serial Tracking",
+   "platforms": [
+    "su_57_felon"
+   ],
+   "platform_names": [
+    "Su-57 Felon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Aviation OSINT Tracker Note",
+   "source": "Open-source aviation tracking community, post #5120",
+   "date": "2026-08-15",
+   "language": "en",
+   "tier": "behaviour",
+   "origin": "v2",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  },
+  {
+   "filename": "f16_apg83_retrofit_note.md",
+   "category": "f16c",
+   "title": "AN/APG-83 SABR Fielded on Block 70/72 and Retrofit Aircraft",
+   "platforms": [
+    "f_16c_fighting_falcon"
+   ],
+   "platform_names": [
+    "F-16C Fighting Falcon"
+   ],
+   "system": "AN/APG-83 SABR",
+   "part": null,
+   "doc_type": "Program Modernization Brief",
+   "source": "Avionics Modernization Program Brief, Rev. 12",
+   "date": "2026-07-03",
+   "language": "en",
+   "tier": "behaviour",
+   "origin": "v2",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "su35se_algeria_variant_note.md",
+   "category": "su35s",
+   "title": "Algerian Flankers - Su-35S or Export Su-35SE?",
+   "platforms": [
+    "su_35s_flanker_e"
+   ],
+   "platform_names": [
+    "Su-35S Flanker-E"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Regional Air Power Assessment",
+   "source": "Regional Air Power Assessment Supplement 2026-B",
+   "date": "2026-06-19",
+   "language": "en",
+   "tier": "behaviour",
+   "origin": "v2",
+   "reliability": "medium",
+   "reliability_code": "C3 (fairly reliable; possibly true)"
+  },
+  {
+   "filename": "f22a_loadout_confirmation.md",
+   "category": "f22a",
+   "title": "F-22A Standard Air-to-Air Configuration",
+   "platforms": [
+    "f_22a_raptor"
+   ],
+   "platform_names": [
+    "F-22A Raptor"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Program Sustainment Note",
+   "source": "Air Combat Command Configuration Summary, Rev. 6",
+   "date": "2026-07-25",
+   "language": "en",
+   "tier": "behaviour",
+   "origin": "v2",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "jf17_pl15e_integration.md",
+   "category": "jf17",
+   "title": "JF-17 Block 3 Cleared for PL-15E",
+   "platforms": [
+    "jf_17_block_3_thunder"
+   ],
+   "platform_names": [
+    "JF-17 Block 3 Thunder"
+   ],
+   "system": "PL-15",
+   "part": null,
+   "doc_type": "Manufacturer Capability Brochure",
+   "source": "PAC Kamra JF-17 Block 3 Capability Brochure 2026",
+   "date": "2026-04-16",
+   "language": "en",
+   "tier": "behaviour",
+   "origin": "v2",
+   "reliability": "high",
+   "reliability_code": "B2 (usually reliable; probably true)"
+  },
+  {
+   "filename": "turkey_typhoon_contract.md",
+   "category": "typhoon",
+   "title": "Turkey Joins the Typhoon Operators",
+   "platforms": [
+    "eurofighter_typhoon"
+   ],
+   "platform_names": [
+    "Eurofighter Typhoon"
+   ],
+   "system": null,
+   "part": null,
+   "doc_type": "Open-Source Procurement Tracker Note",
+   "source": "Open-source defense procurement tracker, entry 2026-08-08",
+   "date": "2026-08-08",
+   "language": "en",
+   "tier": "behaviour",
+   "origin": "v2",
+   "reliability": "low",
+   "reliability_code": "D4 (not usually reliable; doubtful)"
+  }
+ ]
+}

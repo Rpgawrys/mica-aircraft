@@ -35,6 +35,8 @@ MODEL = os.environ.get("AQL_AGENT_MODEL", "claude-sonnet-5")
 # gets trimmed, and the agent has to say so in `note` rather than let a partial
 # result read as the whole answer.
 FLEET_ROW_LIMIT = 10
+MODEL_ONLY = os.environ.get("AQL_MODEL_ONLY", "1").strip().lower() not in ("0", "false", "no", "off")
+ROWS_CHECK = os.environ.get("AQL_ROWS_CHECK", "1").strip().lower() not in ("0", "false", "no", "off")
 SCHEMA = (Path(__file__).parent.parent / "data" / "schema.md").read_text(encoding="utf-8")
 
 # An exact match on a name that returns nothing is the one empty result worth
@@ -90,8 +92,104 @@ Rules:
   attributes off e. That returns the edge, every attribute reads as null, and the
   query still succeeds, so the mistake is invisible until the answer is wrong.
 
+- Figures can carry a band: the nominal sits in <attr> or <attr>_nominal and the limits in
+  <attr>_min and <attr>_max. Return all three, so the analyst sees the limits.
+- Links carry their own facts: carries_weapon has integration_status and qty_typical,
+  operated_by has quantity_est, since_year and variant, equipped_sensor has integration_status.
+  Read them with FOR v, e IN 1..1 OUTBOUND ... and return e's fields beside v's.
+- When the schema has Component and Sensor collections: a system's parts are reached with
+  FOR c IN 1..1 OUTBOUND <weapon|defensive system|radar|engine|sensor> has_component, and
+  non-radar sensors with FOR s IN 1..1 OUTBOUND <Sensors node> equipped_sensor.
+- Return one row per element (one row per weapon, per part, per country), never one row
+  holding lists of everything; a list of rows is easier to compare than a row of lists.
+- When the request names a KIND of element (a jamming pod, a chaff dispenser, an IRST, an AESA
+  radar, a thermal battery, an actuator), filter on the categorical field (system_type,
+  sensor_type, radar_type, part_type, weapon_type) with the stored value listed in the schema
+  notes, such as ds.system_type == "EW_JAMMING_POD". Never filter a name with a paraphrase of
+  its kind: no jamming pod is named "jamming pod".
+
 Respond with ONLY a JSON object, no prose and no code fences:
 {"aql": "...", "bind_vars": {...}, "note": "one sentence on what the query retrieves and any limitation"}"""
+
+
+# The analyst's question mixes the model and the evidence ("is there a replacement program
+# for any component inside its jamming pod?"). Sent as is, agent 1 queries for evidence the
+# graph cannot hold and returns empty rows (LESSONS_FOR_AIRCRAFT.md 2.1). So it is first
+# rewritten into a request for the model's own data about the subject.
+MODEL_REQUEST_SYSTEM = """You prepare a request for a database that holds an aircraft capability model of record:
+platforms with their performance, signature, airframe, program and propulsion figures (many as
+bands with lower and upper limits), their radars, sensors, defensive systems and weapons, the
+parts (components) of those systems with reliability and service figures, the weapons each
+platform carries with integration status and typical load, and the countries that operate each
+platform. It holds no documents, reports, claims or evidence.
+
+Rewrite the analyst's question as a request for what this model holds about the question's
+subject, and nothing else: drop every part about documents, reporting, evidence, changes,
+replacements, disputes or anything new, and ask instead for the recorded figures and elements
+that the analyst would compare such evidence against. Keep the platform and the subject.
+Keep it narrow: ask only for the elements the question is about (for a jamming pod, the
+platform's defensive systems and their components; for combat radius, the performance node),
+never for the platform's other categories, its program or "any associated data".
+
+Example: "Is there a scheduled replacement program for any component inside its jamming pod?"
+-> "List the platform's defensive systems of type jamming pod, and every component of each,
+with the component's status and service-life figures."
+
+Respond with ONLY JSON: {"request": "one or two sentences", "subject": "a few words"}"""
+
+ROWS_CHECK_SYSTEM = """You check whether a database result answers a request.
+The request asks a model of record for its own data. "The model does not hold this" is a
+complete answer: zero rows answer a request about something the model has no place for, and
+rows that show the model's figures answer it even when they are few.
+A result fails only when it is about the wrong thing (another platform, another system, edge
+documents with empty fields), when every value in it is null, or when it returns one row
+holding lists that should be one row per element.
+Respond with ONLY JSON: {"answers": true|false, "problem": "one sentence when false"}"""
+
+
+def model_request(question, platform=None):
+    """The model-only request agent 1 generates AQL for. Falls back to the question."""
+    try:
+        ctx = ("Platform in focus: %s\n" % platform) if platform else "No single platform is in focus.\n"
+        data = llm.complete_json(MODEL_REQUEST_SYSTEM, ctx + "Analyst question: " + question,
+                                 model=MODEL, max_tokens=1500)
+        req = str(data.get("request") or "").strip()
+        return req or question
+    except Exception:                                  # noqa: BLE001
+        return question
+
+
+def _nested(rows):
+    """One row whose values are mostly lists of objects: the shape LLM queries like to return."""
+    if len(rows) != 1 or not isinstance(rows[0], dict):
+        return False
+    lists = [v for v in rows[0].values() if isinstance(v, list) and len(v) >= 2
+             and all(isinstance(x, dict) for x in v)]
+    return bool(lists)
+
+
+def rows_answer(request, aql, rows):
+    """(answers, problem). A failed check never blocks an answer; it buys one retry."""
+    if _nested(rows):
+        return False, ("The query returned one row holding lists of objects. Return one row per element "
+                       "instead, with the parent's name on every row.")
+    if not rows and re.search(r"LIKE\(|==\s*@", aql or ""):
+        return False, ("The query returned no rows. A filter probably matched nothing: a kind of element "
+                       "must be filtered on its categorical field with a stored value from the schema notes "
+                       "(system_type, sensor_type, radar_type, part_type, weapon_type), never on its name. If "
+                       "unsure, drop that filter and return all of the platform's elements of that sort.")
+    if rows and all(isinstance(r, dict) and all(v in (None, [], {}) for k, v in r.items()
+                                                 if k not in ("platform", "name")) for r in rows):
+        return False, ("Every field came back empty, which usually means an edge collection was iterated "
+                       "instead of traversed.")
+    try:
+        sample = json.dumps(rows[:6], default=str)[:3000]
+        data = llm.complete_json(ROWS_CHECK_SYSTEM, "Request: %s\n\nAQL:\n%s\n\nRows (%d, first shown):\n%s"
+                                 % (request, aql, len(rows), sample), model=MODEL, max_tokens=1200)
+        ok = data.get("answers")
+        return (ok is not False), str(data.get("problem") or "")
+    except Exception:                                  # noqa: BLE001
+        return True, ""
 
 
 def _extract_json(text):
@@ -163,6 +261,10 @@ def run(question, platform=None, client=None, backend=None):
            "backend": backend,
            "aql": None, "bind_vars": None, "note": None,
            "rows": [], "row_count": 0, "error": None}
+    request = model_request(question, platform) if MODEL_ONLY else question
+    if request != question:
+        out["model_request"] = request
+    question = request
     try:
         try:
             gen = _generate(question, platform, client, None, backend)
@@ -229,6 +331,25 @@ def run(question, platform=None, client=None, backend=None):
                         rows = retry_rows
             except Exception:                          # noqa: BLE001
                 pass                                   # keep the honest empty result
+
+        if ROWS_CHECK and out.get("aql"):
+            ok, problem = rows_answer(question, out["aql"], rows)
+            if not ok:
+                out["rows_check"] = problem
+                try:
+                    gen = _generate(question, platform, client, (out["aql"], problem), "builtin")
+                    cand, _ = strip_trailing_limit(gen.get("aql"))
+                    binds = gen.get("bind_vars") or {}
+                    good, _off = is_read_only(cand or "")
+                    if good and cand:
+                        arango.explain(cand, binds)
+                        retry_rows, _ = arango.aql(cand, binds)
+                        if retry_rows or not rows:
+                            out["aql"], out["bind_vars"], out["note"] = cand, binds, gen.get("note")
+                            out["rows_retried"] = True
+                            rows = retry_rows
+                except Exception:                      # noqa: BLE001
+                    pass                               # keep the first answer
 
         if not platform and len(rows) > FLEET_ROW_LIMIT:
             out["capped"] = ("showing %d of %d rows; the question was asked across "
