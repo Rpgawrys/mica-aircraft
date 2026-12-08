@@ -1,0 +1,44 @@
+Production capacity increase reported for R-37M
+===============================================
+
+Publication : Precision Munitions Industry Digest, Issue 73
+Section     : Industrial base
+Date        : 2026-06-02
+Item        : R-37M long-range air-to-air missile
+
+----------------------------------------------------------------------------------------
+
+REPORTED DEVELOPMENT
+
+Trade press reports an increase in monthly production capacity for the R-37M long-range
+air-to-air missile, attributed to expanded seeker-assembly manufacturing capacity. The
+R-37M is carried by the Su-35S Flanker-E and the Su-57 Felon.
+
+NATURE OF THE CHANGE
+
+The increase is described as a supply-chain development, not a design revision. On the
+account given, seeker assembly had been the constraining step in the production flow,
+and additional capacity at that step raises achievable monthly output without any change
+to the missile itself.
+
+  - No change to the missile's design, configuration, or performance is reported.
+  - The reported constraint was industrial throughput at one assembly step, not a
+    technical problem with the item.
+  - No delivery figures, contract values, or unit numbers are given in the source.
+
+SOURCING
+
+The report is trade press coverage and carries the usual limitations of that channel:
+the underlying figures are not published, and the account is not independently
+confirmed. Capacity and actual output are distinct, and the source addresses only the
+former.
+
+SUBJECT
+
+    Item       : R-37M
+    Carried by : Su-35S Flanker-E and Su-57 Felon
+    Claim type : Industrial capacity, trade press, unconfirmed
+
+----------------------------------------------------------------------------------------
+SYNTHETIC DEMONSTRATION DATA — generated for knowledge-graph evaluation. Not derived
+from actual reporting and not representative of any real system.

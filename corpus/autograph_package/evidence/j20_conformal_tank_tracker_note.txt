@@ -1,0 +1,8 @@
+Possible conformal fuel tank sighting extends estimated combat radius
+=====================================================================
+
+Aviation OSINT Tracker Note
+Source: Open-source defense monitoring community, post #2871
+Date: 2026-05-01
+
+A defense-monitoring community post describes satellite imagery interpreted as showing a conformal external tank configuration on a small number of airframes, which the poster estimates would extend combat radius beyond the figure typically cited for the type. The interpretation is speculative and unconfirmed by any official source. This finding concerns the J-20 Mighty Dragon.

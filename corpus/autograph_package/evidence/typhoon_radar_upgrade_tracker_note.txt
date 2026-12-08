@@ -1,0 +1,8 @@
+Rumored successor radar variant referenced in trade press
+=========================================================
+
+Aviation OSINT Tracker Note
+Source: Open-source defense monitoring community, post #3145
+Date: 2026-05-11
+
+A defense-monitoring forum post references trade-press speculation about a successor variant of the aircraft's active electronically scanned array radar, said to offer improved detection range. No official program statement confirms a successor variant designation or fielding timeline. This finding concerns the Eurofighter Typhoon.

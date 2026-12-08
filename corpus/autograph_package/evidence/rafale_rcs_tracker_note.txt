@@ -1,0 +1,8 @@
+Coating refresh program said to reduce operational RCS
+======================================================
+
+Aviation OSINT Tracker Note
+Source: Open-source aviation tracking community, post #6210
+Date: 2026-04-30
+
+A tracking-community post describes an alleged radar-absorbent coating refresh program applied during scheduled depot maintenance, claimed by the poster to modestly reduce operational RCS relative to worn-coating baselines. Unconfirmed by any official source. This finding concerns the Dassault Rafale.

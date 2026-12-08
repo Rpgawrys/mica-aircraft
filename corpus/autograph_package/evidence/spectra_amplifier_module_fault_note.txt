@@ -1,0 +1,8 @@
+Power amplifier module fault reported in SPECTRA pods
+=====================================================
+
+Maintenance Advisory
+Source: Electronic Systems Sustainment Advisory ES-2026-0267
+Date: 2026-06-01
+
+Sustainment personnel report an intermittent power-amplifier-module fault within a subset of SPECTRA defensive aids suite units, occasionally reducing effective jamming output. A firmware patch is in development; no mission abort has been linked to the fault. The power amplifier module discussed here is a component of the SPECTRA, which is used on the Dassault Rafale.

@@ -1,0 +1,8 @@
+Power supply unit fault reported in BM/KZ dispenser units
+=========================================================
+
+Aviation OSINT Tracker Note
+Source: Open-source defense monitoring community, post #3012
+Date: 2026-05-25
+
+A defense-monitoring forum post describes an alleged intermittent power-supply-unit fault affecting a subset of BM/KZ chaff/flare dispenser units, said to occasionally delay countermeasure release timing. The claim is single-source and unconfirmed by any manufacturer or operator statement. The power supply unit discussed here is a component of the BM/KZ dispenser series, which is used on the J-20 Mighty Dragon and JF-17 Block 3 Thunder.

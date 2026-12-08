@@ -1,0 +1,8 @@
+Alleged wing fatigue-life study for older production blocks
+===========================================================
+
+Aviation OSINT Tracker Note
+Source: Open-source defense monitoring community, post #4551
+Date: 2026-05-29
+
+A defense-monitoring post references an alleged structural fatigue-life study suggesting older production-block wings may require earlier-than-planned inspection intervals under high-G training-intensive usage profiles. The claim is unofficial and unconfirmed. This finding concerns the F-16C Fighting Falcon.

@@ -1,0 +1,8 @@
+RBE2 AA - Additional Ground-Mapping Mode
+========================================
+
+Manufacturer Technical Bulletin
+Source: Radar Systems Bulletin 2026-38
+Date: 2026-05-11
+
+This bulletin describes an additional synthetic-aperture ground-mapping mode added to the RBE2 AA radar's mission software suite, intended to improve target-location accuracy for precision-guided weapon employment. The mode is delivered via a mission-data software update. The RBE2 AA radar discussed here is used on the Dassault Rafale.

@@ -1,0 +1,8 @@
+Cartridge-ejector fault alleged in BM/KZ dispenser units
+========================================================
+
+Aviation OSINT Tracker Note
+Source: Open-source defense monitoring community, post #3140
+Date: 2026-05-30
+
+A defense-monitoring forum post describes an alleged intermittent cartridge-ejector mechanism fault affecting a subset of BM/KZ chaff/flare dispenser units, said to occasionally result in a failed-to-eject condition. Single-source and unconfirmed. The cartridge ejector mechanism discussed here is a component of the BM/KZ dispenser series, which is used on the J-20 Mighty Dragon and JF-17 Block 3 Thunder.

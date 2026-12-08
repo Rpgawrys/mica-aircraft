@@ -1,0 +1,8 @@
+Thermal Battery Shelf-Life Revision - AIM-9X Block II
+=====================================================
+
+Maintenance Advisory
+Source: Munitions Sustainment Advisory MS-2026-041
+Date: 2026-05-27
+
+This advisory revises the recommended shelf-life interval for the thermal battery component used in the AIM-9X Sidewinder Block II, based on accelerated-aging test data showing capacity margin narrowing faster than originally specified in high-humidity storage conditions. The thermal battery discussed here is a component of the AIM-9X Sidewinder Block II, which is used on the F-22A Raptor, F-35A Lightning II, and F-16C Fighting Falcon.

@@ -41,7 +41,7 @@ Platform
 
 ### Source dataset
 
-Baseline aircraft data comes from the Kaggle **[Military Aircraft Dataset](https://www.kaggle.com/datasets/oxcartcorporation/military-aircraft-dataset)** by OXCART (Victor Samuel), CC0 public domain: 48 fighter aircraft with performance, airframe, program and cost figures compiled from Wikipedia, manufacturer specifications and defence reporting. The dataset card states that `Radar_Score`, `Missile_Score` and `EW_Score` are qualitative expert ratings, not measurements; they are carried into the model unchanged and marked as baseline data.
+Baseline aircraft data comes from the Kaggle **[Military Aircraft Dataset](https://www.kaggle.com/datasets/oxcartcorporation/military-aircraft-dataset)** by OXCART (Victor Samuel), CC0 public domain: 48 fighter aircraft with performance, airframe, program and cost figures compiled from Wikipedia, manufacturer specifications and defence reporting. A copy ships in `corpus/fighter_aircraft_dataset_v10.csv`. The dataset card states that `Radar_Score`, `Missile_Score` and `EW_Score` are qualitative expert ratings, not measurements; they are carried into the model unchanged and marked as baseline data.
 
 ### What we changed
 
@@ -52,11 +52,11 @@ Baseline aircraft data comes from the Kaggle **[Military Aircraft Dataset](https
 - **Provenance on every element**: `baseline_csv`, `baseline_reference`, or `evidence_accepted`.
 - A few entities in the synthetic layer are deliberately absent from the loaded graph (one weapon, one operator country) so that evidence documents can "introduce" something the model does not yet hold.
 
-`build_graph_model.py` builds and validates the model from the CSV and the synthetic layer, and loads it with `--load`. `data/schema.json` records the shape as built; `data/schema.md` is regenerated from the live graph.
+`build_graph_model.py` builds and validates the model from `corpus/` (the CSV, `load_csv.py` and `synthetic_data.json`), writes `data/graph_model.json`, and loads it with `--load`. `data/schema.json` records the shape as built; `data/schema.md` is regenerated from the live graph.
 
 ## The evidence corpus
 
-180 fictional documents, 20 per aircraft, authored as structured Python data and rendered to 108 PDFs and 72 text files, plus the baseline workbook rendered as Markdown tables. They were built to test entity resolution at three tiers:
+180 fictional documents, 20 per aircraft, authored as structured Python data and rendered to 108 PDFs and 72 text files, plus the baseline workbook rendered as Markdown tables. All of it, with the generators, is in `corpus/`; the upload set is `corpus/autograph_package/`. See `corpus/README.md` for the file-by-file map. They were built to test entity resolution at three tiers:
 
 | Tier | Docs | What the document names |
 |---|---|---|
@@ -84,6 +84,12 @@ export OPENAI_API_KEY=...
 ./run.sh                        # http://127.0.0.1:8000
 ```
 
+To load the data into your own ArangoDB deployment:
+
+1. `python3 build_graph_model.py --load` creates the `aircraft_model` database and graph. It truncates the model collections before loading, so running it against an existing deployment discards every accepted change.
+2. Create an AutoGraph project, upload everything in `corpus/autograph_package/`, and run the import.
+3. Deploy a GraphRAG retriever for that project and put its pod id and the corpus database name in `.env`.
+
 Credentials come from the shell; `.env` holds only topology (database names, service pod ids, model names). `GET /api/health` reports the resolved host and runs a real query against the structured database, so a wrong deployment shows up immediately.
 
 ## Repository layout
@@ -101,5 +107,6 @@ Credentials come from the shell; `.env` holds only topology (database names, ser
 | `profiles.py` | switch between two ArangoDB deployments |
 | `arango_client.py`, `llm.py`, `overview.py` | HTTP client, model provider, data-overview queries |
 | `build_graph_model.py`, `gen_schema_doc.py` | build and load the structured model |
+| `corpus/` | Kaggle CSV, synthetic layer, the 180 evidence documents and their generators |
 | `data/` | `schema.json` (shape as built), `graph_model.json`, `schema.md` (live) |
 | `static/index.html` | the analyst console |

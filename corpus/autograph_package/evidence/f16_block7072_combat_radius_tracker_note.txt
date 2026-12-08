@@ -1,0 +1,8 @@
+Conformal tank configuration observed on Block 70/72 airframes
+==============================================================
+
+Aviation OSINT Tracker Note
+Source: Open-source aviation tracking community, post #6019
+Date: 2026-04-16
+
+A tracking-community contributor reports photographs of Block 70/72 airframes fitted with a conformal fuel tank configuration not standard on earlier F-16C production blocks, suggesting an extended combat radius beyond the figure typically cited for the baseline configuration. Unconfirmed by any official source. This finding concerns the F-16C Fighting Falcon.

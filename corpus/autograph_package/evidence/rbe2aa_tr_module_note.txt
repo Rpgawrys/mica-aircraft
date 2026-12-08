@@ -1,0 +1,8 @@
+Transmit/Receive Module Fault - RBE2 AA Line-Replaceable Units
+==============================================================
+
+Maintenance Advisory
+Source: Radar Systems Sustainment Advisory RS-2026-044
+Date: 2026-06-01
+
+This advisory addresses an intermittent transmit/receive module fault within a subset of RBE2 AA radar line-replaceable units, occasionally resulting in a brief array reset during high-power-draw operation. A firmware mitigation is in development. The transmit/receive module discussed here is a component of the RBE2 AA radar, which is used on the Dassault Rafale.

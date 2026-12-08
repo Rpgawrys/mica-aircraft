@@ -1,0 +1,8 @@
+Reported bandwidth expansion for L402 Himalayas EW suite
+========================================================
+
+Aviation OSINT Tracker Note
+Source: Open-source defense monitoring community, post #3390
+Date: 2026-04-22
+
+Open-source defense monitoring accounts describe an alleged bandwidth expansion for the L402 Himalayas integrated electronic warfare suite, said to improve coverage against a wider range of Western fire-control emitters. The claim traces to a single unverified industry-adjacent source and should be treated as preliminary. The L402 Himalayas discussed here is used on the Su-57 Felon.

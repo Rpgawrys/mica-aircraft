@@ -1,0 +1,8 @@
+Refueling procedure change may extend effective combat radius
+=============================================================
+
+Aviation OSINT Tracker Note
+Source: Open-source aviation tracking community, post #5502
+Date: 2026-04-28
+
+Multiple posts in a public flight-tracking forum describe a revised aerial refueling rendezvous procedure observed during recent exercises, which posters speculate could extend effective combat radius beyond planning figures typically cited for the type. This is inference from public flight-tracking data, not a confirmed program statement, and should be weighted accordingly. This finding concerns the F-35A Lightning II.

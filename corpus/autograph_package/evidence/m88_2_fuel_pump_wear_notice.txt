@@ -1,0 +1,8 @@
+High-Pressure Fuel Pump Wear - M88-2 Sample
+===========================================
+
+Depot Inspection Notice
+Source: Propulsion Depot Quality Notice PQ-2026-121
+Date: 2026-02-23
+
+A depot inspection identified elevated wear on the high-pressure fuel pump assembly within a sampled group of Snecma M88-2 engines exceeding a defined operating-hour threshold. A revised inspection interval is under evaluation. The high-pressure fuel pump discussed here is a component of the Snecma M88-2 engine, which is used on the Dassault Rafale.

@@ -1,0 +1,8 @@
+Helmet-Mounted Cueing System - Evaluation Status
+================================================
+
+Program Office Brief
+Source: Avionics Integration Program Brief, Rev. 1
+Date: 2026-04-29
+
+This brief summarizes evaluation status of a helmet-mounted cueing system intended to improve high-off-boresight weapons employment, currently undergoing ground-based compatibility testing. Fleet-wide fielding timing has not been determined. The helmet-mounted cueing system discussed here is used on the JF-17 Block 3 Thunder.

@@ -1,0 +1,8 @@
+Receiver module fault reported in Praetorian DASS pods
+======================================================
+
+Aviation OSINT Tracker Note
+Source: Open-source defense monitoring community, post #3201
+Date: 2026-05-30
+
+A defense-monitoring forum post describes an alleged intermittent receiver-module fault within a subset of Praetorian defensive aids sub-system units, said to briefly interrupt threat-warning display continuity. Single-source and unconfirmed. The receiver module discussed here is a component of the Praetorian DASS, which is used on the Eurofighter Typhoon.

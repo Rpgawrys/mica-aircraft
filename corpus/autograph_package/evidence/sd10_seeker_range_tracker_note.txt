@@ -1,0 +1,8 @@
+Seeker range improvement claimed for SD-10 missile
+==================================================
+
+Aviation OSINT Tracker Note
+Source: Open-source defense monitoring community, post #2905
+Date: 2026-03-30
+
+A defense-monitoring community post cites an unverified claim of improved active radar seeker acquisition range for the SD-10 (PL-12 export) missile, attributed to an unspecified seeker software revision. No manufacturer statement corroborates the claim. The SD-10 (PL-12 export) discussed here is used on the JF-17 Block 3 Thunder.

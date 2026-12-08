@@ -1,0 +1,8 @@
+Power Amplifier Module Fault - KG600 Pod Units
+==============================================
+
+Maintenance Advisory
+Source: Electronic Warfare Sustainment Advisory EW-2026-037
+Date: 2026-06-15
+
+This advisory addresses an intermittent power-amplifier-module fault within a subset of KG600 jamming pod units, occasionally reducing effective jamming output. A firmware patch is in development; no mission impact has been reported. The power amplifier module discussed here is a component of the KG600 jamming pod, which is used on the JF-17 Block 3 Thunder.

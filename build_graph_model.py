@@ -47,10 +47,11 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).parent
-# The source folder moved under "Aircraft Strong Corpus/" after the first build.
-# Accept either location so this script (and gen_schema_doc.py, which imports it)
+# Seed data and corpus ship in ./corpus. Older local layouts kept them in a sibling
+# folder; accept those too so this script (and gen_schema_doc.py, which imports it)
 # keep working.
-_DOD_CANDIDATES = [HERE.parent / "Dod_KG_Aircraft",
+_DOD_CANDIDATES = [HERE / "corpus",
+                   HERE.parent / "Dod_KG_Aircraft",
                    HERE.parent / "Aircraft Strong Corpus" / "Dod_KG_Aircraft"]
 DOD = next((p for p in _DOD_CANDIDATES if (p / "load_csv.py").exists()),
            _DOD_CANDIDATES[0])

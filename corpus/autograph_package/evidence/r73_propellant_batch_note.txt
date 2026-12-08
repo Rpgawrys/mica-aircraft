@@ -1,0 +1,8 @@
+Propellant batch variance flagged in R-73 production lot
+========================================================
+
+Industry Newsletter Note
+Source: Precision Munitions Industry Digest, Issue 61
+Date: 2026-02-17
+
+Trade press notes that a production batch of R-73 short-range air-to-air missile rocket motors was flagged during acceptance testing for a minor propellant burn-rate variance. The variance is described as within tolerance limits used in prior production runs; no operational impact has been reported. The rocket motor propellant discussed here is a component of the R-73 (AA-11 Archer), which is used on the Su-57 Felon and Su-35S Flanker-E.

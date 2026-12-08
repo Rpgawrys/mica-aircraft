@@ -1,0 +1,8 @@
+Cruise fuel-consumption improvement claimed for F135-PW-100
+===========================================================
+
+Industry Newsletter Note
+Source: Propulsion Industry Digest, Issue 39
+Date: 2026-03-11
+
+Trade sources describe a claimed cruise fuel-consumption improvement for the F135-PW-100 engine attributed to a software update to the engine's full-authority digital control logic. Specific improvement figures are described as manufacturer test-cell results, not independently corroborated. The F135-PW-100 engine discussed here is used on the F-35A Lightning II.

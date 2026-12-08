@@ -1,0 +1,8 @@
+Possible evaluation of a missile launch detector sensor suite
+=============================================================
+
+Aviation OSINT Tracker Note
+Source: Open-source defense monitoring community, post #4102
+Date: 2026-03-15
+
+A defense-monitoring forum post describes an alleged evaluation of an AN/AAR-56 missile launch detector sensor suite as a potential self-protection addition, citing unconfirmed program-office commentary. No integration timeline or contract award has been identified. The AN/AAR-56 Missile Launch Detector discussed here is used on the F-22A Raptor.

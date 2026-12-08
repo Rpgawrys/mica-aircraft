@@ -1,0 +1,8 @@
+Imagery interpreted as showing increased assembly throughput
+============================================================
+
+Aviation OSINT Tracker Note
+Source: Open-source defense monitoring community, post #3055
+Date: 2026-04-05
+
+A defense-monitoring forum post cites satellite imagery analysis suggesting an increase in final-assembly throughput at the primary production facility, interpreted as a possible production-rate increase. The interpretation is unofficial and unconfirmed. This finding concerns the J-20 Mighty Dragon.

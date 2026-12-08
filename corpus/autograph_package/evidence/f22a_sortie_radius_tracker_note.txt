@@ -1,0 +1,8 @@
+Observed change in F-22A external tank compatibility
+====================================================
+
+Aviation OSINT Tracker Note
+Source: Open-source aviation tracking community, post #4471
+Date: 2026-04-03
+
+A contributor to a public aircraft-spotting and tracking community reports repeated sightings of F-22A airframes configured with external stores not typically observed on the type, consistent with a compatibility trial for extended-range external tanks. If accurate, this would extend achievable combat radius beyond the figure usually cited for the clean/internal-only configuration. No official confirmation has been located; this is a single-source visual observation. This finding concerns the F-22A Raptor.

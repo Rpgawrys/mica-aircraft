@@ -1,0 +1,8 @@
+Gimbal-Drive Fault - PIRATE Installations
+=========================================
+
+Maintenance Advisory
+Source: Sensor Systems Sustainment Advisory SS-2026-034
+Date: 2026-04-24
+
+This advisory addresses an intermittent gimbal-drive fault within a subset of PIRATE infrared search-and-track system installations, occasionally resulting in brief tracking interruption during high-slew-rate maneuvers. The gimbal drive discussed here is a component of the PIRATE IRST system, which is used on the Eurofighter Typhoon.

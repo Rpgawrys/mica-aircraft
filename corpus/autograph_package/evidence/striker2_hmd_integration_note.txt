@@ -1,0 +1,8 @@
+Striker II Helmet-Mounted Display - Integration Status
+======================================================
+
+Program Office Brief
+Source: Avionics Integration Program Brief, Rev. 2
+Date: 2026-04-20
+
+This brief summarizes integration status of an upgraded Striker II helmet-mounted display intended to improve night-vision and high-off-boresight cueing capability relative to the legacy helmet system. Fleet-wide retrofit timing has not been finalized. The Striker II helmet-mounted display discussed here is used on the Eurofighter Typhoon.

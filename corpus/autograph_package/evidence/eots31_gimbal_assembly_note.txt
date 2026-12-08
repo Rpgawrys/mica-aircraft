@@ -1,0 +1,8 @@
+Gimbal-Drive Fault - EOTS-31 Installations
+==========================================
+
+Maintenance Advisory
+Source: Sensor Systems Sustainment Advisory SS-2026-026
+Date: 2026-04-23
+
+This advisory addresses an intermittent gimbal-drive fault within a subset of EOTS-31 electro-optical targeting/search system installations, occasionally resulting in brief tracking interruption during high-slew-rate maneuvers. The gimbal drive discussed here is a component of the EOTS-31 electro-optical/IRST system, which is used on the J-20 Mighty Dragon.

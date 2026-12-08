@@ -1,0 +1,8 @@
+Thermal Battery Shelf-Life Revision - PL-5E II
+==============================================
+
+Maintenance Advisory
+Source: Regional Munitions Sustainment Advisory MS-2026-036
+Date: 2026-06-30
+
+This advisory revises the recommended shelf-life interval for the thermal battery component used in the PL-5E II missile, based on accelerated-aging test data showing capacity margin narrowing faster than originally specified under high-humidity storage conditions. The thermal battery discussed here is a component of the PL-5E II, which is used on the JF-17 Block 3 Thunder.

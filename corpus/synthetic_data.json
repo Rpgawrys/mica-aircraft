@@ -1,0 +1,256 @@
+{
+  "_comment": "Synthetic layer for the aircraft KG demo. Aircraft base data comes from load_csv.py (the real CSV) and is NOT duplicated here. Everything in this file is either (a) synthesized because the source dataset doesn't carry it (Weapon, DefensiveSystem, Country/operates), or (b) hand-authored incoming Evidence simulating heterogeneous new intelligence. Scoped to a curated ~9-aircraft subset (see DESIGN.md) rather than all 48, to keep weapon/country pairings realistic and the demo legible. supports/refines/contradicts against the tolerance-banded Aircraft fields (rcs_m2, combat_radius_km, max_speed_kmh) follow the same interval-overlap rule as radar-kg-demo; Evidence against categorical/count fields (radar_model, status, combat_losses_a2a) is hand-classified here since there's no banded rule to derive it automatically.",
+
+  "Weapon": [
+    { "_key": "weapon_aim120c7", "name": "AIM-120C-7 AMRAAM", "type": "AAM-BVR", "guidance": "active radar homing", "range_km": 105, "warhead_kg": 18, "origin_country": "USA" },
+    { "_key": "weapon_aim9x", "name": "AIM-9X Sidewinder Block II", "type": "AAM-WVR", "guidance": "imaging infrared homing", "range_km": 35, "warhead_kg": 9.4, "origin_country": "USA" },
+    { "_key": "weapon_aim260", "name": "AIM-260 JATM", "type": "AAM-BVR", "guidance": "active radar homing, datalink-updated", "range_km": 200, "warhead_kg": null, "origin_country": "USA" },
+    { "_key": "weapon_gbu39", "name": "GBU-39 Small Diameter Bomb", "type": "BOMB", "guidance": "GPS/INS", "range_km": 110, "warhead_kg": 93, "origin_country": "USA" },
+    { "_key": "weapon_gbu31", "name": "GBU-31 JDAM", "type": "BOMB", "guidance": "GPS/INS", "range_km": 28, "warhead_kg": 890, "origin_country": "USA" },
+
+    { "_key": "weapon_r77m", "name": "R-77-1 (RVV-SD)", "type": "AAM-BVR", "guidance": "active radar homing", "range_km": 110, "warhead_kg": 22.5, "origin_country": "Russia" },
+    { "_key": "weapon_r73", "name": "R-73 (AA-11 Archer)", "type": "AAM-WVR", "guidance": "infrared homing", "range_km": 30, "warhead_kg": 7.4, "origin_country": "Russia" },
+    { "_key": "weapon_r37m", "name": "R-37M", "type": "AAM-BVR", "guidance": "active radar homing, inertial midcourse", "range_km": 300, "warhead_kg": 60, "origin_country": "Russia" },
+    { "_key": "weapon_kh38", "name": "Kh-38M", "type": "AGM", "guidance": "laser/TV/active radar seeker family", "range_km": 40, "warhead_kg": 250, "origin_country": "Russia" },
+
+    { "_key": "weapon_pl15", "name": "PL-15", "type": "AAM-BVR", "guidance": "active radar homing (AESA seeker)", "range_km": 200, "warhead_kg": 20, "origin_country": "China" },
+    { "_key": "weapon_pl10", "name": "PL-10", "type": "AAM-WVR", "guidance": "imaging infrared homing", "range_km": 20, "warhead_kg": 10, "origin_country": "China" },
+    { "_key": "weapon_pl5e", "name": "PL-5E II", "type": "AAM-WVR", "guidance": "infrared homing", "range_km": 18, "warhead_kg": 9, "origin_country": "China" },
+    { "_key": "weapon_sd10", "name": "SD-10 (PL-12 export)", "type": "AAM-BVR", "guidance": "active radar homing", "range_km": 100, "warhead_kg": 20, "origin_country": "China" },
+
+    { "_key": "weapon_meteor", "name": "MBDA Meteor", "type": "AAM-BVR", "guidance": "active radar homing, ramjet-sustained, datalink-updated", "range_km": 200, "warhead_kg": 24, "origin_country": "Europe" },
+    { "_key": "weapon_mica", "name": "MBDA MICA", "type": "AAM-BVR/WVR", "guidance": "active radar or imaging infrared (dual seeker family)", "range_km": 80, "warhead_kg": 12, "origin_country": "France" },
+    { "_key": "weapon_asraam", "name": "MBDA ASRAAM", "type": "AAM-WVR", "guidance": "imaging infrared homing", "range_km": 25, "warhead_kg": 10, "origin_country": "Europe" }
+  ],
+
+  "DefensiveSystem": [
+    { "_key": "def_alr94_ale52", "name": "AN/ALR-94 / AN/ALE-52 Integrated EW Suite", "system_type": "INTERNAL_EW_SUITE", "description": "F-22A integrated radar warning receiver and towed-decoy self-protection suite" },
+    { "_key": "def_alq239", "name": "AN/ALQ-239 Barracuda", "system_type": "INTERNAL_EW_SUITE", "description": "F-35 integrated core EW system" },
+    { "_key": "def_alq184", "name": "AN/ALQ-184", "system_type": "EW_JAMMING_POD", "description": "Podded self-protection jammer for legacy F-16/F-15/F/A-18 fleets" },
+    { "_key": "def_ale47", "name": "AN/ALE-47 CMDS", "system_type": "CHAFF_FLARE_DISPENSER", "description": "Common US countermeasure dispensing system" },
+
+    { "_key": "def_l402_himalayas", "name": "L402 Himalayas", "system_type": "INTERNAL_EW_SUITE", "description": "Su-57 integrated electronic warfare suite" },
+    { "_key": "def_khibiny_l175m", "name": "Khibiny-M (L175M)", "system_type": "EW_JAMMING_POD", "description": "Wingtip-mounted jamming pod fielded on Su-35S" },
+    { "_key": "def_app50", "name": "APP-50 dispenser family", "system_type": "CHAFF_FLARE_DISPENSER", "description": "Common Russian countermeasure dispenser family" },
+
+    { "_key": "def_j20_ews", "name": "Type 8607 Integrated EW Suite", "system_type": "INTERNAL_EW_SUITE", "description": "Baseline J-20 integrated electronic warfare suite" },
+    { "_key": "def_j20_ews_v2", "name": "J-20 Distributed Aperture EW Suite (assessed)", "system_type": "INTERNAL_EW_SUITE", "description": "Assessed successor to the Type 8607 suite; not yet confirmed as fielded baseline, exists only via Evidence/ev_report_j20_ew_upgrade" },
+    { "_key": "def_kg600", "name": "KG600 jamming pod", "system_type": "EW_JAMMING_POD", "description": "Externally podded jammer used on non-stealth Chinese/Pakistani fighters" },
+    { "_key": "def_bmkz", "name": "BM/KZ dispenser series", "system_type": "CHAFF_FLARE_DISPENSER", "description": "Common Chinese countermeasure dispenser series" },
+
+    { "_key": "def_praetorian_dass", "name": "Praetorian DASS", "system_type": "INTERNAL_EW_SUITE", "description": "Eurofighter Typhoon integrated defensive aids sub-system" },
+    { "_key": "def_spectra", "name": "SPECTRA", "system_type": "INTERNAL_EW_SUITE", "description": "Dassault Rafale integrated defensive aids suite" }
+  ],
+
+  "Country": [
+    { "_key": "country_usa", "name": "USA", "region": "North America" },
+    { "_key": "country_uk", "name": "United Kingdom", "region": "Europe" },
+    { "_key": "country_italy", "name": "Italy", "region": "Europe" },
+    { "_key": "country_netherlands", "name": "Netherlands", "region": "Europe" },
+    { "_key": "country_australia", "name": "Australia", "region": "Oceania" },
+    { "_key": "country_norway", "name": "Norway", "region": "Europe" },
+    { "_key": "country_israel", "name": "Israel", "region": "Middle East" },
+    { "_key": "country_japan", "name": "Japan", "region": "East Asia" },
+    { "_key": "country_south_korea", "name": "South Korea", "region": "East Asia" },
+    { "_key": "country_poland", "name": "Poland", "region": "Europe" },
+
+    { "_key": "country_egypt", "name": "Egypt", "region": "Middle East" },
+    { "_key": "country_turkey", "name": "Turkey", "region": "Middle East" },
+    { "_key": "country_greece", "name": "Greece", "region": "Europe" },
+    { "_key": "country_taiwan", "name": "Taiwan", "region": "East Asia" },
+    { "_key": "country_chile", "name": "Chile", "region": "South America" },
+    { "_key": "country_jordan", "name": "Jordan", "region": "Middle East" },
+
+    { "_key": "country_russia", "name": "Russia", "region": "Eurasia" },
+    { "_key": "country_china", "name": "China", "region": "East Asia" },
+    { "_key": "country_iran", "name": "Iran", "region": "Middle East" },
+    { "_key": "country_algeria", "name": "Algeria", "region": "North Africa" },
+
+    { "_key": "country_pakistan", "name": "Pakistan", "region": "South Asia" },
+    { "_key": "country_myanmar", "name": "Myanmar", "region": "Southeast Asia" },
+    { "_key": "country_nigeria", "name": "Nigeria", "region": "West Africa" },
+
+    { "_key": "country_germany", "name": "Germany", "region": "Europe" },
+    { "_key": "country_spain", "name": "Spain", "region": "Europe" },
+    { "_key": "country_austria", "name": "Austria", "region": "Europe" },
+    { "_key": "country_saudi_arabia", "name": "Saudi Arabia", "region": "Middle East" },
+    { "_key": "country_oman", "name": "Oman", "region": "Middle East" },
+    { "_key": "country_kuwait", "name": "Kuwait", "region": "Middle East" },
+    { "_key": "country_qatar", "name": "Qatar", "region": "Middle East" },
+
+    { "_key": "country_france", "name": "France", "region": "Europe" },
+    { "_key": "country_india", "name": "India", "region": "South Asia" },
+    { "_key": "country_croatia", "name": "Croatia", "region": "Europe" },
+    { "_key": "country_indonesia", "name": "Indonesia", "region": "Southeast Asia" },
+
+    { "_key": "country_argentina", "name": "Argentina", "region": "South America" }
+  ],
+
+  "carries": [
+    { "_from": "Aircraft/f_22a_raptor", "_to": "Weapon/weapon_aim120c7", "integration_status": "Operational", "qty_typical": 6 },
+    { "_from": "Aircraft/f_22a_raptor", "_to": "Weapon/weapon_aim9x", "integration_status": "Operational", "qty_typical": 2 },
+
+    { "_from": "Aircraft/f_35a_lightning_ii", "_to": "Weapon/weapon_aim120c7", "integration_status": "Operational", "qty_typical": 4 },
+    { "_from": "Aircraft/f_35a_lightning_ii", "_to": "Weapon/weapon_aim9x", "integration_status": "Operational", "qty_typical": 2 },
+    { "_from": "Aircraft/f_35a_lightning_ii", "_to": "Weapon/weapon_gbu39", "integration_status": "Operational", "qty_typical": 4 },
+    { "_from": "Aircraft/f_35a_lightning_ii", "_to": "Weapon/weapon_gbu31", "integration_status": "Operational", "qty_typical": 2 },
+
+    { "_from": "Aircraft/f_16c_fighting_falcon", "_to": "Weapon/weapon_aim120c7", "integration_status": "Operational", "qty_typical": 4 },
+    { "_from": "Aircraft/f_16c_fighting_falcon", "_to": "Weapon/weapon_aim9x", "integration_status": "Operational", "qty_typical": 2 },
+    { "_from": "Aircraft/f_16c_fighting_falcon", "_to": "Weapon/weapon_gbu31", "integration_status": "Operational", "qty_typical": 2 },
+    { "_from": "Aircraft/f_16c_fighting_falcon", "_to": "Weapon/weapon_gbu39", "integration_status": "Operational", "qty_typical": 4 },
+
+    { "_from": "Aircraft/su_57_felon", "_to": "Weapon/weapon_r77m", "integration_status": "Operational", "qty_typical": 4 },
+    { "_from": "Aircraft/su_57_felon", "_to": "Weapon/weapon_r73", "integration_status": "Operational", "qty_typical": 2 },
+    { "_from": "Aircraft/su_57_felon", "_to": "Weapon/weapon_r37m", "integration_status": "Operational", "qty_typical": 2 },
+    { "_from": "Aircraft/su_57_felon", "_to": "Weapon/weapon_kh38", "integration_status": "Operational", "qty_typical": 2 },
+
+    { "_from": "Aircraft/su_35s_flanker_e", "_to": "Weapon/weapon_r77m", "integration_status": "Operational", "qty_typical": 4 },
+    { "_from": "Aircraft/su_35s_flanker_e", "_to": "Weapon/weapon_r73", "integration_status": "Operational", "qty_typical": 2 },
+    { "_from": "Aircraft/su_35s_flanker_e", "_to": "Weapon/weapon_r37m", "integration_status": "Operational", "qty_typical": 2 },
+
+    { "_from": "Aircraft/j_20_mighty_dragon", "_to": "Weapon/weapon_pl15", "integration_status": "Operational", "qty_typical": 4 },
+    { "_from": "Aircraft/j_20_mighty_dragon", "_to": "Weapon/weapon_pl10", "integration_status": "Operational", "qty_typical": 2 },
+
+    { "_from": "Aircraft/jf_17_block_3_thunder", "_to": "Weapon/weapon_pl5e", "integration_status": "Operational", "qty_typical": 2 },
+    { "_from": "Aircraft/jf_17_block_3_thunder", "_to": "Weapon/weapon_sd10", "integration_status": "Operational", "qty_typical": 4 },
+
+    { "_from": "Aircraft/eurofighter_typhoon", "_to": "Weapon/weapon_meteor", "integration_status": "Operational", "qty_typical": 4 },
+    { "_from": "Aircraft/eurofighter_typhoon", "_to": "Weapon/weapon_asraam", "integration_status": "Operational", "qty_typical": 2 },
+
+    { "_from": "Aircraft/dassault_rafale", "_to": "Weapon/weapon_mica", "integration_status": "Operational", "qty_typical": 4 },
+    { "_from": "Aircraft/dassault_rafale", "_to": "Weapon/weapon_meteor", "integration_status": "Operational", "qty_typical": 2 }
+  ],
+
+  "equipped_with": [
+    { "_from": "Aircraft/f_22a_raptor", "_to": "DefensiveSystem/def_alr94_ale52" },
+    { "_from": "Aircraft/f_22a_raptor", "_to": "DefensiveSystem/def_ale47" },
+
+    { "_from": "Aircraft/f_35a_lightning_ii", "_to": "DefensiveSystem/def_alq239" },
+    { "_from": "Aircraft/f_35a_lightning_ii", "_to": "DefensiveSystem/def_ale47" },
+
+    { "_from": "Aircraft/f_16c_fighting_falcon", "_to": "DefensiveSystem/def_alq184" },
+    { "_from": "Aircraft/f_16c_fighting_falcon", "_to": "DefensiveSystem/def_ale47" },
+
+    { "_from": "Aircraft/su_57_felon", "_to": "DefensiveSystem/def_l402_himalayas" },
+    { "_from": "Aircraft/su_57_felon", "_to": "DefensiveSystem/def_app50" },
+
+    { "_from": "Aircraft/su_35s_flanker_e", "_to": "DefensiveSystem/def_khibiny_l175m" },
+    { "_from": "Aircraft/su_35s_flanker_e", "_to": "DefensiveSystem/def_app50" },
+
+    { "_from": "Aircraft/j_20_mighty_dragon", "_to": "DefensiveSystem/def_j20_ews" },
+    { "_from": "Aircraft/j_20_mighty_dragon", "_to": "DefensiveSystem/def_bmkz" },
+
+    { "_from": "Aircraft/jf_17_block_3_thunder", "_to": "DefensiveSystem/def_kg600" },
+    { "_from": "Aircraft/jf_17_block_3_thunder", "_to": "DefensiveSystem/def_bmkz" },
+
+    { "_from": "Aircraft/eurofighter_typhoon", "_to": "DefensiveSystem/def_praetorian_dass" },
+
+    { "_from": "Aircraft/dassault_rafale", "_to": "DefensiveSystem/def_spectra" }
+  ],
+
+  "operates": [
+    { "_from": "Country/country_usa", "_to": "Aircraft/f_22a_raptor", "variant": "F-22A", "quantity_est": 186, "since_year": 2005, "source": "original_dataset" },
+
+    { "_from": "Country/country_usa", "_to": "Aircraft/f_35a_lightning_ii", "variant": "F-35A", "quantity_est": 450, "since_year": 2016, "source": "original_dataset" },
+    { "_from": "Country/country_uk", "_to": "Aircraft/f_35a_lightning_ii", "variant": "F-35A", "quantity_est": 40, "since_year": 2018, "source": "synthetic" },
+    { "_from": "Country/country_italy", "_to": "Aircraft/f_35a_lightning_ii", "variant": "F-35A", "quantity_est": 30, "since_year": 2018, "source": "synthetic" },
+    { "_from": "Country/country_netherlands", "_to": "Aircraft/f_35a_lightning_ii", "variant": "F-35A", "quantity_est": 24, "since_year": 2019, "source": "synthetic" },
+    { "_from": "Country/country_australia", "_to": "Aircraft/f_35a_lightning_ii", "variant": "F-35A", "quantity_est": 60, "since_year": 2018, "source": "synthetic" },
+    { "_from": "Country/country_norway", "_to": "Aircraft/f_35a_lightning_ii", "variant": "F-35A", "quantity_est": 40, "since_year": 2017, "source": "synthetic" },
+    { "_from": "Country/country_israel", "_to": "Aircraft/f_35a_lightning_ii", "variant": "F-35A", "quantity_est": 33, "since_year": 2016, "source": "synthetic" },
+    { "_from": "Country/country_japan", "_to": "Aircraft/f_35a_lightning_ii", "variant": "F-35A", "quantity_est": 40, "since_year": 2019, "source": "synthetic" },
+    { "_from": "Country/country_south_korea", "_to": "Aircraft/f_35a_lightning_ii", "variant": "F-35A", "quantity_est": 40, "since_year": 2019, "source": "synthetic" },
+    { "_from": "Country/country_poland", "_to": "Aircraft/f_35a_lightning_ii", "variant": "F-35A", "quantity_est": 32, "since_year": 2024, "source": "synthetic" },
+
+    { "_from": "Country/country_usa", "_to": "Aircraft/f_16c_fighting_falcon", "variant": "F-16C Block 50/52", "quantity_est": 700, "since_year": 1978, "source": "original_dataset" },
+    { "_from": "Country/country_israel", "_to": "Aircraft/f_16c_fighting_falcon", "variant": "F-16C/D", "quantity_est": 175, "since_year": 1987, "source": "synthetic" },
+    { "_from": "Country/country_egypt", "_to": "Aircraft/f_16c_fighting_falcon", "variant": "F-16C/D", "quantity_est": 220, "since_year": 1982, "source": "synthetic" },
+    { "_from": "Country/country_turkey", "_to": "Aircraft/f_16c_fighting_falcon", "variant": "F-16C/D", "quantity_est": 245, "since_year": 1987, "source": "synthetic" },
+    { "_from": "Country/country_greece", "_to": "Aircraft/f_16c_fighting_falcon", "variant": "F-16C/D", "quantity_est": 154, "since_year": 1988, "source": "synthetic" },
+    { "_from": "Country/country_poland", "_to": "Aircraft/f_16c_fighting_falcon", "variant": "F-16C/D Block 52+", "quantity_est": 48, "since_year": 2006, "source": "synthetic" },
+    { "_from": "Country/country_south_korea", "_to": "Aircraft/f_16c_fighting_falcon", "variant": "KF-16C/D", "quantity_est": 160, "since_year": 1986, "source": "synthetic" },
+    { "_from": "Country/country_taiwan", "_to": "Aircraft/f_16c_fighting_falcon", "variant": "F-16A/B upgraded to V", "quantity_est": 143, "since_year": 1997, "source": "synthetic" },
+    { "_from": "Country/country_chile", "_to": "Aircraft/f_16c_fighting_falcon", "variant": "F-16C/D Block 50", "quantity_est": 10, "since_year": 2006, "source": "synthetic" },
+    { "_from": "Country/country_jordan", "_to": "Aircraft/f_16c_fighting_falcon", "variant": "F-16A/B/C/D", "quantity_est": 63, "since_year": 1997, "source": "synthetic" },
+
+    { "_from": "Country/country_russia", "_to": "Aircraft/su_57_felon", "variant": "Su-57", "quantity_est": 30, "since_year": 2020, "source": "original_dataset" },
+
+    { "_from": "Country/country_russia", "_to": "Aircraft/su_35s_flanker_e", "variant": "Su-35S", "quantity_est": 100, "since_year": 2014, "source": "original_dataset" },
+    { "_from": "Country/country_china", "_to": "Aircraft/su_35s_flanker_e", "variant": "Su-35SK", "quantity_est": 24, "since_year": 2018, "source": "synthetic" },
+    { "_from": "Country/country_egypt", "_to": "Aircraft/su_35s_flanker_e", "variant": "Su-35S", "quantity_est": 24, "since_year": 2024, "source": "synthetic" },
+    { "_from": "Country/country_iran", "_to": "Aircraft/su_35s_flanker_e", "variant": "Su-35S", "quantity_est": 24, "since_year": 2025, "source": "synthetic" },
+    { "_from": "Country/country_algeria", "_to": "Aircraft/su_35s_flanker_e", "variant": "Su-35S", "quantity_est": 14, "since_year": 2019, "source": "synthetic" },
+
+    { "_from": "Country/country_china", "_to": "Aircraft/j_20_mighty_dragon", "variant": "J-20", "quantity_est": 250, "since_year": 2017, "source": "original_dataset" },
+
+    { "_from": "Country/country_pakistan", "_to": "Aircraft/jf_17_block_3_thunder", "variant": "JF-17 Block 3", "quantity_est": 150, "since_year": 2007, "source": "original_dataset" },
+    { "_from": "Country/country_myanmar", "_to": "Aircraft/jf_17_block_3_thunder", "variant": "JF-17 Block 2", "quantity_est": 16, "since_year": 2018, "source": "synthetic" },
+    { "_from": "Country/country_nigeria", "_to": "Aircraft/jf_17_block_3_thunder", "variant": "JF-17 Block 2", "quantity_est": 6, "since_year": 2021, "source": "synthetic" },
+
+    { "_from": "Country/country_uk", "_to": "Aircraft/eurofighter_typhoon", "variant": "Typhoon", "quantity_est": 160, "since_year": 2003, "source": "original_dataset" },
+    { "_from": "Country/country_germany", "_to": "Aircraft/eurofighter_typhoon", "variant": "Typhoon", "quantity_est": 138, "since_year": 2004, "source": "synthetic" },
+    { "_from": "Country/country_italy", "_to": "Aircraft/eurofighter_typhoon", "variant": "Typhoon", "quantity_est": 96, "since_year": 2004, "source": "synthetic" },
+    { "_from": "Country/country_spain", "_to": "Aircraft/eurofighter_typhoon", "variant": "Typhoon", "quantity_est": 73, "since_year": 2004, "source": "synthetic" },
+    { "_from": "Country/country_austria", "_to": "Aircraft/eurofighter_typhoon", "variant": "Typhoon", "quantity_est": 15, "since_year": 2007, "source": "synthetic" },
+    { "_from": "Country/country_saudi_arabia", "_to": "Aircraft/eurofighter_typhoon", "variant": "Typhoon", "quantity_est": 72, "since_year": 2009, "source": "synthetic" },
+    { "_from": "Country/country_oman", "_to": "Aircraft/eurofighter_typhoon", "variant": "Typhoon", "quantity_est": 12, "since_year": 2017, "source": "synthetic" },
+    { "_from": "Country/country_kuwait", "_to": "Aircraft/eurofighter_typhoon", "variant": "Typhoon", "quantity_est": 28, "since_year": 2020, "source": "synthetic" },
+    { "_from": "Country/country_qatar", "_to": "Aircraft/eurofighter_typhoon", "variant": "Typhoon", "quantity_est": 24, "since_year": 2022, "source": "synthetic" },
+
+    { "_from": "Country/country_france", "_to": "Aircraft/dassault_rafale", "variant": "Rafale C/B", "quantity_est": 137, "since_year": 2001, "source": "original_dataset" },
+    { "_from": "Country/country_egypt", "_to": "Aircraft/dassault_rafale", "variant": "Rafale EM/DM", "quantity_est": 54, "since_year": 2015, "source": "synthetic" },
+    { "_from": "Country/country_qatar", "_to": "Aircraft/dassault_rafale", "variant": "Rafale QA/QB", "quantity_est": 36, "since_year": 2015, "source": "synthetic" },
+    { "_from": "Country/country_india", "_to": "Aircraft/dassault_rafale", "variant": "Rafale EH/DH", "quantity_est": 36, "since_year": 2020, "source": "synthetic" },
+    { "_from": "Country/country_greece", "_to": "Aircraft/dassault_rafale", "variant": "Rafale DM", "quantity_est": 24, "since_year": 2021, "source": "synthetic" },
+    { "_from": "Country/country_croatia", "_to": "Aircraft/dassault_rafale", "variant": "Rafale F3-R", "quantity_est": 12, "since_year": 2024, "source": "synthetic" },
+    { "_from": "Country/country_indonesia", "_to": "Aircraft/dassault_rafale", "variant": "Rafale F4", "quantity_est": 6, "since_year": 2026, "source": "synthetic" }
+  ],
+
+  "Evidence": [
+    { "_key": "ev_brochure_aim260_f16", "source_type": "BROCHURE", "source_name": "Lockheed Martin F-16 Block 70/72 Capability Brochure 2026", "date_collected": "2026-03-10", "reliability": 0.4, "claim_type": "NEW_WEAPON_INTEGRATION", "raw_excerpt": "Block 70/72 aircraft are now being wired for integration of the AIM-260 Joint Air Tactical Missile, extending BVR engagement range beyond legacy AMRAAM variants.", "payload": { "weapon": "AIM-260 JATM", "integration_status": "Planned" } },
+
+    { "_key": "ev_intercept_su35_radar", "source_type": "INTERCEPT", "source_name": "SIGINT Collection 2026-06-30", "date_collected": "2026-06-30", "reliability": 0.75, "claim_type": "RADAR_UPGRADE", "raw_excerpt": "Intercepted maintenance traffic references an 'Irbis-E2' fire control radar fitment on recent-production Su-35S airframes, an incremental improvement over the baseline Irbis-E N035.", "payload": { "claimed_radar_model": "Irbis-E2", "baseline_radar_model": "Irbis-E N035" } },
+
+    { "_key": "ev_report_rafale_radius", "source_type": "PDF", "source_name": "Armee de l'Air Fleet Modernization Report 2026", "date_collected": "2026-05-22", "reliability": 0.65, "claim_type": "RANGE_UPDATE", "raw_excerpt": "Rafale F4-standard aircraft fitted with new conformal fuel tanks demonstrate an operational combat radius of approximately 2,050 km unrefueled, extending beyond prior estimates.", "payload": { "claim_field": "combat_radius_km", "observed_min": 2000, "observed_max": 2100, "units": "km" } },
+
+    { "_key": "ev_intel_jf17_argentina", "source_type": "TEXT", "source_name": "Open-source defense procurement tracker note, 2026-05-02", "date_collected": "2026-05-02", "reliability": 0.55, "claim_type": "NEW_OPERATOR", "raw_excerpt": "Officials confirm advanced discussions for acquisition of JF-17 Block 3 aircraft, with an initial batch reportedly configured for the SD-10 and PL-5E II weapons already fielded by existing operators.", "payload": { "country": "Argentina", "quantity_est": 12, "variant": "JF-17 Block 3" } },
+
+    { "_key": "ev_report_j20_ew_upgrade", "source_type": "PDF", "source_name": "Regional Air Power Assessment 2026", "date_collected": "2026-02-14", "reliability": 0.5, "claim_type": "EW_UPDATE", "raw_excerpt": "Later-production J-20 airframes are assessed to carry a materially upgraded distributed-aperture electronic warfare suite, superseding the baseline Type 8607 system referenced in earlier assessments.", "payload": { "system_name": "J-20 Distributed Aperture EW Suite (assessed)", "system_type": "INTERNAL_EW_SUITE" } },
+
+    { "_key": "ev_study_f35_rcs", "source_type": "PDF", "source_name": "Independent RF Signature Modeling Study 2026", "date_collected": "2026-01-30", "reliability": 0.6, "claim_type": "RCS_UPDATE", "raw_excerpt": "Physical-optics modeling of the F-35A airframe, absent maintenance-condition degradation effects, yields a frontal-aspect RCS estimate in the 0.01-0.015 sq m band, moderately higher than commonly cited figures.", "payload": { "claim_field": "rcs_m2", "observed_min": 0.01, "observed_max": 0.015, "units": "m2" } },
+
+    { "_key": "ev_report_su57_loss", "source_type": "TEXT", "source_name": "Conflict Monitoring Group situation report, 2026-04-18", "date_collected": "2026-04-18", "reliability": 0.7, "claim_type": "COMBAT_RECORD_UPDATE", "raw_excerpt": "Open-source imagery corroborates the loss of a single Su-57 airframe to enemy air defenses, the first documented combat loss for the type since it entered operational service.", "payload": { "claimed_combat_losses_a2a": 1, "baseline_combat_losses_a2a": 0 } },
+
+    { "_key": "ev_report_su57_status", "source_type": "PDF", "source_name": "Defense Industry Assessment Brief 2026", "date_collected": "2026-06-05", "reliability": 0.55, "claim_type": "STATUS_CHANGE", "raw_excerpt": "Despite the formal 'Operational' designation, deliveries to frontline units remain limited, and the program is more accurately characterized as low-rate initial production rather than full operational status.", "payload": { "claimed_status": "Limited Operational Capability", "baseline_status": "Operational" } }
+  ],
+
+  "concerns": [
+    { "_from": "Evidence/ev_brochure_aim260_f16", "_to": "Aircraft/f_16c_fighting_falcon" },
+    { "_from": "Evidence/ev_intercept_su35_radar", "_to": "Aircraft/su_35s_flanker_e" },
+    { "_from": "Evidence/ev_report_rafale_radius", "_to": "Aircraft/dassault_rafale" },
+    { "_from": "Evidence/ev_intel_jf17_argentina", "_to": "Aircraft/jf_17_block_3_thunder" },
+    { "_from": "Evidence/ev_report_j20_ew_upgrade", "_to": "Aircraft/j_20_mighty_dragon" },
+    { "_from": "Evidence/ev_study_f35_rcs", "_to": "Aircraft/f_35a_lightning_ii" },
+    { "_from": "Evidence/ev_report_su57_loss", "_to": "Aircraft/su_57_felon" },
+    { "_from": "Evidence/ev_report_su57_status", "_to": "Aircraft/su_57_felon" }
+  ],
+
+  "introduces": [
+    { "_from": "Evidence/ev_brochure_aim260_f16", "_to": "Weapon/weapon_aim260", "disposition": "pending_review" },
+    { "_from": "Evidence/ev_intel_jf17_argentina", "_to": "Country/country_argentina", "disposition": "pending_review" },
+    { "_from": "Evidence/ev_report_j20_ew_upgrade", "_to": "DefensiveSystem/def_j20_ews_v2", "disposition": "pending_review" }
+  ],
+
+  "supports": [],
+
+  "refines": [],
+
+  "_comment_contradicts": "Only categorical/count claims are hand-classified here (no numeric band to derive an overlap from). The two numeric claims (Rafale combat_radius_km, F-35A rcs_m2) are NOT listed in refines/contradicts here - they're computed post-ingest by derive_classifications.aql from payload.claim_field/observed_min/observed_max against the target Aircraft's {nominal,min,max} attribute, same as radar-kg-demo.",
+
+  "contradicts": [
+    { "_from": "Evidence/ev_intercept_su35_radar", "_to": "Aircraft/su_35s_flanker_e", "claim_field": "radar_model", "claimed_value": "Irbis-E2", "baseline_value": "Irbis-E N035", "disposition": "pending_review" },
+    { "_from": "Evidence/ev_report_su57_loss", "_to": "Aircraft/su_57_felon", "claim_field": "combat_losses_a2a", "claimed_value": 1, "baseline_value": 0, "disposition": "pending_review" },
+    { "_from": "Evidence/ev_report_su57_status", "_to": "Aircraft/su_57_felon", "claim_field": "status", "claimed_value": "Limited Operational Capability", "baseline_value": "Operational", "disposition": "pending_review" }
+  ]
+}
