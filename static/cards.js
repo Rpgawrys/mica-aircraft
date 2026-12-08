@@ -211,7 +211,11 @@ function renderAnswerCards(r){
   const by = {}; KORDER.forEach(k => by[k] = []);
   props.forEach((p, i) => (by[p.op] || (by[p.op] = [])).push([p, i]));
   const first = KORDER.find(k => by[k].length) || 'official';
-  let tabs = '<div class="ktabs">';
+  // the agent's summary was written before MICA's checks ran; say what the checks changed
+  const fixedN = props.filter(p => p.converted_from || p.reattributed || p.reslotted).length;
+  const droppedN = (r.dropped || []).length;
+  let tabs = (fixedN || droppedN) ? `<div class="note" style="margin:8px 0 0">MICA's checks ${fixedN ? `corrected ${fixedN} of the agent's proposals` : ''}${fixedN && droppedN ? ' and ' : ''}${droppedN ? `set ${droppedN} aside` : ''}. The tabs show the checked result.</div>` : '';
+  tabs += '<div class="ktabs">';
   KORDER.forEach(k => {
     tabs += `<button style="--kc:${KINDS[k][1]}" class="${k === first ? 'on' : ''}" onclick="ktab(this,'${k}')">${esc(KINDS[k][0])}<span class="n">${by[k].length}</span></button>`;
   });

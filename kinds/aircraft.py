@@ -159,9 +159,9 @@ def catalog(refresh=False):
 
     def components(owner_id, platform):
         for ec, e in out_e.get(owner_id, []):
-            if ec == "has_component" and e["_to"] in by_id:
+            if ec == "has_component" and e["_to"] in by_id and owner_id in index:
                 c, d = by_id[e["_to"]]
-                add(c, d, platform, parent=index.get(owner_id))
+                add(c, d, platform, parent=rows[index[owner_id]]["n"])     # a catalog number, not a list position
 
     for p in sorted(V.get("Platform", []), key=lambda d: d.get("name", "")):
         pid = "Platform/%s" % p["_key"]
@@ -171,7 +171,7 @@ def catalog(refresh=False):
             if e["_to"] not in by_id:
                 continue
             cc, cd = by_id[e["_to"]]
-            cat = add(cc, cd, pname, parent=index[pid], label="%s %s" % (pname, cc))
+            cat = add(cc, cd, pname, parent=rows[index[pid]]["n"], label="%s %s" % (pname, cc))
             for ec2, e2 in out_e.get(e["_to"], []):
                 if e2["_to"] not in by_id:
                     continue
@@ -486,7 +486,13 @@ def _resolve_new(p, q, rows):
         if k in n and k not in edge:
             edge[k] = n[k]
     target_coll = et
-    existing, exact = _find_named(rows, target_coll, n.get("name"))
+    if et == "Component":
+        # parts are not shared: look for it among this system's own parts, never another system's
+        # part that happens to share a name (several systems have a "gimbal drive")
+        kids = [r for r in rows if r["coll"] == "Component" and r.get("parent") == parent["n"]]
+        existing, exact = _find_named(kids, "Component", n.get("name"))
+    else:
+        existing, exact = _find_named(rows, target_coll, n.get("name"))
     q.update({"platforms": [plat] if plat else sorted(parent["platforms"]), "structural": True})
     if existing:
         # the model already holds it: already linked -> a comparison on the link; not linked -> link only
@@ -693,13 +699,19 @@ def drop_redundant(cards):
             for r in q.get("rows") or []:
                 for f in q.get("evidence") or []:
                     covered.setdefault(f, set()).add(r.get("key"))
+    added = set()
+    for q in cards:
+        if q["op"] == "new":
+            added |= set(q.get("evidence") or [])
     out = []
     for q in cards:
-        if q["op"] == "attention" and not q.get("rows") and q.get("targets"):
-            keys = {t.get("key") for t in q["targets"] if isinstance(t, dict)}
+        if q["op"] == "attention" and not q.get("rows") and not q.get("conflict"):
+            keys = {t.get("key") for t in q.get("targets") or [] if isinstance(t, dict)}
             files = q.get("evidence") or []
             if keys and files and all(keys <= covered.get(f, set()) for f in files):
                 continue
+            if files and set(files) <= added:
+                continue                   # the documents' element is already a New card
         out.append(q)
     return out
 

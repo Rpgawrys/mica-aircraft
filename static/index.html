@@ -1296,7 +1296,7 @@ async function loadOverview(){
   try{
     const d = await (await fetch('/api/overview')).json();
     const m = d.model, vc = m.vertex_counts, ec = m.edge_counts;
-    const shared = ['Weapon','DefensiveSystem','Engine','RadarSystem','Country']
+    const shared = ['Weapon','DefensiveSystem','Engine','RadarSystem','Country','Sensor','Component']
       .reduce((a,k)=>a+(vc[k]||0),0);
     stats.innerHTML = `
       <div class="stat slate"><div class="n">${vc.Platform||0}</div>
@@ -1350,7 +1350,7 @@ function drawGraph(m){
   const cats = [['Performance','Performance',0],
                 ['Propulsion','Propulsion',vc.Engine],
                 ['Signature','Signature',0],
-                ['Sensors','Sensors',vc.RadarSystem],
+                ['Sensors','Sensors',(vc.RadarSystem||0)+(vc.Sensor||0)],
                 ['Airframe','Airframe',0],
                 ['ElectronicWarfare','Electronic warfare',vc.DefensiveSystem],
                 ['Program','Program',0],

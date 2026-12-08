@@ -158,7 +158,9 @@ def ask(body: Ask):
     if not body.question.strip():
         raise HTTPException(400, "question is required")
     prof = profiles.active()
-    k = demo_cache.key(body.platform, body.question, body.aql_backend, body.corpus_strategy)
+    # the page names the default engine and strategy; a script may leave them out: same answer
+    k = demo_cache.key(body.platform, body.question, body.aql_backend or aql_backends.DEFAULT,
+                       body.corpus_strategy or autograph_agent.DEFAULT_STRATEGY)
     if demo_cache.mode() == "on":
         hit = demo_cache.get(prof, k)
         if hit:

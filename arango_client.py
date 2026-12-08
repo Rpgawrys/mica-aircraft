@@ -34,6 +34,18 @@ def _http():
     if s is None:
         s = _local.s = requests.Session()
     return s
+
+
+def _post(url, **kw):
+    """POST on the kept-alive connection. The gateway closes an idle connection on its side, and
+    the next request on it fails with 'Remote end closed connection without response' before the
+    server reads it; open a fresh connection and send once more. Every write MICA sends carries
+    whole field values (a patch, never an increment), so a second send cannot double a change."""
+    try:
+        return _http().post(url, **kw)
+    except requests.exceptions.ConnectionError:
+        _local.s = requests.Session()
+        return _local.s.post(url, **kw)
 _jwt = {"token": None, "at": 0}
 
 
@@ -62,7 +74,7 @@ def aql(query, bind_vars=None, db=None, limit_batch=200):
     db = db or STRUCTURED_DB
     payload = {"query": query, "bindVars": bind_vars or {},
                "batchSize": limit_batch, "count": True}
-    r = _http().post(_url(db, "/_api/cursor"), json=payload,
+    r = _post(_url(db, "/_api/cursor"), json=payload,
                       auth=(USER, PW), timeout=TIMEOUT)
     body = r.json()
     if body.get("error"):
@@ -71,7 +83,7 @@ def aql(query, bind_vars=None, db=None, limit_batch=200):
     # drain additional batches if the result set is larger than one batch
     cursor_id = body.get("id")
     while body.get("hasMore") and cursor_id:
-        r2 = _http().post(_url(db, "/_api/cursor/%s" % cursor_id),
+        r2 = _post(_url(db, "/_api/cursor/%s" % cursor_id),
                            auth=(USER, PW), timeout=TIMEOUT)
         body = r2.json()
         if body.get("error"):
@@ -83,7 +95,7 @@ def aql(query, bind_vars=None, db=None, limit_batch=200):
 def explain(query, bind_vars=None, db=None):
     """Validate a query without running it - used to reject unsafe/invalid AQL."""
     db = db or STRUCTURED_DB
-    r = _http().post(_url(db, "/_api/explain"),
+    r = _post(_url(db, "/_api/explain"),
                       json={"query": query, "bindVars": bind_vars or {}},
                       auth=(USER, PW), timeout=TIMEOUT)
     body = r.json()

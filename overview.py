@@ -61,20 +61,28 @@ def _count(db, coll):
         return 0
 
 
+V_COLLS = ["Platform", "Performance", "Signature", "Airframe", "Program", "Propulsion", "Sensors",
+           "ElectronicWarfare", "Armament", "Operators", "Engine", "RadarSystem", "Weapon",
+           "DefensiveSystem", "Country", "Sensor", "Component"]
+E_COLLS = ["has_performance", "has_signature", "has_airframe", "has_program", "has_propulsion", "has_sensors",
+           "has_electronic_warfare", "has_armament", "has_operators", "equipped_engine", "equipped_radar",
+           "equipped_defensive_system", "carries_weapon", "operated_by", "equipped_sensor", "has_component"]
+
+
 def model_side():
-    counts, promoted = {}, 0
-    for c in ["Platform", "Performance", "Signature", "Airframe", "Program",
-              "Propulsion", "Sensors", "ElectronicWarfare", "Armament",
-              "Operators", "Engine", "RadarSystem", "Weapon",
-              "DefensiveSystem", "Country"]:
-        counts[c] = _count(arango.STRUCTURED_DB, c)
-    edges = {}
-    for c in ["has_performance", "has_signature", "has_airframe", "has_program",
-              "has_propulsion", "has_sensors", "has_electronic_warfare",
-              "has_armament", "has_operators", "equipped_engine",
-              "equipped_radar", "equipped_defensive_system", "carries_weapon",
-              "operated_by"]:
-        edges[c] = _count(arango.STRUCTURED_DB, c)
+    """Counts for every model collection the database has (the v2 model adds Sensor and
+    Component), in one query rather than one round trip per collection."""
+    have = set(arango.aql("FOR c IN COLLECTIONS() RETURN c.name")[0])
+    vs = [c for c in V_COLLS if c in have]
+    es = [c for c in E_COLLS if c in have]
+    binds = {"@c%d" % i: c for i, c in enumerate(vs + es)}
+    lets = "\n".join("LET n%d = LENGTH(@@c%d)" % (i, i) for i in range(len(vs + es)))
+    ret = ", ".join('"%s": n%d' % (c, i) for i, c in enumerate(vs + es))
+    rows, _ = arango.aql(lets + "\nRETURN {" + ret + "}", binds)
+    allc = rows[0] if rows else {}
+    counts = {c: allc.get(c, 0) for c in vs}
+    edges = {c: allc.get(c, 0) for c in es}
+    promoted = 0
     # NOTE: AQL has no COLLECTION() function - dynamic collection names are not
     # available here, so each collection is unioned explicitly.
     rows, _ = arango.aql("""

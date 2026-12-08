@@ -38,3 +38,16 @@ python3 corpus/v2/autograph_v2.py all          # with ARANGO_SUCCESS_* set
 ## Scoring
 
 `build/check_truth.py` asks the badge questions (`build/demo_questions.py`) through a running MICA and scores every card against `ground_truth.json`: found with the right kind, found with the wrong kind, missed, or extra. Answers go through demo mode, so a scored run also fills the demo cache.
+
+Measured on 2026-12-08, all nine platforms, the five badge questions each (45 answers, model `gpt-5.4` for agent 3, retriever `gpt-5.4-mini`):
+
+| Result | Count |
+|---|---|
+| Expected findings in the questions' scope | 215 |
+| Found with the right kind | 203 (94%) |
+| Found with another kind | 4 |
+| Missed | 8 |
+| Cards served that match a ground-truth finding | 277 of 287 (96.5%) |
+
+The remaining misses are mostly omissions on the platforms with the most documents. The remaining extra cards are attention questions the agent raised about documents that only call for a decision in the analyst's judgement.
+
